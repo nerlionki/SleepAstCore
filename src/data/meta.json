@@ -173,6 +173,86 @@
     ],
     "recipes": []
   },
+  "friendshipMiles": {
+    "schemaVersion": 1,
+    "source": {
+      "publishedOn": "2026-12-01",
+      "gameVersion": "3.10.0",
+      "url": "https://www.pokemonsleep.net/zh/news/343730363735393035313734333036383137/"
+    },
+    "biscuits": [
+      {
+        "itemId": 9,
+        "miles": 1
+      },
+      {
+        "itemId": 10,
+        "miles": 3
+      },
+      {
+        "itemId": 11,
+        "miles": 30
+      }
+    ],
+    "hitMultiplier": 3,
+    "standardLaps": 10,
+    "rewards": [
+      {
+        "miles": 30,
+        "itemId": 12,
+        "quantity": 3
+      },
+      {
+        "miles": 90,
+        "itemId": 18,
+        "quantity": 3
+      },
+      {
+        "miles": 150,
+        "itemId": null,
+        "quantity": 100
+      },
+      {
+        "miles": 300,
+        "itemId": 19,
+        "quantity": 1
+      },
+      {
+        "miles": 450,
+        "itemId": 34,
+        "quantity": 1
+      },
+      {
+        "miles": 600,
+        "itemId": 13,
+        "quantity": 1
+      },
+      {
+        "miles": 750,
+        "itemId": null,
+        "quantity": 100
+      },
+      {
+        "miles": 900,
+        "itemId": 32,
+        "quantity": 1
+      }
+    ],
+    "bonusReward": {
+      "miles": 150,
+      "itemId": 12,
+      "quantity": 3
+    },
+    "reset": {
+      "month": 12,
+      "time": "04:00",
+      "firstDate": "2027-12-06"
+    },
+    "launchGift": {
+      "startDate": "2026-09-14",
+      "startTime": "04:00"
+    }
+  },
   "activityModel": {
     "version": 2,
     "officialArchiveCheckedOn": "2026-11-11",
