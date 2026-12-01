@@ -710,6 +710,49 @@
           "url": "https://www.pokemonsleep.net/zh/news/343537373233373830373036333336373639/"
         }
       ]
+    },
+    {
+      "id": "new-moon-day-vol20",
+      "name": "新月日限定包vol.20",
+      "eventName": "第20次新月日",
+      "eventId": "new-moon-day-20",
+      "announcedOn": "2026-11-27",
+      "eventEndsOn": "2026-12-11",
+      "saleStartsAt": "2026-12-07T04:00:00",
+      "saleEndsAt": "2026-12-12T03:59:00",
+      "price": {
+        "amount": 1200,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "高级沙布蕾",
+          "itemId": 94,
+          "quantity": 1
+        },
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 3
+        },
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 10
+        },
+        {
+          "name": "友好薰香",
+          "itemId": 34,
+          "quantity": 3
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343639393334323635363737363433373932/"
+        }
+      ]
     }
   ]
 }

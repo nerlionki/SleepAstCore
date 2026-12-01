@@ -12085,6 +12085,78 @@
           "note": "2026-11-25核验活动、任务及提升档位。小幅计算权重采用项目既有 sleep.upWeights.small，不是官方公布的出没倍率。以游戏当地时间04:00切日和睡眠测量开始时间判定。"
         }
       ]
+    },
+    {
+      "id": "new-moon-day-20",
+      "name": "第20次新月日",
+      "source": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/",
+      "priority": 20,
+      "stacking": "max",
+      "startsOn": "2026-12-08",
+      "endsOn": "2026-12-11",
+      "rules": [],
+      "features": [
+        {
+          "id": "shiny-boost",
+          "name": "闪光出现概率提升",
+          "status": "informational",
+          "domains": [
+            "research"
+          ],
+          "description": "官方确认异色更容易遇见，未公布精确概率。新月日的既有模拟值为项目估算。",
+          "source": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/"
+        },
+        {
+          "id": "special-encounter",
+          "name": "新月日特别出没",
+          "status": "requires-input",
+          "domains": [
+            "research"
+          ],
+          "description": "达克莱伊仅可能在每日首次睡眠研究特别出现；未遇见时概率逐渐提高，直到遇见。达克莱伊出现时额外增加1只，与宝可梦薰香、好露营券同用最多遇见11只；当日研究报酬减量从第12只起。确切概率和递增量未公布。",
+          "source": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/",
+          "parameters": {
+            "pokemon": "达克莱伊",
+            "simulationDescription": "达克莱伊可能在每日首次研究特别出现。睡姿模拟仅抽选普通睡姿，达克莱伊不参与抽选。",
+            "firstResearchOnly": true,
+            "extraEncounterSlots": 1,
+            "researchRewardReductionStartsAt": 12,
+            "probability": null
+          }
+        },
+        {
+          "id": "snack-bonuses",
+          "name": "不易吃饱",
+          "status": "informational",
+          "domains": [
+            "capture"
+          ],
+          "description": "在当天第1次点心时间，宝可梦不容易吃饱；具体概率未公布。",
+          "source": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/"
+        },
+        {
+          "id": "special-friendship-points",
+          "name": "特别提升宝可梦友情点数",
+          "status": "informational",
+          "domains": [
+            "capture"
+          ],
+          "description": "每次遇见特别概率提升宝可梦，其友情点数+3。",
+          "source": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/",
+          "parameters": {
+            "points": 3,
+            "firstResearchOnly": true
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/",
+          "note": "2026-11-27 核验。新月为 12 月 9 日。时间按游戏当地 04:00 切日、结束边界不含；以开始测量的时间判定，不适用教学。异色、特别出没及吃饱概率均未公布。"
+        }
+      ],
+      "tutorialEligible": false
     }
   ]
 }

@@ -18561,6 +18561,81 @@
           "url": "https://www.pokemonsleep.net/zh/news/343537393639393336363036363931333333/"
         }
       ]
+    },
+    {
+      "id": "new-moon-day-20",
+      "name": "第20次新月日",
+      "announcedOn": "2026-11-27",
+      "startsOn": "2026-12-08",
+      "endsOn": "2026-12-11",
+      "source": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/",
+      "bonusSections": [
+        {
+          "title": "所有日子",
+          "lines": [
+            "在当天第1次的点心时间，宝可梦会变得不容易吃饱。",
+            "异色宝可梦更容易遇见。",
+            "每日首次睡眠研究可能特别遇见达克莱伊，遇见时友情点数＋3。"
+          ]
+        }
+      ],
+      "bonusGroups": [
+        {
+          "area": [],
+          "groups": [
+            {
+              "id": "research",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "text",
+                    "value": "友情点数"
+                  },
+                  "parts": [
+                    {
+                      "kind": "add",
+                      "value": 3
+                    }
+                  ],
+                  "scope": [
+                    {
+                      "kind": "text",
+                      "value": "特别出没"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sleep",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "text",
+                    "value": "异色"
+                  },
+                  "parts": [
+                    {
+                      "kind": "text",
+                      "value": "出现提升"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "在当天第1次的点心时间，宝可梦会变得不容易吃饱。"
+      ],
+      "bonusSource": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/",
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/"
+        }
+      ]
     }
   ],
   "encounterUps": {
@@ -21243,6 +21318,14 @@
           "snowdrop",
           "greenex",
           "cyanex"
+        ]
+      }
+    ],
+    "new-moon-day-20": [
+      {
+        "tier": "special",
+        "pokemonIds": [
+          491
         ]
       }
     ]
