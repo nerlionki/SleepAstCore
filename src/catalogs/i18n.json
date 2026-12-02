@@ -3,6 +3,17 @@
   "locales": {
     "zh-TW": {
       "messages": {
+        "技能周同乐包S vol.4": "技能週同樂包S vol.4",
+        "活动礼包#super-skill-week-vol4-2026-s": "技能週同樂包S vol.4",
+        "技能周同乐包M vol.4": "技能週同樂包M vol.4",
+        "活动礼包#super-skill-week-vol4-2026-m": "技能週同樂包M vol.4",
+        "技能周同乐包L vol.4": "技能週同樂包L vol.4",
+        "活动礼包#super-skill-week-vol4-2026-l": "技能週同樂包L vol.4",
+        "宝可梦培育包（卡蒂狗）vol.1": "寶可夢培育包（卡蒂狗）vol.1",
+        "卡蒂狗（洗翠的样子）的薰香": "卡蒂狗（洗翠的樣子）的薰香",
+        "主技能种子（卡蒂狗）": "主技能種子（卡蒂狗）",
+        "卡蒂狗的糖果": "卡蒂狗的糖果",
+        "活动礼包#growlithe-training-vol1": "寶可夢培育包（卡蒂狗）vol.1",
         "1 点友情 = 1 哩程": "1 點友情 = 1 哩程",
         "沙布蕾点数 ×{multiplier}": "沙布蕾點數 ×{multiplier}",
         "沙布蕾点数 ×{multiplier} ＋ 宝可梦友情点数上限": "沙布蕾點數 ×{multiplier} ＋ 寶可夢友情點數上限",
@@ -3852,6 +3863,17 @@
     },
     "ja": {
       "messages": {
+        "技能周同乐包S vol.4": "スキルウィークパックS vol.4",
+        "活动礼包#super-skill-week-vol4-2026-s": "スキルウィークパックS vol.4",
+        "技能周同乐包M vol.4": "スキルウィークパックM vol.4",
+        "活动礼包#super-skill-week-vol4-2026-m": "スキルウィークパックM vol.4",
+        "技能周同乐包L vol.4": "スキルウィークパックL vol.4",
+        "活动礼包#super-skill-week-vol4-2026-l": "スキルウィークパックL vol.4",
+        "宝可梦培育包（卡蒂狗）vol.1": "ポケモン育成パック(ガーディ) vol.1",
+        "卡蒂狗（洗翠的样子）的薰香": "ガーディ（ヒスイのすがた）のおこう",
+        "主技能种子（卡蒂狗）": "メインスキルのたね（ガーディ）",
+        "卡蒂狗的糖果": "ガーディのアメ",
+        "活动礼包#growlithe-training-vol1": "ポケモン育成パック(ガーディ) vol.1",
         "1 点友情 = 1 哩程": "1フレンドポイント = 1マイル",
         "沙布蕾点数 ×{multiplier}": "サブレのポイント ×{multiplier}",
         "沙布蕾点数 ×{multiplier} ＋ 宝可梦友情点数上限": "サブレのポイント ×{multiplier} ＋ ポケモンのポイント上限",
@@ -7637,6 +7659,17 @@
     },
     "en": {
       "messages": {
+        "技能周同乐包S vol.4": "Skill Week Bundle Vol. 4 S",
+        "活动礼包#super-skill-week-vol4-2026-s": "Skill Week Bundle Vol. 4 S",
+        "技能周同乐包M vol.4": "Skill Week Bundle Vol. 4 M",
+        "活动礼包#super-skill-week-vol4-2026-m": "Skill Week Bundle Vol. 4 M",
+        "技能周同乐包L vol.4": "Skill Week Bundle Vol. 4 L",
+        "活动礼包#super-skill-week-vol4-2026-l": "Skill Week Bundle Vol. 4 L",
+        "宝可梦培育包（卡蒂狗）vol.1": "Pokémon Raising Bundle (Growlithe) Vol. 1",
+        "卡蒂狗（洗翠的样子）的薰香": "Growlithe (Hisuian Form) Incense",
+        "主技能种子（卡蒂狗）": "Main Skill Seed (Growlithe)",
+        "卡蒂狗的糖果": "Growlithe Candy",
+        "活动礼包#growlithe-training-vol1": "Pokémon Raising Bundle (Growlithe) Vol. 1",
         "1 点友情 = 1 哩程": "1 friendship point = 1 mile",
         "沙布蕾点数 ×{multiplier}": "Biscuit points ×{multiplier}",
         "沙布蕾点数 ×{multiplier} ＋ 宝可梦友情点数上限": "Biscuit points ×{multiplier} + Pokémon’s friendship cap",

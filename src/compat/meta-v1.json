@@ -23,6 +23,11 @@
         "kind": "official",
         "url": "https://www.pokemonsleep.net/zh/news/343537333535313639323832313239393330/",
         "publishedOn": "2026-11-04"
+      },
+      {
+        "kind": "official",
+        "url": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
+        "publishedOn": "2026-11-25"
       }
     ],
     "activities": [
@@ -154,6 +159,37 @@
         "imageId": 547,
         "imageSource": "https://pks.raenonx.cc/zh/pokedex/547",
         "imageUsage": "id-mapped"
+      },
+      {
+        "name": "卡蒂狗（洗翠的样子）",
+        "source": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
+        "type": "岩石",
+        "sleepType": "安然入睡",
+        "availableFrom": "2026-12-07T15:00:00",
+        "timeBasis": "game-local",
+        "islands": [
+          "greengrass",
+          "taupe",
+          "snowdrop",
+          "greenex",
+          "cyanex"
+        ],
+        "higherEncounterRateIsland": "cyanex",
+        "runtimeId": null,
+        "specialty": null,
+        "production": null,
+        "sleepStyles": null,
+        "unknownFields": [
+          "runtimeId",
+          "specialty",
+          "production",
+          "sleepStyles"
+        ],
+        "status": "partial-official-announcement",
+        "imageId": 58001,
+        "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/058_f2.png",
+        "imageUsage": "id-mapped",
+        "incenseAvailableFrom": "2026-12-07T15:00:00"
       }
     ],
     "recipes": [

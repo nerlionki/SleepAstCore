@@ -7,7 +7,7 @@
   "sleepStyles": 2827,
   "mushroomSleepSource": "RAE 普通岛睡姿，2026-10-06 核验",
   "sleepDprSource": "RAE 各地图参考值；EX2 缺项按 EX1 ×1.0351 估算；5 条普通睡姿保留未核验旧估算；梦妖一家普通岛确定值、萌绿EX用户授权预估参考值于2026-10-26接入",
-  "balanceUpdateSource": "RAE 2026-10-23 核验：耿鬼食材率16.6%；锅容量84/87按用户要求提前用于规划；梦妖一家生产数据经连续3次确认加入计算，普通岛DPR已确定、萌绿EX按用户授权预估，见 rae-misdreavus-source.json",
+  "balanceUpdateSource": "RAE 2026-10-23 核验：耿鬼食材率16.6%；锅容量84/87按用户要求提前用于规划；梦妖一家生产数据经连续3次确认加入计算，普通岛DPR已确定、萌绿EX按用户授权预估，见 rae-misdreavus-source.json。2026-12-01 官方 Ver.3.10.0 预告（https://www.pokemonsleep.net/zh/news/343730363632373632333835363337333833/）：从维护结束起，赫拉克罗斯的「健美（料理辅助S）」在料理暴击加成达到70%后仍可发动并随机获得食材，暴击加成不生效；官方同时宣布放宽主技能触发衰减，未公开新阈值或倍率。",
   "announcedContent": {
     "schemaVersion": 1,
     "checkedOn": "2026-11-25",
@@ -114,6 +114,7 @@
         "type": "岩石",
         "sleepType": "安然入睡",
         "availableFrom": "2026-12-07T15:00:00",
+        "incenseAvailableFrom": "2026-12-07T15:00:00",
         "timeBasis": "game-local",
         "islands": [
           "greengrass",

@@ -753,6 +753,184 @@
           "url": "https://www.pokemonsleep.net/zh/news/343639393334323635363737363433373932/"
         }
       ]
+    },
+    {
+      "id": "super-skill-week-vol4-2026-s",
+      "name": "技能周同乐包S vol.4",
+      "eventName": "强化发动！技能周vol.4",
+      "eventId": "super-skill-week-vol4-2026",
+      "announcedOn": "2026-12-02",
+      "eventEndsOn": "2026-12-14",
+      "saleStartsAt": "2026-12-07T06:00:00",
+      "saleEndsAt": "2026-12-15T03:59:00",
+      "price": {
+        "amount": 250,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 3,
+      "items": [
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 5
+        },
+        {
+          "name": "万能糖果S",
+          "itemId": 12,
+          "quantity": 5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343731373530313631323332353630313335/"
+        }
+      ]
+    },
+    {
+      "id": "super-skill-week-vol4-2026-m",
+      "name": "技能周同乐包M vol.4",
+      "eventName": "强化发动！技能周vol.4",
+      "eventId": "super-skill-week-vol4-2026",
+      "announcedOn": "2026-12-02",
+      "eventEndsOn": "2026-12-14",
+      "saleStartsAt": "2026-12-07T06:00:00",
+      "saleEndsAt": "2026-12-15T03:59:00",
+      "price": {
+        "amount": 1200,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 6
+        },
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 7
+        },
+        {
+          "name": "卡蒂狗（洗翠的样子）的薰香",
+          "quantity": 2,
+          "pokemonIncense": {
+            "pokemonId": 58001,
+            "typeId": 13
+          }
+        },
+        {
+          "name": "火之石",
+          "itemId": 22,
+          "quantity": 1
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343731373530313631323332353630313335/"
+        }
+      ]
+    },
+    {
+      "id": "super-skill-week-vol4-2026-l",
+      "name": "技能周同乐包L vol.4",
+      "eventName": "强化发动！技能周vol.4",
+      "eventId": "super-skill-week-vol4-2026",
+      "announcedOn": "2026-12-02",
+      "eventEndsOn": "2026-12-14",
+      "saleStartsAt": "2026-12-07T06:00:00",
+      "saleEndsAt": "2026-12-15T03:59:00",
+      "price": {
+        "amount": 3000,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "高级沙布蕾",
+          "itemId": 94,
+          "quantity": 3
+        },
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 10
+        },
+        {
+          "name": "主技能种子",
+          "itemId": 32,
+          "quantity": 1
+        },
+        {
+          "name": "卡蒂狗（洗翠的样子）的薰香",
+          "quantity": 4,
+          "pokemonIncense": {
+            "pokemonId": 58001,
+            "typeId": 13
+          }
+        },
+        {
+          "name": "卡蒂狗的糖果",
+          "pokemonItemId": "Candy-58",
+          "quantity": 80
+        },
+        {
+          "name": "万能糖果M",
+          "itemId": 13,
+          "quantity": 2
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343731373530313631323332353630313335/"
+        }
+      ]
+    },
+    {
+      "id": "growlithe-training-vol1",
+      "name": "宝可梦培育包（卡蒂狗）vol.1",
+      "eventName": "强化发动！技能周vol.4",
+      "eventId": "super-skill-week-vol4-2026",
+      "announcedOn": "2026-12-02",
+      "eventEndsOn": "2026-12-14",
+      "saleStartsAt": "2026-12-07T06:00:00",
+      "saleEndsAt": "2026-12-15T03:59:00",
+      "price": {
+        "amount": 1200,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 4
+        },
+        {
+          "name": "成长薰香",
+          "itemId": 3,
+          "quantity": 2
+        },
+        {
+          "name": "主技能种子（卡蒂狗）",
+          "pokemonSeedId": 58,
+          "quantity": 1
+        },
+        {
+          "name": "卡蒂狗的糖果",
+          "pokemonItemId": "Candy-58",
+          "quantity": 70
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343730373630323933383332353839333135/"
+        }
+      ]
     }
   ]
 }
