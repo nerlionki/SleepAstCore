@@ -138,6 +138,7 @@
           "itemId": 22
         },
         "nationalDex": 58,
+        "raePokedexId": 7045,
         "sources": [
           {
             "kind": "raenonx",
@@ -205,6 +206,7 @@
           "previous": "卡蒂狗（洗翠的样子）"
         },
         "nationalDex": 59,
+        "raePokedexId": 7046,
         "sources": [
           {
             "kind": "raenonx",
