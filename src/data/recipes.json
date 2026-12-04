@@ -671,7 +671,9 @@
     ],
     "source": "https://www.pokemonsleep.net/zh/news/343537333535313639333033313031343531/",
     "numericSource": "RAENONX 2026-11-12 食谱图，不含岛屿加成。Lv.1 为基础能量，其余等级按既有食谱等级加成计算。非官方公布值。",
-    "imageSource": "https://pks.raenonx.cc/zh/meal/1026"
+    "imageSource": "https://pks.raenonx.cc/zh/meal/1026",
+    "availableFrom": "2026-11-16T04:00:00",
+    "timeBasis": "game-local"
   },
   {
     "id": 2000,
@@ -1381,7 +1383,9 @@
     ],
     "source": "https://www.pokemonsleep.net/zh/news/343537333535313639333033313031343531/",
     "numericSource": "RAENONX 2026-11-12 食谱图，不含岛屿加成。Lv.1 为基础能量，其余等级按既有食谱等级加成计算。非官方公布值。",
-    "imageSource": "https://pks.raenonx.cc/zh/meal/2027"
+    "imageSource": "https://pks.raenonx.cc/zh/meal/2027",
+    "availableFrom": "2026-11-16T04:00:00",
+    "timeBasis": "game-local"
   },
   {
     "id": 3000,
@@ -2107,6 +2111,8 @@
     ],
     "source": "https://www.pokemonsleep.net/zh/news/343537333535313639333033313031343531/",
     "numericSource": "RAENONX 2026-11-12 食谱图，不含岛屿加成。Lv.1 为基础能量，其余等级按既有食谱等级加成计算。非官方公布值。",
-    "imageSource": "https://pks.raenonx.cc/zh/meal/3028"
+    "imageSource": "https://pks.raenonx.cc/zh/meal/3028",
+    "availableFrom": "2026-11-16T04:00:00",
+    "timeBasis": "game-local"
   }
 ]

@@ -8276,7 +8276,21 @@
       { "id": 19, "name": "嫩亮酪梨", "amounts": [3, 5] },
       { "id": 12, "name": "好眠番茄", "amounts": [7] }
     ],
-    "formKey": "木棉球"
+    "formKey": "木棉球",
+    "availableFrom": "2026-11-16T15:00:00",
+    "timeBasis": "game-local",
+    "incenseAvailableFrom": "2026-11-16T15:00:00",
+    "islands": [
+      "greengrass",
+      "cyan",
+      "canyon",
+      "greenex",
+      "cyanex"
+    ],
+    "higherEncounterRateIsland": "cyanex",
+    "canGatherIngredientKey": "bite-size-nut",
+    "source": "https://www.pokemonsleep.net/zh/news/343537333535313639323832313239393330/",
+    "nationalDex": 546
   },
   {
     "id": 547,
@@ -8297,6 +8311,154 @@
       { "id": 19, "name": "嫩亮酪梨", "amounts": [3, 5] },
       { "id": 12, "name": "好眠番茄", "amounts": [7] }
     ],
-    "formKey": "风妖精"
+    "formKey": "风妖精",
+    "availableFrom": "2026-11-16T15:00:00",
+    "timeBasis": "game-local",
+    "incenseAvailableFrom": "2026-11-16T15:00:00",
+    "islands": [
+      "greengrass",
+      "cyan",
+      "canyon",
+      "greenex",
+      "cyanex"
+    ],
+    "higherEncounterRateIsland": "cyanex",
+    "canGatherIngredientKey": "bite-size-nut",
+    "source": "https://www.pokemonsleep.net/zh/news/343537333535313639323832313239393330/",
+    "nationalDex": 547
+  },
+  {
+    "id": 58001,
+    "name": "卡蒂狗（洗翠的样子）",
+    "source": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
+    "sleepType": "安然入睡",
+    "availableFrom": "2026-12-07T15:00:00",
+    "incenseAvailableFrom": "2026-12-07T15:00:00",
+    "timeBasis": "game-local",
+    "islands": [
+      "greengrass",
+      "taupe",
+      "snowdrop",
+      "greenex",
+      "cyanex"
+    ],
+    "higherEncounterRateIsland": "cyanex",
+    "runtimeId": null,
+    "specialty": null,
+    "berry": "文柚果",
+    "carry": 9,
+    "friendship": 5,
+    "medalGroup": 1,
+    "evolution": {
+      "candy": 80,
+      "next": 59001,
+      "itemId": 22,
+      "itemCount": 1
+    },
+    "nationalDex": 58,
+    "raePokedexId": 7045,
+    "sources": [
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/7045",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "nationalDex",
+          "berry",
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
+      },
+      {
+        "kind": "serebii",
+        "url": "https://www.serebii.net/pokemonsleep/pokemon/hisuiangrowlithe.shtml",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "mainSkill",
+          "berry",
+          "carry",
+          "friendship",
+          "evolution"
+        ]
+      }
+    ],
+    "unknownFields": [
+      "runtimeId",
+      "specialty",
+      "production",
+      "sleepStyles"
+    ],
+    "imageSource": "https://www.serebii.net/pokemonsleep/pokemon/58-hisuiangrowlithe.png",
+    "imageFile": "pokemon/portrait/58001.webp",
+    "berryType": "岩石",
+    "mainSkillId": 42,
+    "status": "partial"
+  },
+  {
+    "id": 59001,
+    "name": "风速狗（洗翠的样子）",
+    "source": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
+    "sleepType": "安然入睡",
+    "availableFrom": "2026-12-07T15:00:00",
+    "timeBasis": "game-local",
+    "islands": [
+      "greengrass",
+      "taupe",
+      "snowdrop",
+      "greenex",
+      "cyanex"
+    ],
+    "higherEncounterRateIsland": "cyanex",
+    "runtimeId": null,
+    "specialty": null,
+    "berry": "文柚果",
+    "carry": 17,
+    "friendship": 20,
+    "medalGroup": 4,
+    "evolution": {
+      "previous": 58001
+    },
+    "nationalDex": 59,
+    "raePokedexId": 7046,
+    "sources": [
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/7046",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "nationalDex",
+          "berry",
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
+      },
+      {
+        "kind": "serebii",
+        "url": "https://www.serebii.net/pokemonsleep/pokemon/hisuianarcanine.shtml",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "mainSkill",
+          "berry",
+          "carry",
+          "friendship",
+          "evolution"
+        ]
+      }
+    ],
+    "unknownFields": [
+      "runtimeId",
+      "specialty",
+      "production",
+      "sleepStyles"
+    ],
+    "imageSource": "https://www.serebii.net/pokemonsleep/pokemon/59-hisuianarcanine.png",
+    "imageFile": "pokemon/portrait/59001.webp",
+    "berryType": "岩石",
+    "mainSkillId": 42,
+    "status": "partial"
   }
 ]

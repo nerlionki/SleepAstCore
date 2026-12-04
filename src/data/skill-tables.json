@@ -3076,6 +3076,49 @@
           },
           "imageFile": "mainSkill/34.webp",
           "imageAvailable": true
+        },
+        {
+          "id": 42,
+          "group": "额外帮忙",
+          "name": "帮手照应S",
+          "aliases": [
+            "帮手照应S",
+            "幫手照應S",
+            "おてつだいカバーS",
+            "Skillful Help S"
+          ],
+          "maxLevel": 7,
+          "summary": "立即让一只帮手宝可梦完成帮忙，并有机会让它额外发动一次主技能。该奖励无法叠加，会在睡眠研究或移动营地后消失。",
+          "columns": [
+            "帮忙次数"
+          ],
+          "levels": [
+            [
+              "3"
+            ],
+            [
+              "3"
+            ],
+            [
+              "4"
+            ],
+            [
+              "4"
+            ],
+            [
+              "5"
+            ],
+            [
+              "6"
+            ],
+            [
+              "7"
+            ]
+          ],
+          "imageFile": "mainSkill/42.webp",
+          "imageAvailable": false,
+          "model": null,
+          "source": "https://pks.raenonx.cc/zh/mainskill/info/42"
         }
       ],
       "execution": {

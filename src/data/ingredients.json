@@ -117,6 +117,13 @@
     "id": 20,
     "name": "一口坚果",
     "energy": 112,
-    "shards": 4
+    "shards": 4,
+    "key": "bite-size-nut",
+    "source": "https://www.pokemonsleep.net/zh/news/343537333535313639333033313031343531/",
+    "availableFrom": "2026-11-16T04:00:00",
+    "timeBasis": "game-local",
+    "numericSource": "用户确认能量 112。RAENONX 2026-11-12 食谱图用该能量复核 Lv.1 料理能量。非官方公布值。",
+    "imageSource": "https://cdn.raenonx.cc/api/content/pks?src=/images/ingredient/20.png",
+    "imageFile": "ingredient/20.webp"
   }
 ]
