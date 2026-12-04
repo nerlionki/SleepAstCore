@@ -10,7 +10,9 @@ import { validateI18n } from './i18n.mjs'
 import { validateActivityArchive } from './activity-archive.mjs'
 import { validateShinyStacking } from './shiny-stacking.mjs'
 import { validateSkillResources } from './validate-skill-resources.mjs'
+import { validateSleepLottery } from './validate-sleep-lottery.mjs'
 import { validateIdImages } from './id-images.mjs'
+import { UNIFIED_CATALOG_CAPABILITY, validatePokemonCatalog } from './catalog-model.mjs'
 import { installItemCatalog, itemImageAliases } from './item-catalog.mjs'
 const root = path.resolve(import.meta.dirname, '..')
 const pkg = JSON.parse(await fs.readFile(path.join(root, 'package.json'), 'utf8'))
@@ -24,14 +26,16 @@ const directory = `${context}/resources/v${api}/releases/${version}`
 const dist = path.join(root, 'dist')
 // Context is validated above; rebuilding test must preserve prod artifacts.
 // Both components are validated above; rebuilding v2 preserves all v1 artifacts.
-await fs.rm(path.join(dist, context, 'resources', `v${api}`), { recursive: true, force: true })
-await fs.mkdir(path.join(dist, directory), { recursive: true })
 const sha256 = value => createHash('sha256').update(value).digest('hex')
 const data = {}
 for (const file of (await fs.readdir(path.join(root, 'src/data'))).filter(file => file.endsWith('.json')).sort()) {
   data[file] = JSON.parse(await fs.readFile(path.join(root, 'src/data', file), 'utf8'))
 }
+const pokemonCatalog = data['pokedex.json']
 if (api === '1') {
+  data['pokedex.json'] = pokemonCatalog.filter(row => row.status !== 'partial')
+  const mainSkills = data['skill-tables.json'].modules.mainSkills
+  mainSkills.MAIN_SKILLS = mainSkills.MAIN_SKILLS.filter(row => row.model !== null)
   data['activities.json'] = JSON.parse(await fs.readFile(path.join(root, 'src/compat/activities-v1.json'), 'utf8'))
   data['meta.json'] = JSON.parse(await fs.readFile(path.join(root, 'src/compat/meta-v1.json'), 'utf8'))
 }
@@ -40,6 +44,15 @@ const bundleItems = bundleItemCatalog(data)
 const bundleTextPairs = data['compatibility-maps.json'].modules.text.PAIR
 data['meta.json'].eventBundles = buildEventBundles(JSON.parse(await fs.readFile(path.join(root, 'src/catalogs/event-bundles.json'), 'utf8')), bundleItems, bundleTextPairs)
 if (api === '2') {
+  const berryIds = new Map(data['berries.json'].map(row => [row.name, row.id]))
+  for (const row of data['pokedex.json']) {
+    if (!row.berry) continue
+    const id = berryIds.get(row.berry)
+    if (id == null || (row.berryId != null && row.berryId !== id)) {
+      throw new Error('Invalid berry reference on Pokémon ' + row.id)
+    }
+    row.berryId = id
+  }
   data['meta.json'].i18n = validateI18n(JSON.parse(await fs.readFile(path.join(root, 'src/catalogs/i18n.json'), 'utf8')))
   const archive = JSON.parse(await fs.readFile(path.join(root, 'src/catalogs/activity-archive.json'), 'utf8'))
   validateActivityArchive(archive, data)
@@ -69,7 +82,12 @@ else {
   data['meta.json'].activitySources = activitySources
 }
 installOcrNameCatalog(data)
-validateSkillResources(data)
+validateSkillResources(data, 1)
+const requiredCapabilities = api === '2' ? [...data['activities.json'].requiredCapabilities, UNIFIED_CATALOG_CAPABILITY] : []
+validatePokemonCatalog(data, requiredCapabilities)
+if (api === '2') validateSleepLottery(data)
+await fs.rm(path.join(dist, context, 'resources', `v${api}`), { recursive: true, force: true })
+await fs.mkdir(path.join(dist, directory), { recursive: true })
 const payload = JSON.stringify(data)
 await fs.writeFile(path.join(dist, directory, 'data.json'), payload)
 const assets = {}
@@ -115,7 +133,7 @@ for (const [alias, source] of itemImageAliases(data)) {
 }
 validateIdImages(data, assets)
 const announcedPokemon = data['meta.json'].announcedContent?.pokemon ?? []
-validateBundleArtwork(data['meta.json'].eventBundles, data['pokedex.json'], assets, bundleItems, announcedPokemon)
+validateBundleArtwork(data['meta.json'].eventBundles, pokemonCatalog, assets, bundleItems, announcedPokemon)
 if (api === '2') validateBundleArtwork(data['meta.json'].archivedEventBundles, data['pokedex.json'], assets, [], announcedPokemon)
 if (api === '2') for (const rows of Object.values(data['meta.json'].announcedContent ?? {})) {
   if (!Array.isArray(rows)) continue
@@ -124,7 +142,7 @@ if (api === '2') for (const rows of Object.values(data['meta.json'].announcedCon
 const manifest = {
   schemaVersion: 1, contract: `sleepast-data-v${api}`, clientMajor: 2, version,
   data: { path: `/${directory}/data.json`, bytes: Buffer.byteLength(payload), sha256: sha256(payload) },
-  ...(api === '2' ? { activityModelVersion: 2, requiredCapabilities: data['activities.json'].requiredCapabilities } : {}),
+  ...(api === '2' ? { activityModelVersion: 2, requiredCapabilities } : {}),
   files: Object.keys(data), assets,
 }
 await fs.writeFile(path.join(dist, context, `resources/v${api}/manifest.json`), JSON.stringify(manifest))

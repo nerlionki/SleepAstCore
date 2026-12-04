@@ -12,9 +12,11 @@ export function validateIdImages(data, assets) {
     for (const row of data[name])
       requireImage(`images/${folder}/${row.id}.webp`);
   }
-  for (const row of data['pokedex.json'])
+  for (const row of data['pokedex.json']) {
+    if (row.status === 'partial') continue;
     for (const folder of ['pokemon/icons', 'pokemon/portrait'])
       requireImage(`images/${folder}/${row.id}.webp`);
+  }
   for (const row of data['skill-tables.json'].modules.mainSkills.MAIN_SKILLS)
     if (row.imageAvailable) requireImage(`images/mainSkill/${row.id}.webp`);
   for (const row of data['calc-tables.json'].modules.items.catalog)
@@ -26,6 +28,15 @@ export function validateIdImages(data, assets) {
   for (const hours of data['calc-tables.json'].modules.ribbon.RIBBON_HOURS)
     if (hours > 0) requireImage(`images/ribbon/${hours}.webp`);
   const announced = data['meta.json'].announcedContent ?? {};
+  const recipeIdsByName = new Map(data['recipes.json'].map(row => [row.name, row.id]));
+  for (const row of announced.recipes ?? []) {
+    const formalId = recipeIdsByName.get(row.name);
+    if (row.imageId != null &&
+        ((row.runtimeId != null && row.runtimeId !== row.imageId) ||
+         (formalId != null && formalId !== row.imageId))) {
+      throw new Error('Announced recipe image ID differs from its formal recipe ID: ' + row.key);
+    }
+  }
   for (const [kind, folder] of [
     ['ingredients', 'ingredient'],
     ['recipes', 'meal']
@@ -64,7 +75,7 @@ export function validateIdImages(data, assets) {
     requireImage(`images/berry/${index + 1}.webp`)
   );
   for (const skill of data['skill-tables.json'].modules.mainSkills.MAIN_SKILLS)
-    requireImage(`images/mainSkill/${skill.id}.webp`);
+    if (skill.model !== null || skill.imageAvailable) requireImage(`images/mainSkill/${skill.id}.webp`);
   const rules = data['rule-catalogs.json'].modules.items;
   const runtime = data['runtime-parameters.json'].modules.items.module.values;
   const sharedIds = new Set(rules.moduleList1.values);

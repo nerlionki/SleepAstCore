@@ -426,7 +426,7 @@ function buildFromHarvest(event, harvest) {
       name: '出现率提升',
       status: 'informational',
       domains: ['research'],
-      description: '官方定性提升；未写明数值时使用 event-parameters upWeights.mid=6 仅作模拟。',
+      description: '官方定性提升；未写明数值时使用 event-parameters 的 RAE 中幅权重用于模拟。',
       source: activity.source,
       parameters: { simulationParameter: 'sleep.upWeights.mid' },
     }]

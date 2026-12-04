@@ -1,7 +1,7 @@
 import { validateMainSkillModels } from './skill-effect-model.mjs'
 /** Validate new skill data before installing a snapshot; never mix old remote tables with bundled fields. */
-export function validateSkillResources(data                         ) {
-  validateMainSkillModels(data)
+export function validateSkillResources(data                         , maximumModelVersion = 2) {
+  validateMainSkillModels(data, maximumModelVersion)
   const object = (value         )                      => value && typeof value === 'object' && !Array.isArray(value) ? value                        : {}
   const tables = object(object(data['skill-tables.json']).modules)
   const skills = object(tables.mainSkills).MAIN_SKILLS
@@ -22,8 +22,10 @@ export function validateSkillResources(data                         ) {
   const skillIds = new Set        ()
   for (const skill of skills) {
     if (!Number.isSafeInteger(skill.id) || skillIds.has(skill.id) || typeof skill.name !== 'string'
-      || !Number.isSafeInteger(skill.maxLevel) || skill.maxLevel < 1 || !Array.isArray(skill.aliases)
+      || (skill.model !== null || skill.maxLevel !== null) && (!Number.isSafeInteger(skill.maxLevel) || skill.maxLevel < 1) || !Array.isArray(skill.aliases)
       || !Array.isArray(skill.columns) || !Array.isArray(skill.levels)) throw new Error('主技能资料无效')
+    if (skill.model === null && (skill.levels.length && skill.levels.length !== skill.maxLevel ||
+      typeof skill.imageAvailable !== 'boolean' || skill.imageFile !== `mainSkill/${skill.id}.webp`)) throw new Error('主技能展示资料无效')
     skillIds.add(skill.id)
   }
   // Some skills intentionally have no SP estimate. Missing estimates keep the existing explicit error.

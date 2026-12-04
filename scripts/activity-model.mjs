@@ -237,7 +237,7 @@ export function validateActivityCatalog(value, data) {
           typeof ingredient.name === 'string' &&
           finite(ingredient.energy) &&
           ingredient.energy >= 0,
-        '完整食材目录不能包含未公布能量；请放入公告资料'
+        '食材主表的计算资料需要已核实的能量'
       );
   if (data)
     for (const kind of ['ingredients', 'recipes', 'pokemon'])
@@ -269,7 +269,7 @@ export function validateActivityCatalog(value, data) {
           Number.isInteger(recipe.pot) &&
           Number(recipe.pot) >= 0 &&
           Array.isArray(recipe.ingredients),
-        '完整食谱目录不能包含未公布数值；请放入公告资料'
+        '食谱主表包含未公布或无效的计算资料'
       );
       requireValid(
         recipe.ingredients.every(
