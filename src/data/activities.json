@@ -12025,6 +12025,71 @@
           "effects": {
             "encounterWeightMultiplier": 9
           }
+        },
+        {
+          "target": {
+            "islands": [
+              "greengrass"
+            ],
+            "pokemonIds": [
+              27,
+              52,
+              54,
+              58,
+              79,
+              81,
+              133,
+              174,
+              175,
+              179,
+              198,
+              200,
+              213,
+              214,
+              252,
+              280,
+              302,
+              311,
+              312,
+              316,
+              360,
+              387,
+              390,
+              425,
+              438,
+              447,
+              557,
+              627,
+              701,
+              702,
+              714,
+              777,
+              778,
+              848,
+              921
+            ]
+          },
+          "effects": {
+            "encounterWeightMultiplier": 9
+          }
+        },
+        {
+          "target": {
+            "islands": [
+              "greengrass",
+              "taupe",
+              "snowdrop",
+              "greenex",
+              "cyanex"
+            ],
+            "pokemonIds": [
+              58001,
+              59001
+            ]
+          },
+          "effects": {
+            "encounterWeightMultiplier": 39
+          }
         }
       ],
       "miniCandyBoost": {
@@ -12033,100 +12098,6 @@
         "dailyLimit": 50
       },
       "tutorialEligible": false,
-      "features": [
-        {
-          "id": "announced-encounter-tier",
-          "name": "洗翠卡蒂狗、洗翠风速狗中幅出没提升",
-          "status": "requires-input",
-          "domains": [
-            "research"
-          ],
-          "source": "https://www.pokemonsleep.net/zh/news/343537393639393336363036363931333333/",
-          "description": "官方公布中幅提升；已列出四个对应营地。新形态的正式编号、睡姿及门槛待核实；常规登场公告为12月7日15:00，活动从04:00开始，04:00至15:00的遭遇资格仍待核实。",
-          "islands": [
-            "taupe",
-            "snowdrop",
-            "greenex",
-            "cyanex"
-          ],
-          "parameters": {
-            "officialTier": "medium",
-            "simulationParameter": "sleep.upWeights.mid"
-          }
-        },
-        {
-          "id": "greengrass-encounter-scope",
-          "name": "普通萌绿之岛出没提升名单",
-          "status": "requires-input",
-          "domains": [
-            "research"
-          ],
-          "source": "https://www.pokemonsleep.net/zh/news/343537393639393336363036363931333333/",
-          "description": "官方列出全活动档位名单，但逐营地段落没有单列普通萌绿之岛；不能用普通遇见分布推断该营地的活动名单或门槛。",
-          "islands": [
-            "greengrass"
-          ]
-        },
-        {
-          "id": "hisuian-help-and-skill-bonus",
-          "name": "Skillful Help S",
-          "status": "requires-input",
-          "domains": [
-            "production"
-          ],
-          "source": "https://www.pokemonsleep.net/en/news/343537393738363838353932343132363736/",
-          "description": "让一只帮手立即完成额外帮忙，并可能使其额外发动一次主技能。获得奖励的概率取决于目标帮手自身的主技能触发率；奖励不可叠加，进行睡眠研究或移营后清除。技能等级奖励数值与目标触发率之间的换算方式尚未确认。",
-          "parameters": {
-            "skillName": "Skillful Help S",
-            "pokemonImageIds": [
-              58001,
-              59001
-            ],
-            "levels": [
-              {
-                "level": 1,
-                "extraHelp": 3,
-                "mainSkillActivationBonus": 1
-              },
-              {
-                "level": 2,
-                "extraHelp": 3,
-                "mainSkillActivationBonus": 2
-              },
-              {
-                "level": 3,
-                "extraHelp": 4,
-                "mainSkillActivationBonus": 2
-              },
-              {
-                "level": 4,
-                "extraHelp": 4,
-                "mainSkillActivationBonus": 3
-              },
-              {
-                "level": 5,
-                "extraHelp": 5,
-                "mainSkillActivationBonus": 4
-              },
-              {
-                "level": 6,
-                "extraHelp": 6,
-                "mainSkillActivationBonus": 5
-              },
-              {
-                "level": 7,
-                "extraHelp": 7,
-                "mainSkillActivationBonus": 6
-              }
-            ],
-            "mainSkillActivationBonusUnit": null,
-            "levelTableSource": {
-              "kind": "user-provided-screenshot",
-              "checkedOn": "2026-12-03"
-            }
-          }
-        }
-      ],
       "sources": [
         {
           "kind": "official",

@@ -1,3 +1,5 @@
+import { validActivityExchanges } from './activity-exchange.mjs';
+
 // Mirrors the client activity archive validator.
 const bonusGroups = new Set(['energy', 'candy', 'research', 'sleep', 'ingredient', 'helper']);
 const bonusFields = new Set(['drowsyPowerMultiplier', 'sleepExpMultiplier', 'researchCandyMultiplier', 'eventMix', 'dreamShardsMultiplier', 'skillRateMultiplier', 'ingredientCountBonus', 'skillLevelBonus', 'cookingEnergyMultiplier', 'potSizeMultiplier', 'mealRecoveryBonus', 'berryCountBonus', 'skillIngredientMultiplier', 'researchExpMultiplier', 'skillDreamShardsMultiplier', 'carryCapacityBonus', 'carryCapacityMultiplier', 'potCapacityBonus', 'berryEnergyMultiplier', 'helpIntervalMultiplier', 'mealRecoveryMultiplier', 'skillBerryMultiplier', 'skillHealingMultiplier', 'skillStrengthMultiplier']);
@@ -11,7 +13,10 @@ function validBonus(event, data, date) {
     const pokemon = data?.['pokedex.json'];
     const announced = data?.['meta.json'];
     const pokemonIds = new Set([...(pokemon ?? []).map(row => row.id), ...(announced?.announcedContent?.pokemon ?? []).map(row => row.imageId)]);
-    const ingredientKeys = new Set((announced?.announcedContent?.ingredients ?? []).map(row => row.key));
+    const ingredientKeys = new Set([
+        ...(ingredients ?? []).map(row => row.key),
+        ...(announced?.announcedContent?.ingredients ?? []).map(row => row.key),
+    ]);
     const known = (id, rows) => !data || rows?.some(row => row.id === id);
     const refOk = ref => {
         if (!ref) return false;
@@ -63,6 +68,8 @@ export function validateActivityArchive(value, data) {
                 && section.lines.length > 0 && section.lines.every(line => typeof line === 'string' && line.trim()))))
                 return false;
             if (!validBonus(event, data, date)) return false;
+            if (event.exchanges !== undefined && !Array.isArray(event.exchanges)) return false;
+            if (!validActivityExchanges([...(event.exchange === undefined ? [] : [event.exchange]), ...(event.exchanges ?? [])], data)) return false;
             return true;
         }))
         throw Error('历史活动公告资料无效');

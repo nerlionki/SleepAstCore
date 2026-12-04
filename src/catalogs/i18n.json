@@ -3,6 +3,10 @@
   "locales": {
     "zh-TW": {
       "messages": {
+        "初始习得主技能": "初始習得主技能",
+        "可习得的主技能": "可習得的主技能",
+        "技能发动判定次数": "技能發動判定次數",
+        "额外捡糖概率": "額外撿糖機率",
         "让一只帮手立即完成额外帮忙，并可能使其额外发动一次主技能。获得奖励的概率取决于目标帮手自身的主技能触发率；奖励不可叠加，进行睡眠研究或移营后清除。技能等级奖励数值与目标触发率之间的换算方式尚未确认。": "讓一隻幫手立即完成額外幫忙，並可能使牠額外發動一次主技能。獲得獎勵的機率取決於目標幫手自身的主技能發動率；獎勵不可疊加，進行睡眠研究或移動營地後清除。技能等級獎勵數值與目標發動率之間的換算方式尚未確認。",
         "技能周同乐包S vol.4": "技能週同樂包S vol.4",
         "活动礼包#super-skill-week-vol4-2026-s": "技能週同樂包S vol.4",
@@ -3877,6 +3881,10 @@
     },
     "ja": {
       "messages": {
+        "初始习得主技能": "初期メインスキル",
+        "可习得的主技能": "習得できるメインスキル",
+        "技能发动判定次数": "スキル発動抽選回数",
+        "额外捡糖概率": "追加のアメ獲得確率",
         "让一只帮手立即完成额外帮忙，并可能使其额外发动一次主技能。获得奖励的概率取决于目标帮手自身的主技能触发率；奖励不可叠加，进行睡眠研究或移营后清除。技能等级奖励数值与目标触发率之间的换算方式尚未确认。": "おてつだいポケモン1匹のおてつだいをすぐに完了させ、メインスキルを追加でもう1回発動できるボーナスを付与することがあります。付与確率は対象のメインスキル発生確率に応じて変わります。ボーナスは重複せず、睡眠リサーチまたはフィールド移動で消えます。スキルレベルごとの値と対象の発生確率を結びつける計算式は未確認です。",
         "技能周同乐包S vol.4": "スキルウィークパックS vol.4",
         "活动礼包#super-skill-week-vol4-2026-s": "スキルウィークパックS vol.4",
@@ -7687,6 +7695,10 @@
     },
     "en": {
       "messages": {
+        "初始习得主技能": "Initial Main Skill",
+        "可习得的主技能": "Learnable Main Skills",
+        "技能发动判定次数": "Skill activation rolls",
+        "额外捡糖概率": "Extra candy chance",
         "让一只帮手立即完成额外帮忙，并可能使其额外发动一次主技能。获得奖励的概率取决于目标帮手自身的主技能触发率；奖励不可叠加，进行睡眠研究或移营后清除。技能等级奖励数值与目标触发率之间的换算方式尚未确认。": "Immediately gets extra help from one helper, with a chance to grant it one extra main skill activation. The chance depends on the target’s own main skill trigger rate. The bonus cannot stack and is cleared after sleep research or moving to another site. The formula relating bonus values by skill level to the target’s trigger rate is unconfirmed.",
         "技能周同乐包S vol.4": "Skill Week Bundle Vol. 4 S",
         "活动礼包#super-skill-week-vol4-2026-s": "Skill Week Bundle Vol. 4 S",

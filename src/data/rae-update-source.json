@@ -161,10 +161,10 @@
       "7045": {
         "kind": "pokemon",
         "id": "7045",
-        "targetId": "7045",
+        "targetId": "58001",
         "source": "https://pks.raenonx.cc/zh/pokedex/7045",
-        "fetchedAt": "2026-12-03T10:07:21Z",
-        "title": "Game.PokemonName.7045 - 寶可夢 | Pokémon Sleep 攻略",
+        "fetchedAt": "2026-12-04T11:22:18.965Z",
+        "title": "卡蒂狗（洗翠的樣子） - 寶可夢 | Pokémon Sleep 攻略",
         "data": {
           "pokemon": {
             "id": "7045",
@@ -240,18 +240,24 @@
             ],
             "medalGroup": 1,
             "mythicalSeedItemId": null,
-            "serverSideData": null,
-            "ingredientInfoMap": null,
+            "serverSideData": {
+              "pokemonId": "7045",
+              "ingredients": {
+                "1": [],
+                "30": [],
+                "60": []
+              },
+              "isSleepStyleLeaderExclusion": true,
+              "releasedAt": null
+            },
+            "ingredientInfoMap": {
+              "1": {},
+              "30": {},
+              "60": {}
+            },
             "ingredientIdByCodeName": {},
-            "effectiveIngredients": null,
+            "effectiveIngredients": "$d:6:props:children:1:props:children:props:children:4:props:children:props:data:pokemon:serverSideData:ingredients",
             "effectiveIngredientIds": []
-          },
-          "pokemonProducingParams": {
-            "pokemonId": "7045",
-            "dataCount": "$NaN",
-            "ingredientSplit": 0.2,
-            "skillPercent": 0,
-            "settled": false
           },
           "sleepStyleLinkages": [
             {
@@ -511,6 +517,12 @@
               }
             }
           },
+          "sleepStyleNames": {
+            "7045-1": "伸展睡",
+            "7045-2": "端坐睡",
+            "7045-3": "肚子朝天睡",
+            "onSnorlax": "大肚上睡"
+          },
           "spoRemapDataMap": {
             "10": {
               "meta": {
@@ -704,24 +716,16 @@
                 }
               }
             }
-          },
-          "productionRatesSettled": false,
-          "sleepStyleNames": {
-            "7045-1": null,
-            "7045-2": null,
-            "7045-3": null,
-            "onSnorlax": "大肚上睡"
           }
-        },
-        "deployment": "fe3e171-2026-12-02T02-30-11-06-00"
+        }
       },
       "7046": {
         "kind": "pokemon",
         "id": "7046",
-        "targetId": "7046",
+        "targetId": "59001",
         "source": "https://pks.raenonx.cc/zh/pokedex/7046",
-        "fetchedAt": "2026-12-03T10:07:21Z",
-        "title": "Game.PokemonName.7046 - 寶可夢 | Pokémon Sleep 攻略",
+        "fetchedAt": "2026-12-04T11:22:20.768Z",
+        "title": "風速狗（洗翠的樣子） - 寶可夢 | Pokémon Sleep 攻略",
         "data": {
           "pokemon": {
             "id": "7046",
@@ -782,18 +786,23 @@
             ],
             "medalGroup": 4,
             "mythicalSeedItemId": null,
-            "serverSideData": null,
-            "ingredientInfoMap": null,
+            "serverSideData": {
+              "pokemonId": "7046",
+              "ingredients": {
+                "1": [],
+                "30": [],
+                "60": []
+              },
+              "releasedAt": null
+            },
+            "ingredientInfoMap": {
+              "1": {},
+              "30": {},
+              "60": {}
+            },
             "ingredientIdByCodeName": {},
-            "effectiveIngredients": null,
+            "effectiveIngredients": "$d:6:props:children:1:props:children:props:children:4:props:children:props:data:pokemon:serverSideData:ingredients",
             "effectiveIngredientIds": []
-          },
-          "pokemonProducingParams": {
-            "pokemonId": "7046",
-            "dataCount": "$NaN",
-            "ingredientSplit": 0.2,
-            "skillPercent": 0,
-            "settled": false
           },
           "sleepStyleLinkages": [
             {
@@ -1053,6 +1062,12 @@
               }
             }
           },
+          "sleepStyleNames": {
+            "7046-1": "趴著睡",
+            "7046-2": "端坐睡",
+            "7046-3": "肚子朝天睡",
+            "onSnorlax": "大肚上睡"
+          },
           "spoRemapDataMap": {
             "42": {
               "meta": {
@@ -1198,16 +1213,8 @@
                 }
               }
             }
-          },
-          "productionRatesSettled": false,
-          "sleepStyleNames": {
-            "7046-1": null,
-            "7046-2": null,
-            "7046-3": null,
-            "onSnorlax": "大肚上睡"
           }
-        },
-        "deployment": "fe3e171-2026-12-02T02-30-11-06-00"
+        }
       }
     },
     "ingredient": {

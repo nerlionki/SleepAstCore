@@ -2979,40 +2979,49 @@
           "detail": "初始技能为挥指，可改为习得的能量、食材、疗愈、料理等技能。每次获得 1 颗糖果；6–8 级有 30% 概率额外获得 1–3 颗。",
           "columns": [
             "糖果",
-            "追加"
+            "追加",
+            "额外捡糖概率"
           ],
           "levels": [
             [
               "1",
-              "0"
+              "0",
+              "0%"
             ],
             [
               "1",
-              "0"
+              "0",
+              "0%"
             ],
             [
               "1",
-              "0"
+              "0",
+              "0%"
             ],
             [
               "1",
-              "0"
+              "0",
+              "0%"
             ],
             [
               "1",
-              "0"
+              "0",
+              "0%"
             ],
             [
               "1",
-              "1"
+              "1",
+              "30%"
             ],
             [
               "1",
-              "2"
+              "2",
+              "30%"
             ],
             [
               "1",
-              "3"
+              "3",
+              "30%"
             ]
           ],
           "model": {
@@ -3039,7 +3048,10 @@
                             }
                           ]
                         },
-                        0.3
+                        {
+                          "column": "额外捡糖概率",
+                          "percent": true
+                        }
                       ]
                     }
                   ]
@@ -3075,7 +3087,8 @@
             }
           },
           "imageFile": "mainSkill/34.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "source": "https://pks.raenonx.cc/zh/mainskill/info/34"
         },
         {
           "id": 42,
@@ -3090,39 +3103,98 @@
           "maxLevel": 7,
           "summary": "立即让一只帮手宝可梦完成帮忙，并有机会让它额外发动一次主技能。该奖励无法叠加，会在睡眠研究或移动营地后消失。",
           "columns": [
-            "帮忙次数"
+            "帮忙次数",
+            "技能发动判定次数"
           ],
           "levels": [
             [
+              "3",
+              "1"
+            ],
+            [
+              "3",
+              "2"
+            ],
+            [
+              "4",
+              "2"
+            ],
+            [
+              "4",
               "3"
             ],
             [
-              "3"
-            ],
-            [
+              "5",
               "4"
             ],
             [
-              "4"
-            ],
-            [
+              "6",
               "5"
             ],
             [
+              "7",
               "6"
-            ],
-            [
-              "7"
             ]
           ],
           "imageFile": "mainSkill/42.webp",
-          "imageAvailable": false,
-          "model": null,
-          "source": "https://pks.raenonx.cc/zh/mainskill/info/42"
+          "imageAvailable": true,
+          "model": {
+            "classification": "support",
+            "tags": [],
+            "copyable": true,
+            "comparisonFastPath": false,
+            "effects": [
+              {
+                "op": "sequence",
+                "target": {
+                  "kind": "random",
+                  "count": 1
+                },
+                "effects": [
+                  {
+                    "op": "help",
+                    "amount": {
+                      "column": "帮忙次数"
+                    }
+                  },
+                  {
+                    "op": "skillOnlyHelp",
+                    "profiles": [
+                      "expected"
+                    ],
+                    "amount": {
+                      "column": "技能发动判定次数"
+                    }
+                  },
+                  {
+                    "op": "grantSkillActivation",
+                    "profiles": [
+                      "sampled"
+                    ],
+                    "chance": {
+                      "targetSkillRolls": {
+                        "rate": "effective",
+                        "trials": {
+                          "column": "技能发动判定次数"
+                        }
+                      }
+                    },
+                    "bonusTrigger": "collection"
+                  }
+                ]
+              }
+            ]
+          },
+          "source": "https://pks.raenonx.cc/zh/mainskill/info/42",
+          "sources": {
+            "official": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
+            "image": "https://cdn.raenonx.cc/api/content/pks?src=/images/mainSkill/icon/42.png",
+            "probabilityModel": "依据 RAE 的 helpsSkillOnly 次数，按目标含加成的技能发动率独立抽选。期望模拟将奖励折算为当次的期望发动，抽样模拟保留未领取状态。"
+          }
         }
       ],
       "execution": {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "energyCap": 150,
         "sameSpeciesCap": 5,
         "recursionLimit": 8,

@@ -30981,6 +30981,419 @@
       "estimated": true,
       "sourceMapId": 7,
       "source": "按用户指定暂用 RAE 溪谷风妖精 4★ 的约 236.21M 显示值（2026-11-18，验证中）"
+    },
+    {
+      "key": "greengrass:58001:1:",
+      "internalId": 962,
+      "spoId": 10,
+      "dpr": 2090000,
+      "spo": 55,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 1,
+      "source": "RAE map/1 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greengrass:58001:2:",
+      "internalId": 963,
+      "spoId": 28,
+      "dpr": 10830000,
+      "spo": 285,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 1,
+      "source": "RAE map/1 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greengrass:58001:4:",
+      "internalId": 965,
+      "spoId": 56,
+      "dpr": 62776000,
+      "spo": 1652,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 1,
+      "source": "RAE map/1 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "taupe:58001:1:",
+      "internalId": 962,
+      "spoId": 10,
+      "dpr": 2090000,
+      "spo": 55,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 3,
+      "source": "RAE map/3 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "taupe:58001:2:",
+      "internalId": 963,
+      "spoId": 28,
+      "dpr": 10830000,
+      "spo": 285,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 3,
+      "source": "RAE map/3 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "taupe:58001:3:",
+      "internalId": 964,
+      "spoId": 51,
+      "dpr": 48070000,
+      "spo": 1265,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 3,
+      "source": "RAE map/3 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "taupe:58001:4:",
+      "internalId": 965,
+      "spoId": 56,
+      "dpr": 62776000,
+      "spo": 1652,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 3,
+      "source": "RAE map/3 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "snowdrop:58001:1:",
+      "internalId": 962,
+      "spoId": 10,
+      "dpr": 2090000,
+      "spo": 55,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 4,
+      "source": "RAE map/4 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "snowdrop:58001:2:",
+      "internalId": 963,
+      "spoId": 28,
+      "dpr": 10830000,
+      "spo": 285,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 4,
+      "source": "RAE map/4 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "snowdrop:58001:3:",
+      "internalId": 964,
+      "spoId": 51,
+      "dpr": 48070000,
+      "spo": 1265,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 4,
+      "source": "RAE map/4 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "snowdrop:58001:4:",
+      "internalId": 965,
+      "spoId": 56,
+      "dpr": 62776000,
+      "spo": 1652,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 4,
+      "source": "RAE map/4 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greenex:58001:1:",
+      "internalId": 962,
+      "spoId": 10,
+      "dpr": 16112000,
+      "spo": 424,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10001,
+      "source": "RAE map/10001 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greenex:58001:2:",
+      "internalId": 963,
+      "spoId": 28,
+      "dpr": 44650000,
+      "spo": 1175,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10001,
+      "source": "RAE map/10001 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greenex:58001:3:",
+      "internalId": 964,
+      "spoId": 51,
+      "dpr": 152532000,
+      "spo": 4014,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10001,
+      "source": "RAE map/10001 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greenex:58001:4:",
+      "internalId": 965,
+      "spoId": 56,
+      "dpr": 185858000,
+      "spo": 4891,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10001,
+      "source": "RAE map/10001 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "cyanex:58001:1:",
+      "internalId": 962,
+      "spoId": 10,
+      "dpr": 4256000,
+      "spo": 112,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10002,
+      "source": "RAE map/10002 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "cyanex:58001:2:",
+      "internalId": 963,
+      "spoId": 28,
+      "dpr": 11210000,
+      "spo": 295,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10002,
+      "source": "RAE map/10002 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "cyanex:58001:3:",
+      "internalId": 964,
+      "spoId": 51,
+      "dpr": 49780000,
+      "spo": 1310,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10002,
+      "source": "RAE map/10002 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "cyanex:58001:4:",
+      "internalId": 965,
+      "spoId": 56,
+      "dpr": 65018000,
+      "spo": 1711,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10002,
+      "source": "RAE map/10002 与 pokedex/7045 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greengrass:59001:1:",
+      "internalId": 966,
+      "spoId": 42,
+      "dpr": 28766000,
+      "spo": 757,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 1,
+      "source": "RAE map/1 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greengrass:59001:2:",
+      "internalId": 967,
+      "spoId": 61,
+      "dpr": 81244000,
+      "spo": 2138,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 1,
+      "source": "RAE map/1 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greengrass:59001:4:",
+      "internalId": 969,
+      "spoId": 83,
+      "dpr": 236210000,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 1,
+      "source": "RAE pokedex/7046 关联 SPO 83；暂沿用现有同 SPO 的 RAE 显示估值 236.21M，待按各营地实际值核验（2026-12-04）"
+    },
+    {
+      "key": "taupe:59001:1:",
+      "internalId": 966,
+      "spoId": 42,
+      "dpr": 28766000,
+      "spo": 757,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 3,
+      "source": "RAE map/3 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "taupe:59001:2:",
+      "internalId": 967,
+      "spoId": 61,
+      "dpr": 81244000,
+      "spo": 2138,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 3,
+      "source": "RAE map/3 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "taupe:59001:3:",
+      "internalId": 968,
+      "spoId": 79,
+      "dpr": 195358000,
+      "spo": 5141,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 3,
+      "source": "RAE map/3 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "taupe:59001:4:",
+      "internalId": 969,
+      "spoId": 83,
+      "dpr": 236210000,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 3,
+      "source": "RAE pokedex/7046 关联 SPO 83；暂沿用现有同 SPO 的 RAE 显示估值 236.21M，待按各营地实际值核验（2026-12-04）"
+    },
+    {
+      "key": "snowdrop:59001:1:",
+      "internalId": 966,
+      "spoId": 42,
+      "dpr": 28766000,
+      "spo": 757,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 4,
+      "source": "RAE map/4 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "snowdrop:59001:2:",
+      "internalId": 967,
+      "spoId": 61,
+      "dpr": 81244000,
+      "spo": 2138,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 4,
+      "source": "RAE map/4 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "snowdrop:59001:3:",
+      "internalId": 968,
+      "spoId": 79,
+      "dpr": 195358000,
+      "spo": 5141,
+      "settled": true,
+      "estimated": false,
+      "sourceMapId": 4,
+      "source": "RAE map/4 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "snowdrop:59001:4:",
+      "internalId": 969,
+      "spoId": 83,
+      "dpr": 236210000,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 4,
+      "source": "RAE pokedex/7046 关联 SPO 83；暂沿用现有同 SPO 的 RAE 显示估值 236.21M，待按各营地实际值核验（2026-12-04）"
+    },
+    {
+      "key": "greenex:59001:1:",
+      "internalId": 966,
+      "spoId": 42,
+      "dpr": 99218000,
+      "spo": 2611,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10001,
+      "source": "RAE map/10001 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greenex:59001:2:",
+      "internalId": 967,
+      "spoId": 61,
+      "dpr": 230470000,
+      "spo": 6065,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10001,
+      "source": "RAE map/10001 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greenex:59001:3:",
+      "internalId": 968,
+      "spoId": 79,
+      "dpr": 497268000,
+      "spo": 13086,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10001,
+      "source": "RAE map/10001 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "greenex:59001:4:",
+      "internalId": 969,
+      "spoId": 83,
+      "dpr": 236210000,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10001,
+      "source": "RAE pokedex/7046 关联 SPO 83；暂沿用现有同 SPO 的 RAE 显示估值 236.21M，待按各营地实际值核验（2026-12-04）"
+    },
+    {
+      "key": "cyanex:59001:1:",
+      "internalId": 966,
+      "spoId": 42,
+      "dpr": 29792000,
+      "spo": 784,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10002,
+      "source": "RAE map/10002 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "cyanex:59001:2:",
+      "internalId": 967,
+      "spoId": 61,
+      "dpr": 84132000,
+      "spo": 2214,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10002,
+      "source": "RAE map/10002 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "cyanex:59001:3:",
+      "internalId": 968,
+      "spoId": 79,
+      "dpr": 202274000,
+      "spo": 5323,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10002,
+      "source": "RAE map/10002 与 pokedex/7046 DPR 参考值（2026-12-04）"
+    },
+    {
+      "key": "cyanex:59001:4:",
+      "internalId": 969,
+      "spoId": 83,
+      "dpr": 236210000,
+      "settled": false,
+      "estimated": true,
+      "sourceMapId": 10002,
+      "source": "RAE pokedex/7046 关联 SPO 83；暂沿用现有同 SPO 的 RAE 显示估值 236.21M，待按各营地实际值核验（2026-12-04）"
     }
   ],
   "incrementalUpdates": [
@@ -31072,6 +31485,25 @@
         "sourceMapId": 7,
         "mapRows": 5
       }
+    },
+    {
+      "verifiedAt": "2026-12-04",
+      "pokemon": [
+        58001,
+        59001
+      ],
+      "sources": [
+        "https://pks.raenonx.cc/zh/pokedex/7045",
+        "https://pks.raenonx.cc/zh/pokedex/7046",
+        "https://pks.raenonx.cc/zh/map/1",
+        "https://pks.raenonx.cc/zh/map/3",
+        "https://pks.raenonx.cc/zh/map/4",
+        "https://pks.raenonx.cc/zh/map/10001",
+        "https://pks.raenonx.cc/zh/map/10002"
+      ],
+      "rows": 38,
+      "regularSettledRows": 19,
+      "policy": "使用对应营地的 RAE SPO 参考值；EX 及缺映射的 SPO 83 标记为待验证。"
     }
   ]
 }
