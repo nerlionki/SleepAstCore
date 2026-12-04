@@ -12069,13 +12069,62 @@
         },
         {
           "id": "hisuian-help-and-skill-bonus",
-          "name": "新主技能：立即帮忙与主技能发动奖励",
+          "name": "Skillful Help S",
           "status": "requires-input",
           "domains": [
             "production"
           ],
-          "source": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
-          "description": "让一只帮手立刻完成帮忙，并可能使其额外发动一次主技能。概率按目标而异；已获奖励者不可叠加，睡眠研究或移营后清除。官方未公布名称、运行编号和各目标的概率。"
+          "source": "https://www.pokemonsleep.net/en/news/343537393738363838353932343132363736/",
+          "description": "让一只帮手立即完成额外帮忙，并可能使其额外发动一次主技能。获得奖励的概率取决于目标帮手自身的主技能触发率；奖励不可叠加，进行睡眠研究或移营后清除。技能等级奖励数值与目标触发率之间的换算方式尚未确认。",
+          "parameters": {
+            "skillName": "Skillful Help S",
+            "pokemonImageIds": [
+              58001,
+              59001
+            ],
+            "levels": [
+              {
+                "level": 1,
+                "extraHelp": 3,
+                "mainSkillActivationBonus": 1
+              },
+              {
+                "level": 2,
+                "extraHelp": 3,
+                "mainSkillActivationBonus": 2
+              },
+              {
+                "level": 3,
+                "extraHelp": 4,
+                "mainSkillActivationBonus": 2
+              },
+              {
+                "level": 4,
+                "extraHelp": 4,
+                "mainSkillActivationBonus": 3
+              },
+              {
+                "level": 5,
+                "extraHelp": 5,
+                "mainSkillActivationBonus": 4
+              },
+              {
+                "level": 6,
+                "extraHelp": 6,
+                "mainSkillActivationBonus": 5
+              },
+              {
+                "level": 7,
+                "extraHelp": 7,
+                "mainSkillActivationBonus": 6
+              }
+            ],
+            "mainSkillActivationBonusUnit": null,
+            "levelTableSource": {
+              "kind": "user-provided-screenshot",
+              "checkedOn": "2026-12-03"
+            }
+          }
         }
       ],
       "sources": [

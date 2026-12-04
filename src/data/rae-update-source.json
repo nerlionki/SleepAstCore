@@ -143,6 +143,1059 @@
     "pikachuPurple": "RAE 9001-2 的帮速、食材池、食材率21.8%、技能率2.8%与项目万圣节皮卡丘一致；不重复创建独立产量条目。"
   },
   "fetchedRecords": {
+    "pokemon": {
+      "7045": {
+        "kind": "pokemon",
+        "id": "7045",
+        "targetId": "7045",
+        "source": "https://pks.raenonx.cc/zh/pokedex/7045",
+        "fetchedAt": "2026-12-03T10:07:21Z",
+        "title": "Game.PokemonName.7045 - 寶可夢 | Pokémon Sleep 攻略",
+        "data": {
+          "pokemon": {
+            "id": "7045",
+            "pokedexId": 7045,
+            "basePokedexId": 58,
+            "internalId": 7045,
+            "currentPattern": {
+              "pokemonId": "7045",
+              "patternId": 1,
+              "i18nId": "1"
+            },
+            "type": 13,
+            "sleepType": 1,
+            "stats": {
+              "maxCarry": 9,
+              "friendshipPoints": 5,
+              "recruit": {
+                "exp": 98,
+                "shards": 140
+              },
+              "transfer": {
+                "candy": 5
+              }
+            },
+            "berry": 13,
+            "evolution": {
+              "next": [
+                {
+                  "id": "7046",
+                  "conditions": [
+                    {
+                      "type": "candy",
+                      "count": 80
+                    },
+                    {
+                      "type": "item",
+                      "item": 22,
+                      "count": 1
+                    }
+                  ]
+                }
+              ],
+              "stage": 1,
+              "previous": null,
+              "stageToFinal": 1,
+              "evoLineId": 7045
+            },
+            "expType": 1,
+            "specialInfo": null,
+            "candyRefId": 32,
+            "incense": [
+              {
+                "map": [
+                  1,
+                  3,
+                  4,
+                  10001,
+                  10002
+                ],
+                "releaseEpochSec": 1796655600,
+                "isAvailableInEvent": true
+              }
+            ],
+            "phases": [
+              1
+            ],
+            "patterns": [
+              {
+                "pokemonId": "7045",
+                "patternId": 1,
+                "i18nId": "1"
+              }
+            ],
+            "medalGroup": 1,
+            "mythicalSeedItemId": null,
+            "serverSideData": null,
+            "ingredientInfoMap": null,
+            "ingredientIdByCodeName": {},
+            "effectiveIngredients": null,
+            "effectiveIngredientIds": []
+          },
+          "pokemonProducingParams": {
+            "pokemonId": "7045",
+            "dataCount": "$NaN",
+            "ingredientSplit": 0.2,
+            "skillPercent": 0,
+            "settled": false
+          },
+          "sleepStyleLinkages": [
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 1,
+              "sleepStyleInternalId": 962,
+              "minSnorlaxRank": {
+                "title": 2,
+                "number": 2
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 1,
+              "sleepStyleInternalId": 963,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 1,
+              "sleepStyleInternalId": 965,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 2
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 3,
+              "sleepStyleInternalId": 962,
+              "minSnorlaxRank": {
+                "title": 1,
+                "number": 3
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 3,
+              "sleepStyleInternalId": 963,
+              "minSnorlaxRank": {
+                "title": 2,
+                "number": 2
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 3,
+              "sleepStyleInternalId": 964,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 3
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 3,
+              "sleepStyleInternalId": 965,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 4,
+              "sleepStyleInternalId": 962,
+              "minSnorlaxRank": {
+                "title": 1,
+                "number": 2
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 4,
+              "sleepStyleInternalId": 963,
+              "minSnorlaxRank": {
+                "title": 2,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 4,
+              "sleepStyleInternalId": 964,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 2
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 4,
+              "sleepStyleInternalId": 965,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 10001,
+              "sleepStyleInternalId": 962,
+              "minSnorlaxRank": {
+                "title": 1,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 10001,
+              "sleepStyleInternalId": 963,
+              "minSnorlaxRank": {
+                "title": 2,
+                "number": 3
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 10001,
+              "sleepStyleInternalId": 964,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 4
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 10001,
+              "sleepStyleInternalId": 965,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 10002,
+              "sleepStyleInternalId": 962,
+              "minSnorlaxRank": {
+                "title": 1,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 10002,
+              "sleepStyleInternalId": 963,
+              "minSnorlaxRank": {
+                "title": 2,
+                "number": 3
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 10002,
+              "sleepStyleInternalId": 964,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 4
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7045,
+              "mapId": 10002,
+              "sleepStyleInternalId": 965,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 5
+              }
+            }
+          ],
+          "sleepStyleBaseDataMap": {
+            "962": {
+              "internalId": 962,
+              "i18nKey": "7045-1",
+              "pokedexId": 7045,
+              "rarity": 1,
+              "subId": 1,
+              "isOnSnorlax": false,
+              "isGrouped": false,
+              "spoId": 10,
+              "noSpawnBeforeEpochSec": null,
+              "rewards": {
+                "researchExp": 98,
+                "shards": 140,
+                "candy": 4
+              }
+            },
+            "963": {
+              "internalId": 963,
+              "i18nKey": "7045-2",
+              "pokedexId": 7045,
+              "rarity": 2,
+              "subId": 2,
+              "isOnSnorlax": false,
+              "isGrouped": false,
+              "spoId": 28,
+              "noSpawnBeforeEpochSec": null,
+              "rewards": {
+                "researchExp": 552,
+                "shards": 789,
+                "candy": 6
+              }
+            },
+            "964": {
+              "internalId": 964,
+              "i18nKey": "7045-3",
+              "pokedexId": 7045,
+              "rarity": 3,
+              "subId": 3,
+              "isOnSnorlax": false,
+              "isGrouped": false,
+              "spoId": 51,
+              "noSpawnBeforeEpochSec": null,
+              "rewards": {
+                "researchExp": 2785,
+                "shards": 3976,
+                "candy": 9
+              }
+            },
+            "965": {
+              "internalId": 965,
+              "i18nKey": "onSnorlax",
+              "pokedexId": 7045,
+              "rarity": 4,
+              "subId": 4,
+              "isOnSnorlax": true,
+              "isGrouped": false,
+              "spoId": 56,
+              "noSpawnBeforeEpochSec": null,
+              "rewards": {
+                "researchExp": 4032,
+                "shards": 5757,
+                "candy": 10
+              }
+            }
+          },
+          "spoRemapDataMap": {
+            "10": {
+              "meta": {
+                "spoId": 10,
+                "regular": {
+                  "legacySpo": {
+                    "start": 55,
+                    "end": 55
+                  },
+                  "minSource": null,
+                  "maxSource": null,
+                  "referenceOverride": null
+                },
+                "ex": {
+                  "10001": {
+                    "legacySpo": {
+                      "end": 424
+                    },
+                    "maxSource": "(Auto Longlong EX SPO Export @ 2025-12-28 01:17 UTC+08:00 - unrounded SPO = 423.91105261999996)",
+                    "referenceOverride": 424,
+                    "multiplier": 7.707473683999999
+                  },
+                  "10002": {
+                    "legacySpo": {
+                      "end": 112
+                    },
+                    "referenceOverride": 112,
+                    "multiplier": 2.0407784688995214,
+                    "maxSource": "(Longlong EX SPO correction 2026-11-22: replay excluding the 2026-09-09 Squirtle report. Unrounded SPO = 112.24281578947368)"
+                  }
+                }
+              },
+              "computed": {
+                "regular": {
+                  "reference": 55,
+                  "isSettled": true
+                },
+                "ex": {
+                  "10001": {
+                    "reference": 424,
+                    "isSettled": false
+                  },
+                  "10002": {
+                    "reference": 112,
+                    "isSettled": false
+                  }
+                }
+              }
+            },
+            "28": {
+              "meta": {
+                "spoId": 28,
+                "regular": {
+                  "legacySpo": {
+                    "start": 285,
+                    "end": 285
+                  },
+                  "minSource": null,
+                  "maxSource": null,
+                  "referenceOverride": null
+                },
+                "ex": {
+                  "10001": {
+                    "legacySpo": {
+                      "end": 1175
+                    },
+                    "maxSource": "(Auto Longlong EX SPO Export @ 2026-11-21 07:01 UTC+00:00 - unrounded SPO = 1175.2618421052632)",
+                    "referenceOverride": 1175,
+                    "multiplier": 4.123725761772853
+                  },
+                  "10002": {
+                    "legacySpo": {
+                      "end": 295
+                    },
+                    "maxSource": "(Longlong EX SPO correction 2026-11-22: replay excluding the 2026-09-09 Squirtle report. Unrounded SPO = 295.1066666666667)",
+                    "referenceOverride": 295,
+                    "multiplier": 1.0354619883040936
+                  }
+                }
+              },
+              "computed": {
+                "regular": {
+                  "reference": 285,
+                  "isSettled": true
+                },
+                "ex": {
+                  "10001": {
+                    "reference": 1175,
+                    "isSettled": false
+                  },
+                  "10002": {
+                    "reference": 295,
+                    "isSettled": false
+                  }
+                }
+              }
+            },
+            "51": {
+              "meta": {
+                "spoId": 51,
+                "regular": {
+                  "legacySpo": {
+                    "start": 1265,
+                    "end": 1265
+                  },
+                  "minSource": null,
+                  "maxSource": null,
+                  "referenceOverride": null
+                },
+                "ex": {
+                  "10001": {
+                    "legacySpo": {
+                      "end": 4014
+                    },
+                    "maxSource": "(Auto Longlong EX SPO Export @ 2026-11-21 07:01 UTC+00:00 - unrounded SPO = 4014.1494736842105)",
+                    "referenceOverride": 4014,
+                    "multiplier": 3.173240690659455
+                  },
+                  "10002": {
+                    "legacySpo": {
+                      "end": 1310
+                    },
+                    "maxSource": "(Longlong EX SPO correction 2026-11-22: replay excluding the 2026-09-09 Squirtle report. Unrounded SPO = 1309.8594152046785)",
+                    "referenceOverride": 1310,
+                    "multiplier": 1.0354619883040936
+                  }
+                }
+              },
+              "computed": {
+                "regular": {
+                  "reference": 1265,
+                  "isSettled": true
+                },
+                "ex": {
+                  "10001": {
+                    "reference": 4014,
+                    "isSettled": false
+                  },
+                  "10002": {
+                    "reference": 1310,
+                    "isSettled": false
+                  }
+                }
+              }
+            },
+            "56": {
+              "meta": {
+                "spoId": 56,
+                "regular": {
+                  "legacySpo": {
+                    "start": 1652,
+                    "end": 1652
+                  },
+                  "minSource": null,
+                  "maxSource": null,
+                  "referenceOverride": null
+                },
+                "ex": {
+                  "10001": {
+                    "legacySpo": {
+                      "end": 4891
+                    },
+                    "maxSource": "(Auto Longlong EX SPO Export @ 2025-12-13 21:03 UTC+08:00 - unrounded SPO = 4891.284210036)",
+                    "referenceOverride": 4891,
+                    "multiplier": 2.960825793
+                  },
+                  "10002": {
+                    "legacySpo": {
+                      "end": 1711
+                    },
+                    "maxSource": "(Longlong EX SPO correction 2026-11-22: replay excluding the 2026-09-09 Squirtle report. Unrounded SPO = 1710.5832046783628)",
+                    "referenceOverride": 1711,
+                    "multiplier": 1.0354619883040936
+                  }
+                }
+              },
+              "computed": {
+                "regular": {
+                  "reference": 1652,
+                  "isSettled": true
+                },
+                "ex": {
+                  "10001": {
+                    "reference": 4891,
+                    "isSettled": false
+                  },
+                  "10002": {
+                    "reference": 1711,
+                    "isSettled": false
+                  }
+                }
+              }
+            }
+          },
+          "productionRatesSettled": false,
+          "sleepStyleNames": {
+            "7045-1": null,
+            "7045-2": null,
+            "7045-3": null,
+            "onSnorlax": "大肚上睡"
+          }
+        },
+        "deployment": "fe3e171-2026-12-02T02-30-11-06-00"
+      },
+      "7046": {
+        "kind": "pokemon",
+        "id": "7046",
+        "targetId": "7046",
+        "source": "https://pks.raenonx.cc/zh/pokedex/7046",
+        "fetchedAt": "2026-12-03T10:07:21Z",
+        "title": "Game.PokemonName.7046 - 寶可夢 | Pokémon Sleep 攻略",
+        "data": {
+          "pokemon": {
+            "id": "7046",
+            "pokedexId": 7046,
+            "basePokedexId": 59,
+            "internalId": 7046,
+            "currentPattern": {
+              "pokemonId": "7046",
+              "patternId": 1,
+              "i18nId": "1"
+            },
+            "type": 13,
+            "sleepType": 1,
+            "stats": {
+              "maxCarry": 17,
+              "friendshipPoints": 20,
+              "recruit": {
+                "exp": 1304,
+                "shards": 1863
+              },
+              "transfer": {
+                "candy": 10
+              }
+            },
+            "berry": 13,
+            "evolution": {
+              "next": [],
+              "stage": 2,
+              "previous": "7045",
+              "stageToFinal": 0,
+              "evoLineId": 7045
+            },
+            "expType": 1,
+            "specialInfo": null,
+            "candyRefId": 32,
+            "incense": [
+              {
+                "map": [
+                  1,
+                  3,
+                  4,
+                  10001,
+                  10002
+                ],
+                "releaseEpochSec": 1796655600,
+                "isAvailableInEvent": false
+              }
+            ],
+            "phases": [
+              1
+            ],
+            "patterns": [
+              {
+                "pokemonId": "7046",
+                "patternId": 1,
+                "i18nId": "1"
+              }
+            ],
+            "medalGroup": 4,
+            "mythicalSeedItemId": null,
+            "serverSideData": null,
+            "ingredientInfoMap": null,
+            "ingredientIdByCodeName": {},
+            "effectiveIngredients": null,
+            "effectiveIngredientIds": []
+          },
+          "pokemonProducingParams": {
+            "pokemonId": "7046",
+            "dataCount": "$NaN",
+            "ingredientSplit": 0.2,
+            "skillPercent": 0,
+            "settled": false
+          },
+          "sleepStyleLinkages": [
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 1,
+              "sleepStyleInternalId": 966,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 8
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 1,
+              "sleepStyleInternalId": 967,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 12
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 1,
+              "sleepStyleInternalId": 969,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 13
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 3,
+              "sleepStyleInternalId": 966,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 4
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 3,
+              "sleepStyleInternalId": 967,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 8
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 3,
+              "sleepStyleInternalId": 968,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 14
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 3,
+              "sleepStyleInternalId": 969,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 9
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 4,
+              "sleepStyleInternalId": 966,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 3
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 4,
+              "sleepStyleInternalId": 967,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 7
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 4,
+              "sleepStyleInternalId": 968,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 13
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 4,
+              "sleepStyleInternalId": 969,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 8
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 10001,
+              "sleepStyleInternalId": 966,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 10001,
+              "sleepStyleInternalId": 967,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 3
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 10001,
+              "sleepStyleInternalId": 968,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 11
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 10001,
+              "sleepStyleInternalId": 969,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 12
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 10002,
+              "sleepStyleInternalId": 966,
+              "minSnorlaxRank": {
+                "title": 3,
+                "number": 1
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 10002,
+              "sleepStyleInternalId": 967,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 2
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 10002,
+              "sleepStyleInternalId": 968,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 9
+              }
+            },
+            {
+              "type": "regular",
+              "pokedexId": 7046,
+              "mapId": 10002,
+              "sleepStyleInternalId": 969,
+              "minSnorlaxRank": {
+                "title": 4,
+                "number": 10
+              }
+            }
+          ],
+          "sleepStyleBaseDataMap": {
+            "966": {
+              "internalId": 966,
+              "i18nKey": "7046-1",
+              "pokedexId": 7046,
+              "rarity": 1,
+              "subId": 1,
+              "isOnSnorlax": false,
+              "isGrouped": false,
+              "spoId": 42,
+              "noSpawnBeforeEpochSec": null,
+              "rewards": {
+                "researchExp": 1304,
+                "shards": 1863,
+                "candy": 8
+              }
+            },
+            "967": {
+              "internalId": 967,
+              "i18nKey": "7046-2",
+              "pokedexId": 7046,
+              "rarity": 2,
+              "subId": 2,
+              "isOnSnorlax": false,
+              "isGrouped": false,
+              "spoId": 61,
+              "noSpawnBeforeEpochSec": null,
+              "rewards": {
+                "researchExp": 4116,
+                "shards": 5877,
+                "candy": 10
+              }
+            },
+            "968": {
+              "internalId": 968,
+              "i18nKey": "7046-3",
+              "pokedexId": 7046,
+              "rarity": 3,
+              "subId": 3,
+              "isOnSnorlax": false,
+              "isGrouped": false,
+              "spoId": 79,
+              "noSpawnBeforeEpochSec": null,
+              "rewards": {
+                "researchExp": 11309,
+                "shards": 16144,
+                "candy": 13
+              }
+            },
+            "969": {
+              "internalId": 969,
+              "i18nKey": "onSnorlax",
+              "pokedexId": 7046,
+              "rarity": 4,
+              "subId": 4,
+              "isOnSnorlax": true,
+              "isGrouped": false,
+              "spoId": 83,
+              "noSpawnBeforeEpochSec": null,
+              "rewards": {
+                "researchExp": 15163,
+                "shards": 21646,
+                "candy": 14
+              }
+            }
+          },
+          "spoRemapDataMap": {
+            "42": {
+              "meta": {
+                "spoId": 42,
+                "regular": {
+                  "legacySpo": {
+                    "start": 757,
+                    "end": 757
+                  },
+                  "minSource": null,
+                  "maxSource": null,
+                  "referenceOverride": null
+                },
+                "ex": {
+                  "10001": {
+                    "legacySpo": {
+                      "end": 2611
+                    },
+                    "maxSource": "(Auto Longlong EX SPO Export @ 2026-11-21 07:01 UTC+00:00 - unrounded SPO = 2610.5231842105263)",
+                    "referenceOverride": 2611,
+                    "multiplier": 3.448511471876521
+                  },
+                  "10002": {
+                    "legacySpo": {
+                      "end": 784
+                    },
+                    "maxSource": "(Longlong EX SPO correction 2026-11-22: replay excluding the 2026-09-09 Squirtle report. Unrounded SPO = 783.8447251461989)",
+                    "referenceOverride": 784,
+                    "multiplier": 1.0354619883040936
+                  }
+                }
+              },
+              "computed": {
+                "regular": {
+                  "reference": 757,
+                  "isSettled": true
+                },
+                "ex": {
+                  "10001": {
+                    "reference": 2611,
+                    "isSettled": false
+                  },
+                  "10002": {
+                    "reference": 784,
+                    "isSettled": false
+                  }
+                }
+              }
+            },
+            "61": {
+              "meta": {
+                "spoId": 61,
+                "regular": {
+                  "legacySpo": {
+                    "start": 2138,
+                    "end": 2138
+                  },
+                  "minSource": null,
+                  "maxSource": null,
+                  "referenceOverride": null
+                },
+                "ex": {
+                  "10001": {
+                    "legacySpo": {
+                      "end": 6065
+                    },
+                    "maxSource": "(Auto Longlong EX SPO Export @ 2026-11-21 07:01 UTC+00:00 - unrounded SPO = 6064.608830725462)",
+                    "referenceOverride": 6065,
+                    "multiplier": 2.836580369843528
+                  },
+                  "10002": {
+                    "legacySpo": {
+                      "end": 2214
+                    },
+                    "maxSource": "(Longlong EX SPO correction 2026-11-22: replay excluding the 2026-09-09 Squirtle report. Unrounded SPO = 2213.817730994152)",
+                    "referenceOverride": 2214,
+                    "multiplier": 1.0354619883040936
+                  }
+                }
+              },
+              "computed": {
+                "regular": {
+                  "reference": 2138,
+                  "isSettled": true
+                },
+                "ex": {
+                  "10001": {
+                    "reference": 6065,
+                    "isSettled": false
+                  },
+                  "10002": {
+                    "reference": 2214,
+                    "isSettled": false
+                  }
+                }
+              }
+            },
+            "79": {
+              "meta": {
+                "spoId": 79,
+                "regular": {
+                  "legacySpo": {
+                    "start": 5141,
+                    "end": 5141
+                  },
+                  "minSource": "https://discord.com/channels/1138701819464392744/1292301068071469107/1399289239606263828",
+                  "maxSource": "https://discord.com/channels/1138701819464392744/1292301068071469107/1399289239606263828",
+                  "referenceOverride": null
+                },
+                "ex": {
+                  "10001": {
+                    "legacySpo": {
+                      "end": 13086
+                    },
+                    "maxSource": "(Auto Longlong EX SPO Export @ 2026-11-21 07:01 UTC+00:00 - unrounded SPO = 13086.076606565919)",
+                    "referenceOverride": 13086,
+                    "multiplier": 2.5454340802501303
+                  },
+                  "10002": {
+                    "legacySpo": {
+                      "end": 5323
+                    },
+                    "maxSource": "(Longlong EX SPO correction 2026-11-22: replay excluding the 2026-09-09 Squirtle report. Unrounded SPO = 5323.310081871346)",
+                    "referenceOverride": 5323,
+                    "multiplier": 1.0354619883040936
+                  }
+                }
+              },
+              "computed": {
+                "regular": {
+                  "reference": 5141,
+                  "isSettled": true
+                },
+                "ex": {
+                  "10001": {
+                    "reference": 13086,
+                    "isSettled": false
+                  },
+                  "10002": {
+                    "reference": 5323,
+                    "isSettled": false
+                  }
+                }
+              }
+            }
+          },
+          "productionRatesSettled": false,
+          "sleepStyleNames": {
+            "7046-1": null,
+            "7046-2": null,
+            "7046-3": null,
+            "onSnorlax": "大肚上睡"
+          }
+        },
+        "deployment": "fe3e171-2026-12-02T02-30-11-06-00"
+      }
+    },
     "ingredient": {
       "19": {
         "kind": "ingredient",
