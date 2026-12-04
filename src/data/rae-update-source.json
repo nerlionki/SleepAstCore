@@ -123,10 +123,24 @@
     ],
     "policy": "用户要求先接入 10:03 补查结果。两只的帮速、主技能和食材槽已达到连续三轮一致；概率采用当时 RAE 标为已确认的社区实测值。木棉球食材率 20.0% 与原占位数值相同，来源确认状态已变化。睡姿 DPR 仍按定时检查核实。",
     "pokemon": [
-      { "id": 546, "ingredientRate": 0.2, "skillRate": 0.035, "raeSampleCount": 12 },
-      { "id": 547, "ingredientRate": 0.199, "skillRate": 0.038, "raeSampleCount": 10 }
+      {
+        "id": 546,
+        "ingredientRate": 0.2,
+        "skillRate": 0.035,
+        "raeSampleCount": 12
+      },
+      {
+        "id": 547,
+        "ingredientRate": 0.199,
+        "skillRate": 0.038,
+        "raeSampleCount": 10
+      }
     ],
-    "ingredient": { "id": 20, "energy": 112, "shards": 4 },
+    "ingredient": {
+      "id": 20,
+      "energy": 112,
+      "shards": 4
+    },
     "ingredientRankings": "使用 SleepAstCore 当前资料和客户端现有食材 Top 3 算法重算。采用 Lv.70、五层帮忙奖励和 2000 小时勋章，关闭活动加成，不计主技能直接发放的食材。prod/test 的一口坚果与嫩亮酪梨榜单随生产资料同步更新。"
   },
   "audit": {
@@ -1221,6 +1235,166 @@
           "id": 20,
           "energy": 112,
           "price": 4
+        }
+      }
+    },
+    "main-skill": {
+      "42": {
+        "kind": "main-skill",
+        "id": "42",
+        "targetId": "42",
+        "source": "https://pks.raenonx.cc/zh/mainskill/info/42",
+        "fetchedAt": "2026-12-04T05:38:23.776Z",
+        "title": "幫手照應S - 主技能 | Pokémon Sleep 攻略",
+        "data": {
+          "id": 42,
+          "effectTypeId": 34,
+          "releaseEpochSec": 1796655600,
+          "i18nKey": {
+            "name": "39",
+            "desc": "39"
+          },
+          "maxLevel": 7,
+          "skillValue": {
+            "byLevel": [
+              {
+                "level": 1,
+                "data": 880
+              },
+              {
+                "level": 2,
+                "data": 1251
+              },
+              {
+                "level": 3,
+                "data": 1726
+              },
+              {
+                "level": 4,
+                "data": 2383
+              },
+              {
+                "level": 5,
+                "data": 3290
+              },
+              {
+                "level": 6,
+                "data": 4546
+              },
+              {
+                "level": 7,
+                "data": 5843
+              }
+            ]
+          },
+          "effect": {
+            "helpsExclSkill": {
+              "byLevel": [
+                {
+                  "level": 1,
+                  "data": {
+                    "target": "random1",
+                    "count": 3
+                  }
+                },
+                {
+                  "level": 2,
+                  "data": {
+                    "target": "random1",
+                    "count": 3
+                  }
+                },
+                {
+                  "level": 3,
+                  "data": {
+                    "target": "random1",
+                    "count": 4
+                  }
+                },
+                {
+                  "level": 4,
+                  "data": {
+                    "target": "random1",
+                    "count": 4
+                  }
+                },
+                {
+                  "level": 5,
+                  "data": {
+                    "target": "random1",
+                    "count": 5
+                  }
+                },
+                {
+                  "level": 6,
+                  "data": {
+                    "target": "random1",
+                    "count": 6
+                  }
+                },
+                {
+                  "level": 7,
+                  "data": {
+                    "target": "random1",
+                    "count": 7
+                  }
+                }
+              ]
+            },
+            "helpsSkillOnly": {
+              "byLevel": [
+                {
+                  "level": 1,
+                  "data": {
+                    "target": "random1",
+                    "count": 1
+                  }
+                },
+                {
+                  "level": 2,
+                  "data": {
+                    "target": "random1",
+                    "count": 2
+                  }
+                },
+                {
+                  "level": 3,
+                  "data": {
+                    "target": "random1",
+                    "count": 2
+                  }
+                },
+                {
+                  "level": 4,
+                  "data": {
+                    "target": "random1",
+                    "count": 3
+                  }
+                },
+                {
+                  "level": 5,
+                  "data": {
+                    "target": "random1",
+                    "count": 4
+                  }
+                },
+                {
+                  "level": 6,
+                  "data": {
+                    "target": "random1",
+                    "count": 5
+                  }
+                },
+                {
+                  "level": 7,
+                  "data": {
+                    "target": "random1",
+                    "count": 6
+                  }
+                }
+              ]
+            }
+          }
         }
       }
     }
