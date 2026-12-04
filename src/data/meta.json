@@ -127,6 +127,44 @@
         "runtimeId": null,
         "specialty": null,
         "production": null,
+        "berry": "文柚果",
+        "carry": 9,
+        "friendship": 5,
+        "medalGroup": 1,
+        "mainSkill": "Skillful Help S",
+        "evolution": {
+          "candy": 80,
+          "next": "风速狗（洗翠的样子）",
+          "itemId": 22
+        },
+        "nationalDex": 58,
+        "sources": [
+          {
+            "kind": "raenonx",
+            "url": "https://pks.raenonx.cc/zh/pokedex/7045",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "nationalDex",
+              "berry",
+              "carry",
+              "friendship",
+              "medalGroup",
+              "evolution"
+            ]
+          },
+          {
+            "kind": "serebii",
+            "url": "https://www.serebii.net/pokemonsleep/pokemon/hisuiangrowlithe.shtml",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "mainSkill",
+              "berry",
+              "carry",
+              "friendship",
+              "evolution"
+            ]
+          }
+        ],
         "sleepStyles": null,
         "unknownFields": [
           "runtimeId",
@@ -158,6 +196,42 @@
         "runtimeId": null,
         "specialty": null,
         "production": null,
+        "berry": "文柚果",
+        "carry": 17,
+        "friendship": 20,
+        "medalGroup": 4,
+        "mainSkill": "Skillful Help S",
+        "evolution": {
+          "previous": "卡蒂狗（洗翠的样子）"
+        },
+        "nationalDex": 59,
+        "sources": [
+          {
+            "kind": "raenonx",
+            "url": "https://pks.raenonx.cc/zh/pokedex/7046",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "nationalDex",
+              "berry",
+              "carry",
+              "friendship",
+              "medalGroup",
+              "evolution"
+            ]
+          },
+          {
+            "kind": "serebii",
+            "url": "https://www.serebii.net/pokemonsleep/pokemon/hisuianarcanine.shtml",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "mainSkill",
+              "berry",
+              "carry",
+              "friendship",
+              "evolution"
+            ]
+          }
+        ],
         "sleepStyles": null,
         "unknownFields": [
           "runtimeId",
