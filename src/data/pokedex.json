@@ -8344,12 +8344,30 @@
     ],
     "higherEncounterRateIsland": "cyanex",
     "runtimeId": null,
-    "specialty": null,
+    "specialty": "技能型",
     "berry": "文柚果",
+    "baseBerryCount": 1,
     "carry": 9,
     "interval": 4400,
     "ingredientRate": 0.141,
     "skillRate": 0.049,
+    "ingredients": [
+      {
+        "id": 6,
+        "name": "火辣香草",
+        "amounts": [1, 2, 4]
+      },
+      {
+        "id": 2,
+        "name": "品鲜蘑菇",
+        "amounts": [2, 3]
+      },
+      {
+        "id": 11,
+        "name": "暖暖姜",
+        "amounts": [4]
+      }
+    ],
     "friendship": 5,
     "medalGroup": 1,
     "evolution": {
@@ -8378,6 +8396,12 @@
         ]
       },
       {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/7045",
+        "checkedOn": "2026-12-07",
+        "fields": ["specialty", "baseBerryCount", "ingredients"]
+      },
+      {
         "kind": "serebii",
         "url": "https://www.serebii.net/pokemonsleep/pokemon/hisuiangrowlithe.shtml",
         "checkedOn": "2026-12-03",
@@ -8392,7 +8416,6 @@
     ],
     "unknownFields": [
       "runtimeId",
-      "specialty",
       "production"
     ],
     "imageSource": "https://www.serebii.net/pokemonsleep/pokemon/58-hisuiangrowlithe.png",
@@ -8417,10 +8440,30 @@
     ],
     "higherEncounterRateIsland": "cyanex",
     "runtimeId": null,
-    "specialty": null,
+    "specialty": "技能型",
     "berry": "文柚果",
+    "baseBerryCount": 1,
     "carry": 17,
     "interval": 2600,
+    "ingredientRate": 0.139,
+    "skillRate": 0.051,
+    "ingredients": [
+      {
+        "id": 6,
+        "name": "火辣香草",
+        "amounts": [1, 2, 4]
+      },
+      {
+        "id": 2,
+        "name": "品鲜蘑菇",
+        "amounts": [2, 3]
+      },
+      {
+        "id": 11,
+        "name": "暖暖姜",
+        "amounts": [4]
+      }
+    ],
     "friendship": 20,
     "medalGroup": 4,
     "evolution": {
@@ -8446,6 +8489,12 @@
         ]
       },
       {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/7046",
+        "checkedOn": "2026-12-07",
+        "fields": ["specialty", "baseBerryCount", "ingredients", "ingredientRate", "skillRate"]
+      },
+      {
         "kind": "serebii",
         "url": "https://www.serebii.net/pokemonsleep/pokemon/hisuianarcanine.shtml",
         "checkedOn": "2026-12-03",
@@ -8460,7 +8509,6 @@
     ],
     "unknownFields": [
       "runtimeId",
-      "specialty",
       "production"
     ],
     "imageSource": "https://www.serebii.net/pokemonsleep/pokemon/59-hisuianarcanine.png",
