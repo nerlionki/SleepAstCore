@@ -8347,6 +8347,9 @@
     "specialty": null,
     "berry": "文柚果",
     "carry": 9,
+    "interval": 4400,
+    "ingredientRate": 0.141,
+    "skillRate": 0.049,
     "friendship": 5,
     "medalGroup": 1,
     "evolution": {
@@ -8417,6 +8420,7 @@
     "specialty": null,
     "berry": "文柚果",
     "carry": 17,
+    "interval": 2600,
     "friendship": 20,
     "medalGroup": 4,
     "evolution": {
