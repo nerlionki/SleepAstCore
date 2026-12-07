@@ -3590,8 +3590,8 @@
       }
     },
     "sp": {
-      "source": "https://github.com/nitoyon/pokesleep-tool/blob/12b291d1b349712dbf765f27ff50c005f6bf9a16/src/util/PokemonRp.ts",
-      "verifiedDate": "2026-10-31",
+      "source": "https://github.com/nitoyon/pokesleep-tool/blob/b3688fda26caff6e9babbed3a0478e56f70ce542/src/util/PokemonRp.ts",
+      "verifiedDate": "2026-12-07",
       "skillValues": {
         "1": [
           400,
@@ -3970,6 +3970,15 @@
           4277,
           5910,
           7596
+        ],
+        "42": [
+          880,
+          1251,
+          1726,
+          2383,
+          3290,
+          4546,
+          5843
         ]
       },
       "bonus": {

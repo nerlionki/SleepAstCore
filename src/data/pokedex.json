@@ -8414,15 +8414,12 @@
         ]
       }
     ],
-    "unknownFields": [
-      "runtimeId",
-      "production"
-    ],
+    "unknownFields": ["runtimeId"],
     "imageSource": "https://www.serebii.net/pokemonsleep/pokemon/58-hisuiangrowlithe.png",
     "imageFile": "pokemon/portrait/58001.webp",
     "berryType": "岩石",
-    "mainSkillId": 42,
-    "status": "partial"
+    "formKey": "卡蒂狗洗翠",
+    "mainSkillId": 42
   },
   {
     "id": 59001,
@@ -8507,14 +8504,11 @@
         ]
       }
     ],
-    "unknownFields": [
-      "runtimeId",
-      "production"
-    ],
+    "unknownFields": ["runtimeId"],
     "imageSource": "https://www.serebii.net/pokemonsleep/pokemon/59-hisuianarcanine.png",
     "imageFile": "pokemon/portrait/59001.webp",
     "berryType": "岩石",
-    "mainSkillId": 42,
-    "status": "partial"
+    "formKey": "风速狗洗翠",
+    "mainSkillId": 42
   }
 ]
