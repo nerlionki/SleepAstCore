@@ -8510,5 +8510,85 @@
     "berryType": "岩石",
     "formKey": "风速狗洗翠",
     "mainSkillId": 42
+  },
+  {
+    "id": 872,
+    "name": "雪吞虫",
+    "formKey": "雪吞虫",
+    "status": "partial",
+    "nationalDex": 872,
+    "runtimeId": null,
+    "availableFrom": "2026-12-21T15:00:00",
+    "timeBasis": "game-local",
+    "islands": [
+      "greengrass",
+      "snowdrop",
+      "greenex"
+    ],
+    "source": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
+    "sources": [
+      {
+        "kind": "official",
+        "url": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
+        "checkedOn": "2026-12-09"
+      }
+    ],
+    "imageAvailable": true,
+    "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/872.png",
+    "imageFile": "pokemon/portrait/872.webp",
+    "berryType": "冰",
+    "sleepType": "淺淺入夢"
+  },
+  {
+    "id": 873,
+    "name": "雪绒蛾",
+    "formKey": "雪绒蛾",
+    "status": "partial",
+    "nationalDex": 873,
+    "runtimeId": null,
+    "availableFrom": "2026-12-21T15:00:00",
+    "timeBasis": "game-local",
+    "islands": [
+      "greengrass",
+      "snowdrop",
+      "greenex"
+    ],
+    "source": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
+    "sources": [
+      {
+        "kind": "official",
+        "url": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
+        "checkedOn": "2026-12-09"
+      }
+    ],
+    "imageAvailable": true,
+    "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/873.png",
+    "imageFile": "pokemon/portrait/873.webp",
+    "berryType": "冰",
+    "sleepType": "淺淺入夢"
+  },
+  {
+    "id": 44701,
+    "name": "利欧路（佳节）",
+    "formKey": "利欧路（佳节）",
+    "status": "partial",
+    "nationalDex": 447,
+    "runtimeId": null,
+    "availableFrom": "2026-12-21T15:00:00",
+    "timeBasis": "game-local",
+    "islands": [
+      "greengrass",
+      "greenex"
+    ],
+    "source": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+    "sources": [
+      {
+        "kind": "official",
+        "url": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+        "checkedOn": "2026-12-09"
+      }
+    ],
+    "imageAvailable": false,
+    "incenseAvailableFrom": "2026-12-21T15:00:00"
   }
 ]

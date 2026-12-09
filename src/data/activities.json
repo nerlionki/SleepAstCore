@@ -12177,6 +12177,309 @@
         }
       ],
       "tutorialEligible": false
+    },
+    {
+      "id": "holiday-2026",
+      "name": "佳节2026：梦之碎片倍增研究",
+      "source": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+      "priority": 20,
+      "stacking": "max",
+      "startsOn": "2026-12-21",
+      "endsOn": "2026-12-28",
+      "rules": [
+        {
+          "target": {
+            "islands": [
+              "greengrass",
+              "greenex"
+            ]
+          },
+          "effects": {
+            "eventMix": "all",
+            "shinyUp": true,
+            "favoredBerries": [
+              "莓莓果"
+            ]
+          }
+        },
+        {
+          "target": {
+            "islands": [
+              "greengrass",
+              "greenex"
+            ],
+            "types": [
+              "冰"
+            ]
+          },
+          "effects": {
+            "ingredientCountBonus": 1,
+            "skillRateMultiplier": 1.25,
+            "skillLevelBonus": 3
+          }
+        },
+        {
+          "target": {
+            "islands": [
+              "greengrass",
+              "greenex"
+            ]
+          },
+          "effects": {
+            "skillDreamShardsMultiplier": 2
+          }
+        },
+        {
+          "target": {
+            "islands": [
+              "greengrass",
+              "greenex"
+            ],
+            "pokemonIds": [
+              44701,
+              872,
+              873
+            ]
+          },
+          "effects": {
+            "encounterWeightMultiplier": 60
+          }
+        },
+        {
+          "target": {
+            "islands": [
+              "greengrass",
+              "greenex"
+            ],
+            "pokemonIds": [
+              9002,
+              9004,
+              9006
+            ]
+          },
+          "effects": {
+            "encounterWeightMultiplier": 39
+          }
+        },
+        {
+          "target": {
+            "islands": [
+              "greengrass",
+              "greenex"
+            ],
+            "pokemonIds": [
+              7006,
+              7007,
+              363,
+              364,
+              365,
+              459,
+              460,
+              471,
+              777,
+              974,
+              975
+            ]
+          },
+          "effects": {
+            "encounterWeightMultiplier": 9
+          }
+        }
+      ],
+      "phases": [
+        {
+          "startsOn": "2026-12-21",
+          "endsOn": "2026-12-25",
+          "rules": [
+            {
+              "target": {
+                "islands": [
+                  "greengrass",
+                  "greenex"
+                ]
+              },
+              "effects": {
+                "dreamShardsMultiplier": 2
+              }
+            }
+          ]
+        },
+        {
+          "startsOn": "2026-12-25",
+          "endsOn": "2026-12-26",
+          "rules": [
+            {
+              "target": {
+                "islands": [
+                  "greengrass",
+                  "greenex"
+                ]
+              },
+              "effects": {
+                "dreamShardsMultiplier": 3
+              }
+            }
+          ]
+        },
+        {
+          "startsOn": "2026-12-26",
+          "endsOn": "2026-12-27",
+          "rules": [
+            {
+              "target": {
+                "islands": [
+                  "greengrass",
+                  "greenex"
+                ]
+              },
+              "effects": {
+                "dreamShardsMultiplier": 2
+              }
+            }
+          ]
+        },
+        {
+          "startsOn": "2026-12-27",
+          "endsOn": "2026-12-28",
+          "rules": [
+            {
+              "target": {
+                "islands": [
+                  "greengrass",
+                  "greenex"
+                ]
+              },
+              "effects": {
+                "dreamShardsMultiplier": 3
+              }
+            }
+          ]
+        }
+      ],
+      "miniCandyBoost": {
+        "exp": 2,
+        "shards": 5,
+        "dailyLimit": 500
+      },
+      "tutorialEligible": false,
+      "features": [
+        {
+          "id": "new-pokemon",
+          "name": "新登场宝可梦",
+          "status": "requires-input",
+          "domains": [
+            "research"
+          ],
+          "description": "12月21日15:00（游戏当地时间）开放。雪吞虫、雪绒蛾和佳节利欧路的睡姿及研究数值尚未确认。",
+          "source": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+          "islands": [
+            "greengrass",
+            "greenex"
+          ],
+          "parameters": {
+            "availableFrom": "2026-12-21T15:00:00",
+            "pokemonIds": [
+              872,
+              873,
+              44701
+            ],
+            "officialArtwork": "https://view.sleep.pokemon.co.jp/news/image/343730373637353530353537333233323638/NewPokemon_Holiday2026.png"
+          }
+        },
+        {
+          "id": "temporary-encounters",
+          "name": "活动限定出没与薰香期限",
+          "status": "requires-input",
+          "domains": [
+            "research"
+          ],
+          "description": "活动期间两张萌绿地图会临时加入部分宝可梦。官方未公布这些临时出没的睡姿门槛。公告所列对象的薰香例外有效至1月4日04:00前。佳节形态不可进化。",
+          "source": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+          "islands": [
+            "greengrass",
+            "greenex"
+          ],
+          "parameters": {
+            "incenseEndsBefore": "2027-01-04T04:00:00",
+            "incenseExceptionsByIsland": {
+              "greengrass": [
+                9002,
+                7006,
+                7007,
+                9004,
+                9006,
+                364,
+                365,
+                44701,
+                459,
+                460,
+                975
+              ],
+              "greenex": [
+                9002,
+                9004,
+                9006,
+                44701
+              ]
+            },
+            "costumeCanEvolve": false
+          }
+        },
+        {
+          "id": "holiday-gifts",
+          "name": "佳节与美梦好礼",
+          "status": "informational",
+          "domains": [
+            "globalProgress"
+          ],
+          "description": "12月24日和25日分别登录领取美梦好礼，每天随机获得一项，两个日期均登录的玩家最终可领到相同奖品。另有12月25日12:00至1月12日13:00发放的登录赠礼。",
+          "source": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+          "islands": [
+            "greengrass",
+            "greenex"
+          ],
+          "parameters": {
+            "dailyGiftDates": [
+              "2026-12-24",
+              "2026-12-25"
+            ],
+            "inboxGift": {
+              "sleepPoints": 1225,
+              "startsAt": "2026-12-25T12:00:00",
+              "endsAt": "2027-01-12T13:00:00"
+            }
+          }
+        },
+        {
+          "id": "holiday-campsite-art",
+          "name": "活动营地外观",
+          "status": "informational",
+          "domains": [
+            "research"
+          ],
+          "description": "活动期间萌绿之岛EX使用活动限定的一般模式营地外观。官方活动图为宣传图。",
+          "source": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+          "islands": [
+            "greengrass",
+            "greenex"
+          ],
+          "parameters": {
+            "officialArtwork": "https://view.sleep.pokemon.co.jp/news/image/343734363633303739323932393630373731/Holiday-2026_ingame_1280_720.jpg"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+          "note": "2026-12-09核验。以游戏当地04:00切日及睡眠测量开始时间判定。出没档位沿用项目相对权重，非官方概率。"
+        },
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
+          "note": "2026-12-09核验。雪吞虫与雪绒蛾于12-21 15:00开放；目前只录入已公布图鉴资料。"
+        }
+      ]
     }
   ]
 }
