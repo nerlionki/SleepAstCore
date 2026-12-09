@@ -18636,6 +18636,258 @@
           "url": "https://www.pokemonsleep.net/zh/news/343639393334323635363331353036343436/"
         }
       ]
+    },
+    {
+      "id": "holiday-2026",
+      "name": "佳节2026：梦之碎片倍增研究",
+      "startsOn": "2026-12-21",
+      "endsOn": "2026-12-28",
+      "source": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+      "announcedOn": "2026-12-09",
+      "bonusSource": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+      "bonusGroups": [
+        {
+          "area": [
+            "greengrass",
+            "greenex"
+          ],
+          "groups": [
+            {
+              "id": "candy",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "text",
+                    "value": "糖果增强"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 2,
+                      "text": "经验"
+                    },
+                    {
+                      "kind": "multiply",
+                      "value": 5,
+                      "text": "梦碎"
+                    },
+                    {
+                      "kind": "limit",
+                      "value": 500,
+                      "text": "每日"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "dreamShardsMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 2
+                    }
+                  ],
+                  "startsOn": "2026-12-21",
+                  "endsOn": "2026-12-25"
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "dreamShardsMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 3
+                    }
+                  ],
+                  "startsOn": "2026-12-25",
+                  "endsOn": "2026-12-26"
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "dreamShardsMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 2
+                    }
+                  ],
+                  "startsOn": "2026-12-26",
+                  "endsOn": "2026-12-27"
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "dreamShardsMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 3
+                    }
+                  ],
+                  "startsOn": "2026-12-27",
+                  "endsOn": "2026-12-28"
+                }
+              ]
+            },
+            {
+              "id": "sleep",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "eventMix"
+                  },
+                  "parts": [
+                    {
+                      "kind": "mix",
+                      "value": "all"
+                    }
+                  ]
+                },
+                {
+                  "ref": {
+                    "kind": "text",
+                    "value": "异色"
+                  },
+                  "parts": [
+                    {
+                      "kind": "text",
+                      "value": "出现提升"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ingredient",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "ingredientCountBonus"
+                  },
+                  "parts": [
+                    {
+                      "kind": "add",
+                      "value": 1
+                    }
+                  ],
+                  "scope": [
+                    {
+                      "kind": "type",
+                      "id": "冰"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "helper",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "skillRateMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 1.25
+                    }
+                  ],
+                  "scope": [
+                    {
+                      "kind": "type",
+                      "id": "冰"
+                    }
+                  ]
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "skillLevelBonus"
+                  },
+                  "parts": [
+                    {
+                      "kind": "add",
+                      "value": 3
+                    }
+                  ],
+                  "scope": [
+                    {
+                      "kind": "type",
+                      "id": "冰"
+                    }
+                  ]
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "skillDreamShardsMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 2
+                    }
+                  ],
+                  "scope": [
+                    {
+                      "kind": "text",
+                      "value": "主技能"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "berryGroup": {
+        "items": [
+          {
+            "island": "greengrass",
+            "berries": [
+              6
+            ]
+          },
+          {
+            "island": "greenex",
+            "berries": [
+              6
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "萌绿之岛与萌绿之岛 EX 必定有一种喜爱的树果为莓莓果，另外两种随机。",
+        "活动按游戏当地时间 04:00 切日，以睡眠测量开始时间判定，教学不适用。雪吞虫、雪绒蛾和佳节利欧路于 12 月 21 日 15:00 开放。",
+        "12 月 24 日、25 日登录可领取美梦好礼。另有 12 月 25 日 12:00 至 2027 年 1 月 12 日 13:00 发放的登录赠礼，内含 1,225 睡眠点数。"
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
+          "note": "2026-12-09核验。以游戏当地04:00切日及睡眠测量开始时间判定。出没档位沿用项目相对权重，非官方概率。"
+        },
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
+          "note": "2026-12-09核验。雪吞虫与雪绒蛾于12-21 15:00开放；目前只录入已公布图鉴资料。"
+        }
+      ]
     }
   ],
   "encounterUps": {
@@ -21326,6 +21578,52 @@
         "tier": "special",
         "pokemonIds": [
           491
+        ]
+      }
+    ],
+    "holiday-2026": [
+      {
+        "tier": "large",
+        "pokemonIds": [
+          44701,
+          872,
+          873
+        ],
+        "islands": [
+          "greengrass",
+          "greenex"
+        ]
+      },
+      {
+        "tier": "medium",
+        "pokemonIds": [
+          9002,
+          9004,
+          9006
+        ],
+        "islands": [
+          "greengrass",
+          "greenex"
+        ]
+      },
+      {
+        "tier": "small",
+        "pokemonIds": [
+          7006,
+          7007,
+          363,
+          364,
+          365,
+          459,
+          460,
+          471,
+          777,
+          974,
+          975
+        ],
+        "islands": [
+          "greengrass",
+          "greenex"
         ]
       }
     ]
