@@ -931,6 +931,49 @@
           "url": "https://www.pokemonsleep.net/zh/news/343730373630323933383332353839333135/"
         }
       ]
+    },
+    {
+      "id": "good-sleep-day-vol42",
+      "name": "好眠日限定包vol.42",
+      "eventId": "good-sleep-day-42",
+      "eventName": "第42次好眠日",
+      "announcedOn": "2026-12-11",
+      "eventEndsOn": "2026-12-26",
+      "saleStartsAt": "2026-12-22T04:00:00",
+      "saleEndsAt": "2026-12-27T03:59:00",
+      "price": {
+        "amount": 1500,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 9
+        },
+        {
+          "name": "幸运薰香",
+          "itemId": 2,
+          "quantity": 2
+        },
+        {
+          "name": "成长薰香",
+          "itemId": 3,
+          "quantity": 2
+        },
+        {
+          "name": "专注薰香",
+          "itemId": 1,
+          "quantity": 2
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343731383035373737343933383834393335/"
+        }
+      ]
     }
   ]
 }
