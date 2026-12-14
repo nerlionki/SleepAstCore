@@ -27,7 +27,7 @@
       "powerplant": {"1":true,"2":true,"13":true,"14":true,"22":true,"23":true,"25":true,"130":true,"131":true,"193":true,"194":true,"196":true,"436":true,"437":true,"440":true,"441":true,"448":true,"581":true,"593":true,"605":true,"617":true,"636":true,"756":true,"776":true,"923":true},
       "canyon": {"4":true,"5":true,"76":true,"77":true,"79":true,"259":true,"260":true,"436":true,"437":true,"440":true,"441":true,"519":true,"656":true,"684":true,"756":true,"768":true,"784":true,"796":true,"808":true,"847":true,"859":true,"867":true,"895":true,"940":true,"954":true},
       "greenex": {"1":true,"4":true,"10":true,"13":true,"16":true,"22":true,"25":true,"34":true,"40":true,"49":true,"82":true,"85":true,"94":true,"115":true,"127":true,"139":true,"157":true,"163":true,"193":true,"280":true,"304":true,"313":true,"436":false,"448":true,"465":true,"484":true,"534":true,"672":true,"712":true,"776":true,"883":true},
-      "cyanex": {"4":true,"31":true,"34":true,"49":true,"112":true,"113":true,"121":true,"122":true,"166":true,"167":true,"436":true,"440":true,"581":true,"684":true,"712":true,"736":true,"836":true,"907":true,"923":true,"940":true,"954":true}
+      "cyanex": {"4":true,"31":true,"34":true,"49":true,"112":true,"113":true,"121":true,"122":true,"166":true,"167":true,"436":true,"440":true,"581":true,"684":true,"712":true,"736":true,"836":true,"907":true,"923":true,"940":true,"954":true,"962":true}
     }
   },
   "excludedInternalIds": [
@@ -47,7 +47,8 @@
     962,
     963,
     965,
-    964
+    964,
+    966, 967, 968, 969
   ],
   "verifiedAmendments": [
     {
@@ -89,6 +90,24 @@
         963,
         965,
         964
+      ]
+    },
+    {
+      "verifiedAt": "2026-12-14",
+      "source": "https://pks.raenonx.cc/zh/sleepdex/lookup",
+      "sourceControl": "sleepStyleFlaggedBaseDataMap flags.isFillerByMap and flags.isLeaderExclusion",
+      "deployment": "e5f7f1b-2026-12-09T20-36-25-09-00",
+      "basis": "RAE identifies Hisuian Growlithe 1-star as a filler on Cyan Beach EX and Hisuian Arcanine 1-star through 4-star as restricted leader exclusions. The user approved these flags. The November filler snapshot metadata remains historical.",
+      "fillerByIsland": {
+        "cyanex": {
+          "962": true
+        }
+      },
+      "excludedInternalIds": [
+        966,
+        967,
+        968,
+        969
       ]
     }
   ],
