@@ -12364,6 +12364,25 @@
       "tutorialEligible": false,
       "features": [
         {
+          "id": "holiday-2026-bundle-announcements",
+          "name": "佳节2026礼包与公告图",
+          "status": "informational",
+          "domains": [
+            "research"
+          ],
+          "description": "欢庆包S／M／L和雪吞虫培育包于12月21日06:00销售。雪吞虫主技能种子可用于雪吞虫或雪绒蛾使主技能等级+1，也可换70颗雪吞虫糖果。",
+          "source": "https://www.pokemonsleep.net/zh/news/343732313236363433323330343734323432/",
+          "parameters": {
+            "officialArtwork": "https://view.sleep.pokemon.co.jp/news/image/343732313236363433323330343734323432/Holiday-2026Pack_TC.png",
+            "bundleArtwork": "https://view.sleep.pokemon.co.jp/news/image/343732313330383932333739313933333438/Pack_Raising-Snom_TC.png",
+            "seedPokemonIds": [
+              872,
+              873
+            ],
+            "seedConversionCandy": 70
+          }
+        },
+        {
           "id": "new-pokemon",
           "name": "新登场宝可梦",
           "status": "requires-input",
@@ -12641,6 +12660,784 @@
           "parameters": {
             "officialArtwork": "https://view.sleep.pokemon.co.jp/news/image/343731383030313635353336313034343530/GSD_banner_winter.jpg",
             "bundleArtwork": "https://view.sleep.pokemon.co.jp/news/image/343731383035373737343933383834393335/GoodSleepDayPack_vol42_ingame_TC.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027",
+      "name": "新年2027",
+      "source": "https://www.pokemonsleep.net/zh/news/343732313738363533353737333437303737/",
+      "priority": 20,
+      "stacking": "max",
+      "startsOn": "2026-12-28",
+      "endsOn": "2027-01-11",
+      "rules": [
+        {
+          "effects": {
+            "eventMix": "some"
+          }
+        }
+      ],
+      "phases": [
+        {
+          "startsOn": "2026-12-28",
+          "endsOn": "2027-01-01",
+          "rules": [
+            {
+              "effects": {
+                "skillRateMultiplier": 1.25,
+                "skillLevelBonus": 1
+              }
+            },
+            {
+              "firstResearchOnly": true,
+              "effects": {
+                "researchCandyMultiplier": 1.5
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "greengrass",
+                  "greenex"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  213,
+                  387,
+                  388,
+                  389,
+                  390,
+                  391,
+                  392,
+                  393,
+                  394,
+                  395,
+                  696,
+                  697,
+                  714,
+                  715,
+                  742,
+                  743,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "cyan"
+                ],
+                "pokemonIds": [
+                  213,
+                  393,
+                  394,
+                  395,
+                  742,
+                  743
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "taupe"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  213,
+                  387,
+                  388,
+                  389,
+                  390,
+                  391,
+                  392,
+                  696,
+                  697,
+                  714,
+                  715
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "snowdrop"
+                ],
+                "pokemonIds": [
+                  393,
+                  394,
+                  395
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "lapis"
+                ],
+                "pokemonIds": [
+                  387,
+                  388,
+                  389,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "canyon"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  390,
+                  391,
+                  392,
+                  696,
+                  697,
+                  714,
+                  715,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "cyanex"
+                ],
+                "pokemonIds": [
+                  213,
+                  393,
+                  394,
+                  395,
+                  742,
+                  743,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            }
+          ]
+        },
+        {
+          "startsOn": "2027-01-01",
+          "endsOn": "2027-01-02",
+          "rules": [
+            {
+              "effects": {
+                "skillRateMultiplier": 1.25,
+                "skillLevelBonus": 1
+              }
+            },
+            {
+              "firstResearchOnly": true,
+              "effects": {
+                "researchCandyMultiplier": 1.5
+              }
+            },
+            {
+              "effects": {
+                "drowsyPowerMultiplier": 3,
+                "sleepExpMultiplier": 2
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "greengrass",
+                  "greenex"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  213,
+                  387,
+                  388,
+                  389,
+                  390,
+                  391,
+                  392,
+                  393,
+                  394,
+                  395,
+                  696,
+                  697,
+                  714,
+                  715,
+                  742,
+                  743,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "cyan"
+                ],
+                "pokemonIds": [
+                  213,
+                  393,
+                  394,
+                  395,
+                  742,
+                  743
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "taupe"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  213,
+                  387,
+                  388,
+                  389,
+                  390,
+                  391,
+                  392,
+                  696,
+                  697,
+                  714,
+                  715
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "snowdrop"
+                ],
+                "pokemonIds": [
+                  393,
+                  394,
+                  395
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "lapis"
+                ],
+                "pokemonIds": [
+                  387,
+                  388,
+                  389,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "canyon"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  390,
+                  391,
+                  392,
+                  696,
+                  697,
+                  714,
+                  715,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "cyanex"
+                ],
+                "pokemonIds": [
+                  213,
+                  393,
+                  394,
+                  395,
+                  742,
+                  743,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            }
+          ]
+        },
+        {
+          "startsOn": "2027-01-02",
+          "endsOn": "2027-01-04",
+          "rules": [
+            {
+              "effects": {
+                "skillRateMultiplier": 1.25,
+                "skillLevelBonus": 1
+              }
+            },
+            {
+              "firstResearchOnly": true,
+              "effects": {
+                "researchCandyMultiplier": 1.5
+              }
+            },
+            {
+              "effects": {
+                "drowsyPowerMultiplier": 1.5,
+                "sleepExpMultiplier": 1.5
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "greengrass",
+                  "greenex"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  213,
+                  387,
+                  388,
+                  389,
+                  390,
+                  391,
+                  392,
+                  393,
+                  394,
+                  395,
+                  696,
+                  697,
+                  714,
+                  715,
+                  742,
+                  743,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "cyan"
+                ],
+                "pokemonIds": [
+                  213,
+                  393,
+                  394,
+                  395,
+                  742,
+                  743
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "taupe"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  213,
+                  387,
+                  388,
+                  389,
+                  390,
+                  391,
+                  392,
+                  696,
+                  697,
+                  714,
+                  715
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "snowdrop"
+                ],
+                "pokemonIds": [
+                  393,
+                  394,
+                  395
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "lapis"
+                ],
+                "pokemonIds": [
+                  387,
+                  388,
+                  389,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "canyon"
+                ],
+                "pokemonIds": [
+                  27,
+                  28,
+                  390,
+                  391,
+                  392,
+                  696,
+                  697,
+                  714,
+                  715,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "cyanex"
+                ],
+                "pokemonIds": [
+                  213,
+                  393,
+                  394,
+                  395,
+                  742,
+                  743,
+                  780
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            }
+          ]
+        },
+        {
+          "startsOn": "2027-01-04",
+          "endsOn": "2027-01-11",
+          "rules": [
+            {
+              "effects": {
+                "cookingEnergyMultiplier": 1.25,
+                "dreamShardsMultiplier": 1.5
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "greengrass",
+                  "greenex"
+                ],
+                "pokemonIds": [
+                  58001,
+                  59001,
+                  200,
+                  429,
+                  387,
+                  388,
+                  389,
+                  390,
+                  391,
+                  392,
+                  393,
+                  394,
+                  395,
+                  546,
+                  547,
+                  590,
+                  591,
+                  701,
+                  957,
+                  958,
+                  959
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "cyan"
+                ],
+                "pokemonIds": [
+                  393,
+                  394,
+                  395,
+                  546,
+                  547,
+                  701,
+                  957,
+                  958,
+                  959
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "taupe"
+                ],
+                "pokemonIds": [
+                  58001,
+                  59001,
+                  387,
+                  388,
+                  389,
+                  390,
+                  391,
+                  392
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "snowdrop"
+                ],
+                "pokemonIds": [
+                  58001,
+                  59001,
+                  200,
+                  429,
+                  393,
+                  394,
+                  395
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "lapis"
+                ],
+                "pokemonIds": [
+                  387,
+                  388,
+                  389,
+                  590,
+                  591,
+                  701
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "powerplant"
+                ],
+                "pokemonIds": [
+                  200,
+                  429,
+                  957,
+                  958,
+                  959
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "canyon"
+                ],
+                "pokemonIds": [
+                  390,
+                  391,
+                  392,
+                  546,
+                  547,
+                  590,
+                  591
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            },
+            {
+              "target": {
+                "islands": [
+                  "cyanex"
+                ],
+                "pokemonIds": [
+                  58001,
+                  59001,
+                  393,
+                  394,
+                  395,
+                  546,
+                  547,
+                  701,
+                  957,
+                  958,
+                  959
+                ]
+              },
+              "effects": {
+                "encounterWeightMultiplier": 9
+              }
+            }
+          ]
+        }
+      ],
+      "tutorialEligible": false,
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343732313738363533353737333437303737/",
+          "note": "2026-12-16核验。官方仅公布小幅UP；计算使用项目既有模拟权重。"
+        }
+      ],
+      "features": [
+        {
+          "id": "official-announcement-art",
+          "name": "新年2027公告图",
+          "status": "informational",
+          "domains": [
+            "research"
+          ],
+          "description": "官方活动宣传图。",
+          "source": "https://www.pokemonsleep.net/zh/news/343732313738363533353737333437303737/",
+          "parameters": {
+            "officialArtwork": "https://view.sleep.pokemon.co.jp/news/image/343732313738363533353737333437303737/NewYear-2027.png"
+          }
+        },
+        {
+          "id": "event-exchange",
+          "name": "美梦币与活动兑换处",
+          "status": "requires-input",
+          "domains": [
+            "research"
+          ],
+          "description": "每日第一次睡眠研究、限定任务、社群研究可获美梦币；EX同睡姿获得量略高。符合特定地区、年龄和社群研究条件的玩家每周可得70枚。币量、兑换价格和限购待公布。",
+          "source": "https://www.pokemonsleep.net/zh/news/343732313738363533353737333437303737/",
+          "parameters": {
+            "opensAt": "2026-12-28T04:00:00",
+            "closesAt": "2027-01-15T04:00:00",
+            "researchClosesAt": "2027-01-11T04:00:00",
+            "firstResearchOnly": true,
+            "eligibleGiftPerWeek": 70,
+            "announcedExchangeItemIds": [
+              9,
+              10,
+              32
+            ],
+            "weekTwoAdditionalItemIds": [
+              9,
+              12
+            ],
+            "offers": null
+          }
+        },
+        {
+          "id": "cram-o-matic",
+          "name": "古月鸟扭糖机",
+          "status": "requires-input",
+          "domains": [
+            "research"
+          ],
+          "description": "第二周每天最多4次。投入40颗宝可梦糖果及梦之碎片，随机得1颗属性糖果M，漂亮成功时2颗。产出属性受投入影响，碎片费用随次数上升。",
+          "source": "https://www.pokemonsleep.net/zh/news/343732313738363533353737333437303737/",
+          "parameters": {
+            "opensAt": "2027-01-04T04:00:00",
+            "closesAt": "2027-01-11T04:00:00",
+            "dailyLimit": 4,
+            "candyCost": 40,
+            "outputQuantity": 1,
+            "criticalOutputQuantity": 2,
+            "shardCosts": null,
+            "probabilities": null
           }
         }
       ]

@@ -19124,9 +19124,529 @@
         "按游戏当地时间 04:00 切日，以开始测量的时间判定。与佳节活动重叠时，同类奖励取较大值；红利睡眠点数仅每天第一段睡眠可领。",
         "梦幻仅在每日首次研究有机会特别出现。遇见时加 1 个研究名额，友情点数 +3；首次点心时间较不易吃饱。未遇见时概率会逐步提高，具体数值未公布。"
       ]
+    },
+    {
+      "id": "new-year-2027",
+      "name": "新年2027",
+      "announcedOn": "2026-12-16",
+      "startsOn": "2026-12-28",
+      "endsOn": "2027-01-11",
+      "source": "https://www.pokemonsleep.net/zh/news/343732313738363533353737333437303737/",
+      "bonusSource": "https://www.pokemonsleep.net/zh/news/343732313738363533353737333437303737/",
+      "bonusSections": [
+        {
+          "title": "所有日子",
+          "lines": [
+            "各营地指定宝可梦按周小幅UP，可遇见不同睡眠类型。每天首次研究有美梦币。"
+          ]
+        },
+        {
+          "title": "第1周",
+          "lines": [
+            "所有帮手主技能触发率 ×1.25、等级 +1；每日首次研究糖果 ×1.5。"
+          ]
+        },
+        {
+          "title": "1月1日",
+          "lines": [
+            "睡意之力 ×3，帮手睡眠经验 ×2。"
+          ]
+        },
+        {
+          "title": "1月2日至3日",
+          "lines": [
+            "睡意之力及帮手睡眠经验 ×1.5。"
+          ]
+        },
+        {
+          "title": "第2周",
+          "lines": [
+            "料理最终能量 ×1.25，漂亮成功 ×2.5，周日漂亮成功 ×3.75。研究梦之碎片 ×1.5。开放古月鸟扭糖机。"
+          ]
+        }
+      ],
+      "bonusGroups": [
+        {
+          "area": [],
+          "groups": [
+            {
+              "id": "helper",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "skillRateMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 1.25
+                    }
+                  ],
+                  "startsOn": "2026-12-28",
+                  "endsOn": "2027-01-04"
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "skillLevelBonus"
+                  },
+                  "parts": [
+                    {
+                      "kind": "add",
+                      "value": 1
+                    }
+                  ],
+                  "startsOn": "2026-12-28",
+                  "endsOn": "2027-01-04"
+                }
+              ]
+            },
+            {
+              "id": "candy",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "researchCandyMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 1.5
+                    }
+                  ],
+                  "startsOn": "2026-12-28",
+                  "endsOn": "2027-01-04",
+                  "scope": [
+                    {
+                      "kind": "text",
+                      "value": "每日第1次研究"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "energy",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "drowsyPowerMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 3
+                    }
+                  ],
+                  "startsOn": "2027-01-01",
+                  "endsOn": "2027-01-02"
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "drowsyPowerMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 1.5
+                    }
+                  ],
+                  "startsOn": "2027-01-02",
+                  "endsOn": "2027-01-04"
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "cookingEnergyMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 1.25
+                    }
+                  ],
+                  "startsOn": "2027-01-04",
+                  "endsOn": "2027-01-11"
+                },
+                {
+                  "ref": {
+                    "kind": "text",
+                    "value": "漂亮成功料理能量"
+                  },
+                  "parts": [
+                    {
+                      "kind": "text",
+                      "value": "通常 ×2.5，周日 ×3.75"
+                    }
+                  ],
+                  "startsOn": "2027-01-04",
+                  "endsOn": "2027-01-11"
+                }
+              ]
+            },
+            {
+              "id": "research",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "dreamShardsMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 1.5
+                    }
+                  ],
+                  "startsOn": "2027-01-04",
+                  "endsOn": "2027-01-11"
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "sleepExpMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 2
+                    }
+                  ],
+                  "startsOn": "2027-01-01",
+                  "endsOn": "2027-01-02"
+                },
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "sleepExpMultiplier"
+                  },
+                  "parts": [
+                    {
+                      "kind": "multiply",
+                      "value": 1.5
+                    }
+                  ],
+                  "startsOn": "2027-01-02",
+                  "endsOn": "2027-01-04"
+                }
+              ]
+            },
+            {
+              "id": "sleep",
+              "items": [
+                {
+                  "ref": {
+                    "kind": "field",
+                    "id": "eventMix"
+                  },
+                  "parts": [
+                    {
+                      "kind": "mix",
+                      "value": "some"
+                    }
+                  ],
+                  "startsOn": "2026-12-28",
+                  "endsOn": "2027-01-11"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343732313738363533353737333437303737/",
+          "note": "2026-12-16核验。官方仅公布小幅UP；计算使用项目既有模拟权重。"
+        }
+      ],
+      "notes": [
+        "每日以游戏当地时间04:00切日，根据睡眠测量开始时间判定加成；教学不适用。同类叠加活动取较高值，薰香可叠加。",
+        "第一周任务持续到1月11日04:00，第二周任务于1月4日04:00开始；兑换处开放至1月15日04:00。",
+        "主技能等级受上限约束；活动开始前已编队的帮手，首次发动时可能没有活动等级奖励。"
+      ]
     }
   ],
   "encounterUps": {
+    "new-year-2027": [
+      {
+        "tier": "small",
+        "label": "第1周",
+        "pokemonIds": [
+          27,
+          28,
+          213,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395,
+          696,
+          697,
+          714,
+          715,
+          742,
+          743,
+          780
+        ],
+        "islands": [
+          "greengrass",
+          "greenex"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第1周",
+        "pokemonIds": [
+          213,
+          393,
+          394,
+          395,
+          742,
+          743
+        ],
+        "islands": [
+          "cyan"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第1周",
+        "pokemonIds": [
+          27,
+          28,
+          213,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          696,
+          697,
+          714,
+          715
+        ],
+        "islands": [
+          "taupe"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第1周",
+        "pokemonIds": [
+          393,
+          394,
+          395
+        ],
+        "islands": [
+          "snowdrop"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第1周",
+        "pokemonIds": [
+          387,
+          388,
+          389,
+          780
+        ],
+        "islands": [
+          "lapis"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第1周",
+        "pokemonIds": [
+          27,
+          28,
+          390,
+          391,
+          392,
+          696,
+          697,
+          714,
+          715,
+          780
+        ],
+        "islands": [
+          "canyon"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第1周",
+        "pokemonIds": [
+          213,
+          393,
+          394,
+          395,
+          742,
+          743,
+          780
+        ],
+        "islands": [
+          "cyanex"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第2周",
+        "pokemonIds": [
+          58001,
+          59001,
+          200,
+          429,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395,
+          546,
+          547,
+          590,
+          591,
+          701,
+          957,
+          958,
+          959
+        ],
+        "islands": [
+          "greengrass",
+          "greenex"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第2周",
+        "pokemonIds": [
+          393,
+          394,
+          395,
+          546,
+          547,
+          701,
+          957,
+          958,
+          959
+        ],
+        "islands": [
+          "cyan"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第2周",
+        "pokemonIds": [
+          58001,
+          59001,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392
+        ],
+        "islands": [
+          "taupe"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第2周",
+        "pokemonIds": [
+          58001,
+          59001,
+          200,
+          429,
+          393,
+          394,
+          395
+        ],
+        "islands": [
+          "snowdrop"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第2周",
+        "pokemonIds": [
+          387,
+          388,
+          389,
+          590,
+          591,
+          701
+        ],
+        "islands": [
+          "lapis"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第2周",
+        "pokemonIds": [
+          200,
+          429,
+          957,
+          958,
+          959
+        ],
+        "islands": [
+          "powerplant"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第2周",
+        "pokemonIds": [
+          390,
+          391,
+          392,
+          546,
+          547,
+          590,
+          591
+        ],
+        "islands": [
+          "canyon"
+        ]
+      },
+      {
+        "tier": "small",
+        "label": "第2周",
+        "pokemonIds": [
+          58001,
+          59001,
+          393,
+          394,
+          395,
+          546,
+          547,
+          701,
+          957,
+          958,
+          959
+        ],
+        "islands": [
+          "cyanex"
+        ]
+      }
+    ],
     "good-sleep-day-17": [
       {
         "tier": "large",

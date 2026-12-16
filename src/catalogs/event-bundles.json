@@ -974,6 +974,189 @@
           "url": "https://www.pokemonsleep.net/zh/news/343731383035373737343933383834393335/"
         }
       ]
+    },
+    {
+      "id": "holiday-2026-pack-s",
+      "name": "佳节2026欢庆包S",
+      "eventId": "holiday-2026",
+      "eventName": "佳节2026：梦之碎片倍增研究",
+      "announcedOn": "2026-12-16",
+      "eventEndsOn": "2026-12-28",
+      "saleStartsAt": "2026-12-21T06:00:00",
+      "saleEndsAt": "2026-12-29T03:59:00",
+      "price": {
+        "amount": 250,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 3,
+      "items": [
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 3
+        },
+        {
+          "name": "幸运薰香",
+          "itemId": 2,
+          "quantity": 1
+        },
+        {
+          "name": "万能糖果S",
+          "itemId": 12,
+          "quantity": 5
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343732313236363433323330343734323432/"
+        }
+      ]
+    },
+    {
+      "id": "holiday-2026-pack-m",
+      "name": "佳节2026欢庆包M",
+      "eventId": "holiday-2026",
+      "eventName": "佳节2026：梦之碎片倍增研究",
+      "announcedOn": "2026-12-16",
+      "eventEndsOn": "2026-12-28",
+      "saleStartsAt": "2026-12-21T06:00:00",
+      "saleEndsAt": "2026-12-29T03:59:00",
+      "price": {
+        "amount": 1200,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 5
+        },
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 7
+        },
+        {
+          "name": "雪吞虫的薰香",
+          "quantity": 2,
+          "pokemonIncense": {
+            "pokemonId": 872,
+            "typeId": 6
+          }
+        },
+        {
+          "name": "雪吞虫的糖果",
+          "quantity": 70,
+          "unmapped": true
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343732313236363433323330343734323432/"
+        }
+      ]
+    },
+    {
+      "id": "holiday-2026-pack-l",
+      "name": "佳节2026欢庆包L",
+      "eventId": "holiday-2026",
+      "eventName": "佳节2026：梦之碎片倍增研究",
+      "announcedOn": "2026-12-16",
+      "eventEndsOn": "2026-12-28",
+      "saleStartsAt": "2026-12-21T06:00:00",
+      "saleEndsAt": "2026-12-29T03:59:00",
+      "price": {
+        "amount": 3000,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "高级沙布蕾",
+          "itemId": 94,
+          "quantity": 3
+        },
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 12
+        },
+        {
+          "name": "幸运薰香",
+          "itemId": 2,
+          "quantity": 4
+        },
+        {
+          "name": "主技能种子",
+          "itemId": 32,
+          "quantity": 1
+        },
+        {
+          "name": "雪吞虫的薰香",
+          "quantity": 3,
+          "pokemonIncense": {
+            "pokemonId": 872,
+            "typeId": 6
+          }
+        },
+        {
+          "name": "利欧路（佳节）的薰香",
+          "quantity": 2,
+          "unmapped": true
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343732313236363433323330343734323432/"
+        }
+      ]
+    },
+    {
+      "id": "snom-training-vol1",
+      "name": "宝可梦培育包（雪吞虫）vol.1",
+      "eventId": "holiday-2026",
+      "eventName": "佳节2026：梦之碎片倍增研究",
+      "announcedOn": "2026-12-16",
+      "eventEndsOn": "2026-12-28",
+      "saleStartsAt": "2026-12-21T06:00:00",
+      "saleEndsAt": "2026-12-29T03:59:00",
+      "price": {
+        "amount": 1200,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 4
+        },
+        {
+          "name": "成长薰香",
+          "itemId": 3,
+          "quantity": 2
+        },
+        {
+          "name": "主技能种子（雪吞虫）",
+          "quantity": 1,
+          "pokemonSeedId": 872
+        },
+        {
+          "name": "雪吞虫的糖果",
+          "quantity": 70,
+          "unmapped": true
+        }
+      ],
+      "sources": [
+        {
+          "kind": "official",
+          "url": "https://www.pokemonsleep.net/zh/news/343732313330383932333739313933333438/"
+        }
+      ]
     }
   ]
 }
