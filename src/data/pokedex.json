@@ -8340,7 +8340,7 @@
       }
     ],
     "imageAvailable": true,
-    "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/872.png",
+    "imageSource": "https://cdn.raenonx.cc/api/content/pks?src=/images/pokemon/portrait/872.png",
     "imageFile": "pokemon/portrait/872.webp",
     "berryId": 6,
     "sleepTypeId": 4,
@@ -8395,7 +8395,7 @@
       }
     ],
     "imageAvailable": true,
-    "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/873.png",
+    "imageSource": "https://cdn.raenonx.cc/api/content/pks?src=/images/pokemon/portrait/873.png",
     "imageFile": "pokemon/portrait/873.webp",
     "berryId": 6,
     "sleepTypeId": 4,
@@ -8425,7 +8425,9 @@
         "checkedOn": "2026-12-09"
       }
     ],
-    "imageAvailable": false,
+    "imageAvailable": true,
+    "imageSource": "https://cdn.raenonx.cc/api/content/pks?src=/images/pokemon/portrait/9009.png",
+    "imageFile": "pokemon/portrait/44701.webp",
     "incenseAvailableFrom": "2026-12-21T15:00:00"
   }
 ]
