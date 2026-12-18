@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises'
+import { projectModel } from './model-v3.mjs'
 import path from 'node:path'
 import { validateActivityCatalog } from './activity-model.mjs'
 import { validateActivityArchive } from './activity-archive.mjs'
@@ -10,9 +11,10 @@ for (const file of await fs.readdir(path.join(root, 'src/data'))) {
     data[file] = JSON.parse(await fs.readFile(path.join(root, 'src/data', file), 'utf8'))
   }
 }
+await projectModel(data)
 const archive = JSON.parse(await fs.readFile(path.join(root, 'src/catalogs/activity-archive.json'), 'utf8'))
 const activitiesPath = process.argv[2] || path.join(root, 'src/data/activities.json')
-const activities = JSON.parse(await fs.readFile(activitiesPath, 'utf8'))
+const activities = process.argv[2] ? JSON.parse(await fs.readFile(activitiesPath, 'utf8')) : data['activities.json']
 
 validateActivityArchive(archive)
 validateActivityCatalog(activities, data)

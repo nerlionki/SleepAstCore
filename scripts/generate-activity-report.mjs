@@ -8,9 +8,13 @@ const arch = JSON.parse(
     'utf8'
   )
 );
-const act = JSON.parse(
-  await fs.readFile(path.join(root, 'src/data/activities.json'), 'utf8')
-);
+import { projectModel } from './model-v3.mjs'
+const data = {}
+for (const file of await fs.readdir(path.join(root, 'src/data'))) {
+  if (file.endsWith('.json')) data[file] = JSON.parse(await fs.readFile(path.join(root, 'src/data', file), 'utf8'))
+}
+await projectModel(data)
+const act = data['activities.json']
 const baseline = '17eaae1308a3f06193200c7deda3b4105aa71c24';
 const curated = new Set([
   'good-sleep-day-40',

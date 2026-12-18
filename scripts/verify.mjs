@@ -1,3 +1,5 @@
+import { expandStyles } from './model-v3.mjs'
+import { indexBy } from './v3-checks.mjs'
 import { validateOcrNameCatalog } from './ocr-names.mjs'
 import { itemImageAliases } from './item-catalog.mjs'
 import fs from 'node:fs/promises'
@@ -14,13 +16,13 @@ import { validateSleepLottery } from './validate-sleep-lottery.mjs'
 import { validateIdImages } from './id-images.mjs'
 import { UNIFIED_CATALOG_CAPABILITY, validatePokemonCatalog } from './catalog-model.mjs'
 const root = path.resolve(process.argv[2] || path.join(import.meta.dirname, '../dist'))
-const api = process.env.RESOURCE_API_VERSION || '1'
-if (!['1', '2'].includes(api)) throw new Error('Invalid resource API version')
+const api = process.env.RESOURCE_API_VERSION || '3'
+if (!['1', '2', '3'].includes(api)) throw new Error('Invalid resource API version')
 const context = process.env.RESOURCE_CONTEXT || 'prod'
 if (!['prod', 'test'].includes(context)) throw new Error('Invalid context')
 const manifest = JSON.parse(await fs.readFile(path.join(root, context, `resources/v${api}/manifest.json`), 'utf8'))
 if (manifest.schemaVersion !== 1 || manifest.contract !== `sleepast-data-v${api}` || manifest.clientMajor !== 2) throw new Error('Invalid contract')
-if (api === '2' && (manifest.activityModelVersion !== 2 || !Array.isArray(manifest.requiredCapabilities) || !manifest.requiredCapabilities.every(capability => capability === UNIFIED_CATALOG_CAPABILITY || ACTIVITY_CAPABILITIES.includes(capability)))) throw new Error('Invalid activity model version')
+if (api !== '1' && (manifest.activityModelVersion !== 2 || !Array.isArray(manifest.requiredCapabilities) || !manifest.requiredCapabilities.every(capability => capability === UNIFIED_CATALOG_CAPABILITY || api === '3' && capability === 'catalog-ids-v3' || ACTIVITY_CAPABILITIES.includes(capability)))) throw new Error('Invalid activity model version')
 const prefix = `/${context}/resources/v${api}/releases/${manifest.version}/`
 const sourceRoot = path.resolve(import.meta.dirname, '..')
 let reused = { files: [] }
@@ -31,6 +33,10 @@ if (!manifest.data.path.startsWith(prefix) || manifest.data.path.includes('..') 
 const payload = await fs.readFile(path.join(root, manifest.data.path.slice(1)))
 if (payload.length !== manifest.data.bytes || createHash('sha256').update(payload).digest('hex') !== manifest.data.sha256) throw Error('Invalid resource data')
 const data = JSON.parse(payload)
+if (api === '3') {
+  if (!manifest.requiredCapabilities.includes('catalog-ids-v3') || data['meta.json'].modelV3?.version !== 3) throw Error('Missing V3 catalog')
+  expandStyles(data, data['meta.json'].modelV3, indexBy(data['pokedex.json'], 'pokemon'))
+}
 const aliases = itemImageAliases(data)
 const reusedByPath = new Map()
 for (const item of reused.files) {
@@ -57,18 +63,18 @@ for (const item of Object.values(manifest.assets)) {
   if (bytes.length !== item.bytes || createHash('sha256').update(bytes).digest('hex') !== item.sha256) throw new Error(`Invalid resource: ${item.path}`)
 }
 
-const mainSkillModelVersion = api === '2' ? manifest.mainSkillModelVersion ?? 1 : 1
+const mainSkillModelVersion = api !== '1' ? manifest.mainSkillModelVersion ?? 1 : 1
 if (data['skill-tables.json'].modules.mainSkills.execution.schemaVersion !== mainSkillModelVersion) throw new Error('Invalid main skill model version')
 validateSkillResources(data, mainSkillModelVersion)
 validatePokemonCatalog(data, manifest.requiredCapabilities ?? [])
-if (api === '2' && data['sleep-last-roll-source.json']?.raeFiller !== undefined) validateSleepLottery(data)
+if (api !== '1' && data['sleep-last-roll-source.json']?.raeFiller !== undefined) validateSleepLottery(data)
 validateIdImages(data, manifest.assets)
 if (manifest.files.length !== 43 || manifest.files.slice().sort().join() !== Object.keys(data).sort().join()) throw new Error('Incomplete data bundle')
 if (api === '1') validateActivityResource(data)
 else {
   if (data['activities.json'].schemaVersion !== 2) throw new Error('v2 requires activity schema 2')
   validateActivityCatalog(data['activities.json'], data)
-  if (JSON.stringify(manifest.requiredCapabilities.filter(key => key !== UNIFIED_CATALOG_CAPABILITY)) !== JSON.stringify(data['activities.json'].requiredCapabilities)) throw new Error('Manifest and activity capabilities differ')
+  if (JSON.stringify(manifest.requiredCapabilities.filter(key => key !== UNIFIED_CATALOG_CAPABILITY && key !== 'catalog-ids-v3')) !== JSON.stringify(data['activities.json'].requiredCapabilities)) throw new Error('Manifest and activity capabilities differ')
 }
 validateOcrNameCatalog(data)
 validateEventBundles(data['meta.json'].eventBundles)
@@ -77,7 +83,7 @@ const bundleTextPairs = data['compatibility-maps.json'].modules.text.PAIR
 const announcedPokemon = data['meta.json'].announcedContent?.pokemon ?? []
 const pokemonCatalog = api === '1' ? JSON.parse(await fs.readFile(path.join(sourceRoot, 'src/data/pokedex.json'), 'utf8')) : data['pokedex.json']
 validateBundleArtwork(data['meta.json'].eventBundles, pokemonCatalog, manifest.assets, bundleItems, announcedPokemon)
-if (api === '2') {
+if (api !== '1') {
   validateI18n(data['meta.json'].i18n)
   validateActivityArchive(data['meta.json'].activityArchive, data)
   validateShinyStacking(data['meta.json'].shinyStacking, data)

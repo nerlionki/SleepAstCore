@@ -24,54 +24,59 @@
           "maxLevel": 7,
           "summary": "让卡比兽的能量增加固定值。",
           "detail": "发动后按等级给卡比兽增加对应能量。图鉴里写成能量填充S(X)，X 是这一级的能量。",
-          "columns": [
-            "能量"
-          ],
           "levels": [
-            [
-              "400"
-            ],
-            [
-              "569"
-            ],
-            [
-              "785"
-            ],
-            [
-              "1083"
-            ],
-            [
-              "1496"
-            ],
-            [
-              "2066"
-            ],
-            [
-              "3212"
-            ]
+            {
+              "1": 400
+            },
+            {
+              "1": 569
+            },
+            {
+              "1": 785
+            },
+            {
+              "1": 1083
+            },
+            {
+              "1": 1496
+            },
+            {
+              "1": 2066
+            },
+            {
+              "1": 3212
+            }
           ],
           "model": {
             "classification": "charge",
             "tags": [],
             "effects": [
               {
-                "op": "charge",
+                "op": 101,
                 "amount": {
-                  "column": "能量"
+                  "paramId": 1
                 }
               }
             ],
             "copyable": true,
             "comparisonFastPath": true,
             "chargeValue": {
-              "column": "能量"
+              "paramId": 1
             },
             "displayValue": {
-              "column": "能量"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/1.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "能量",
+              "kind": 1,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 5,
@@ -83,50 +88,46 @@
           "maxLevel": 7,
           "summary": "在最低到最高之间随机增加卡比兽能量。",
           "detail": "每次发动在这一级的下限和上限之间随机取值。",
-          "columns": [
-            "最低",
-            "最高"
-          ],
           "levels": [
-            [
-              "200",
-              "800"
-            ],
-            [
-              "285",
-              "1138"
-            ],
-            [
-              "393",
-              "1570"
-            ],
-            [
-              "542",
-              "2166"
-            ],
-            [
-              "748",
-              "2992"
-            ],
-            [
-              "1033",
-              "4132"
-            ],
-            [
-              "1606",
-              "6424"
-            ]
+            {
+              "1": 200,
+              "2": 800
+            },
+            {
+              "1": 285,
+              "2": 1138
+            },
+            {
+              "1": 393,
+              "2": 1570
+            },
+            {
+              "1": 542,
+              "2": 2166
+            },
+            {
+              "1": 748,
+              "2": 2992
+            },
+            {
+              "1": 1033,
+              "2": 4132
+            },
+            {
+              "1": 1606,
+              "2": 6424
+            }
           ],
           "model": {
             "classification": "charge",
             "tags": [],
             "effects": [
               {
-                "op": "charge",
+                "op": 101,
                 "amount": {
-                  "range": [
-                    "最低",
-                    "最高"
+                  "rangeIds": [
+                    1,
+                    2
                   ]
                 }
               }
@@ -134,20 +135,34 @@
             "copyable": true,
             "comparisonFastPath": true,
             "chargeValue": {
-              "range": [
-                "最低",
-                "最高"
+              "rangeIds": [
+                1,
+                2
               ]
             },
             "displayValue": {
-              "range": [
-                "最低",
-                "最高"
+              "rangeIds": [
+                1,
+                2
               ]
             }
           },
           "imageFile": "mainSkill/5.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "最低",
+              "kind": 1,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "最高",
+              "kind": 1,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 2,
@@ -159,54 +174,59 @@
           "maxLevel": 7,
           "summary": "让卡比兽的能量增加较多的固定值。",
           "detail": "效果和能量填充S相同，数值更高。",
-          "columns": [
-            "能量"
-          ],
           "levels": [
-            [
-              "880"
-            ],
-            [
-              "1251"
-            ],
-            [
-              "1726"
-            ],
-            [
-              "2383"
-            ],
-            [
-              "3290"
-            ],
-            [
-              "4546"
-            ],
-            [
-              "6858"
-            ]
+            {
+              "1": 880
+            },
+            {
+              "1": 1251
+            },
+            {
+              "1": 1726
+            },
+            {
+              "1": 2383
+            },
+            {
+              "1": 3290
+            },
+            {
+              "1": 4546
+            },
+            {
+              "1": 6858
+            }
           ],
           "model": {
             "classification": "charge",
             "tags": [],
             "effects": [
               {
-                "op": "charge",
+                "op": 101,
                 "amount": {
-                  "column": "能量"
+                  "paramId": 1
                 }
               }
             ],
             "copyable": true,
             "comparisonFastPath": true,
             "chargeValue": {
-              "column": "能量"
+              "paramId": 1
             },
             "displayValue": {
-              "column": "能量"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/2.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "能量",
+              "kind": 1,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 15,
@@ -218,39 +238,35 @@
           "maxLevel": 7,
           "summary": "能量随蓄力层数提高，发动后层数归零。",
           "detail": "平时积蓄层数，最多 10 层。发动时按当前层数给予能量，然后回到 0 层。下表是 0 层和 10 层。",
-          "columns": [
-            "0 层",
-            "10 层"
-          ],
           "levels": [
-            [
-              "600",
-              "12120"
-            ],
-            [
-              "853",
-              "17231"
-            ],
-            [
-              "1177",
-              "23776"
-            ],
-            [
-              "1625",
-              "32827"
-            ],
-            [
-              "2243",
-              "45309"
-            ],
-            [
-              "3099",
-              "62600"
-            ],
-            [
-              "4502",
-              "90940"
-            ]
+            {
+              "1": 600,
+              "2": 12120
+            },
+            {
+              "1": 853,
+              "2": 17231
+            },
+            {
+              "1": 1177,
+              "2": 23776
+            },
+            {
+              "1": 1625,
+              "2": 32827
+            },
+            {
+              "1": 2243,
+              "2": 45309
+            },
+            {
+              "1": 3099,
+              "2": 62600
+            },
+            {
+              "1": 4502,
+              "2": 90940
+            }
           ],
           "extra": [
             {
@@ -368,7 +384,8 @@
             "tags": [],
             "effects": [
               {
-                "op": "accumulateRelease",
+                "op": 113,
+                "kind": "accumulateRelease",
                 "maxStacks": 10,
                 "releaseChance": 0.265,
                 "extraTable": 0
@@ -377,14 +394,28 @@
             "copyable": true,
             "comparisonFastPath": false,
             "chargeValue": {
-              "column": "0 层"
+              "paramId": 1
             },
             "displayValue": {
-              "column": "0 层"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/15.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "0 层",
+              "kind": 1,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "10 层",
+              "kind": 1,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 22,
@@ -396,64 +427,70 @@
           "maxLevel": 7,
           "summary": "增加能量，并让非恶属性成员活力下降。",
           "detail": "给予卡比兽能量。全队非恶属性宝可梦活力固定 −12，最低为 0。",
-          "columns": [
-            "能量"
-          ],
           "levels": [
-            [
-              "2640"
-            ],
-            [
-              "3753"
-            ],
-            [
-              "5178"
-            ],
-            [
-              "7149"
-            ],
-            [
-              "9870"
-            ],
-            [
-              "13638"
-            ],
-            [
-              "18515"
-            ]
+            {
+              "1": 2640
+            },
+            {
+              "1": 3753
+            },
+            {
+              "1": 5178
+            },
+            {
+              "1": 7149
+            },
+            {
+              "1": 9870
+            },
+            {
+              "1": 13638
+            },
+            {
+              "1": 18515
+            }
           ],
           "model": {
             "classification": "charge",
             "tags": [],
             "effects": [
               {
-                "op": "charge",
+                "op": 101,
                 "amount": {
-                  "column": "能量"
+                  "paramId": 1
                 }
               },
               {
-                "op": "drainEnergy",
+                "op": 102,
+                "kind": "drainEnergy",
                 "amount": 12,
                 "target": {
                   "kind": "team"
                 },
                 "condition": {
-                  "targetTypeNot": "恶"
+                  "excludeTypeId": 16
                 }
               }
             ],
             "copyable": false,
             "comparisonFastPath": false,
             "chargeValue": {
-              "column": "能量"
+              "paramId": 1
             },
             "displayValue": {
-              "column": "能量"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/22.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "能量",
+              "kind": 1,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 40,
@@ -465,50 +502,46 @@
           "maxLevel": 6,
           "summary": "增加能量，并提升超能力属性树果的能量。",
           "detail": "领域每次发动叠加，最多提升 24%，持续到迁移岛屿，移出超梦不会清除。",
-          "columns": [
-            "能量",
-            "树果领域"
-          ],
           "levels": [
-            [
-              "1408",
-              "0.6%"
-            ],
-            [
-              "2002",
-              "0.8%"
-            ],
-            [
-              "2762",
-              "1%"
-            ],
-            [
-              "3813",
-              "1.2%"
-            ],
-            [
-              "5264",
-              "1.6%"
-            ],
-            [
-              "7274",
-              "2%"
-            ]
+            {
+              "1": 1408,
+              "2": 0.006
+            },
+            {
+              "1": 2002,
+              "2": 0.008
+            },
+            {
+              "1": 2762,
+              "2": 0.01
+            },
+            {
+              "1": 3813,
+              "2": 0.012
+            },
+            {
+              "1": 5264,
+              "2": 0.016
+            },
+            {
+              "1": 7274,
+              "2": 0.02
+            }
           ],
           "model": {
             "classification": "charge",
             "tags": [],
             "effects": [
               {
-                "op": "charge",
+                "op": 101,
                 "amount": {
-                  "column": "能量"
+                  "paramId": 1
                 }
               },
               {
-                "op": "zone",
+                "op": 112,
                 "amount": {
-                  "column": "树果领域",
+                  "paramId": 2,
                   "percent": true
                 }
               }
@@ -516,14 +549,28 @@
             "copyable": false,
             "comparisonFastPath": false,
             "chargeValue": {
-              "column": "能量"
+              "paramId": 1
             },
             "displayValue": {
-              "column": "能量"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/40.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "能量",
+              "kind": 1,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "树果领域",
+              "kind": 11,
+              "unit": 2
+            }
+          ]
         },
         {
           "id": 3,
@@ -535,43 +582,40 @@
           "maxLevel": 8,
           "summary": "获得固定数量的梦之碎片。",
           "detail": "图鉴写成梦之碎片获取S(X) 时，X 是这一级的碎片数。",
-          "columns": [
-            "梦碎"
-          ],
           "levels": [
-            [
-              "240"
-            ],
-            [
-              "340"
-            ],
-            [
-              "480"
-            ],
-            [
-              "670"
-            ],
-            [
-              "920"
-            ],
-            [
-              "1260"
-            ],
-            [
-              "1800"
-            ],
-            [
-              "2500"
-            ]
+            {
+              "1": 240
+            },
+            {
+              "1": 340
+            },
+            {
+              "1": 480
+            },
+            {
+              "1": 670
+            },
+            {
+              "1": 920
+            },
+            {
+              "1": 1260
+            },
+            {
+              "1": 1800
+            },
+            {
+              "1": 2500
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "currency",
+                "op": 103,
                 "amount": {
-                  "column": "梦碎"
+                  "paramId": 1
                 },
                 "currency": "dreamShards",
                 "profiles": [
@@ -583,7 +627,15 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/3.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "梦碎",
+              "kind": 3,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 6,
@@ -595,54 +647,50 @@
           "maxLevel": 8,
           "summary": "在区间内随机获得梦之碎片。",
           "detail": "每次发动在下限和上限之间随机取值。",
-          "columns": [
-            "最低",
-            "最高"
-          ],
           "levels": [
-            [
-              "120",
-              "480"
-            ],
-            [
-              "170",
-              "680"
-            ],
-            [
-              "240",
-              "960"
-            ],
-            [
-              "335",
-              "1340"
-            ],
-            [
-              "460",
-              "1840"
-            ],
-            [
-              "630",
-              "2520"
-            ],
-            [
-              "900",
-              "3600"
-            ],
-            [
-              "1150",
-              "4600"
-            ]
+            {
+              "1": 120,
+              "2": 480
+            },
+            {
+              "1": 170,
+              "2": 680
+            },
+            {
+              "1": 240,
+              "2": 960
+            },
+            {
+              "1": 335,
+              "2": 1340
+            },
+            {
+              "1": 460,
+              "2": 1840
+            },
+            {
+              "1": 630,
+              "2": 2520
+            },
+            {
+              "1": 900,
+              "2": 3600
+            },
+            {
+              "1": 1150,
+              "2": 4600
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "currency",
+                "op": 103,
                 "amount": {
-                  "range": [
-                    "最低",
-                    "最高"
+                  "rangeIds": [
+                    1,
+                    2
                   ]
                 },
                 "currency": "dreamShards",
@@ -655,7 +703,21 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/6.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "最低",
+              "kind": 3,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "最高",
+              "kind": 3,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 39,
@@ -667,58 +729,54 @@
           "maxLevel": 8,
           "summary": "同时获得梦之碎片和能量。",
           "detail": "一次发动同时结算碎片和卡比兽能量。",
-          "columns": [
-            "梦碎",
-            "能量"
-          ],
           "levels": [
-            [
-              "240",
-              "200"
-            ],
-            [
-              "340",
-              "285"
-            ],
-            [
-              "480",
-              "393"
-            ],
-            [
-              "670",
-              "542"
-            ],
-            [
-              "920",
-              "748"
-            ],
-            [
-              "1260",
-              "1033"
-            ],
-            [
-              "1800",
-              "1501"
-            ],
-            [
-              "2500",
-              "2042"
-            ]
+            {
+              "1": 240,
+              "2": 200
+            },
+            {
+              "1": 340,
+              "2": 285
+            },
+            {
+              "1": 480,
+              "2": 393
+            },
+            {
+              "1": 670,
+              "2": 542
+            },
+            {
+              "1": 920,
+              "2": 748
+            },
+            {
+              "1": 1260,
+              "2": 1033
+            },
+            {
+              "1": 1800,
+              "2": 1501
+            },
+            {
+              "1": 2500,
+              "2": 2042
+            }
           ],
           "model": {
             "classification": "charge",
             "tags": [],
             "effects": [
               {
-                "op": "charge",
+                "op": 101,
                 "amount": {
-                  "column": "能量"
+                  "paramId": 2
                 }
               },
               {
-                "op": "currency",
+                "op": 103,
                 "amount": {
-                  "column": "梦碎"
+                  "paramId": 1
                 },
                 "currency": "dreamShards",
                 "profiles": [
@@ -729,14 +787,28 @@
             "copyable": true,
             "comparisonFastPath": false,
             "chargeValue": {
-              "column": "能量"
+              "paramId": 2
             },
             "displayValue": {
-              "column": "能量"
+              "paramId": 2
             }
           },
           "imageFile": "mainSkill/39.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "梦碎",
+              "kind": 3,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "能量",
+              "kind": 1,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 4,
@@ -748,37 +820,35 @@
           "maxLevel": 6,
           "summary": "让随机 1 名同伴回复活力。",
           "detail": "目标是随机一名同伴，不是固定活力最低的那只。",
-          "columns": [
-            "活力"
-          ],
           "levels": [
-            [
-              "12"
-            ],
-            [
-              "15"
-            ],
-            [
-              "20"
-            ],
-            [
-              "25"
-            ],
-            [
-              "33"
-            ],
-            [
-              "44"
-            ]
+            {
+              "1": 12
+            },
+            {
+              "1": 15
+            },
+            {
+              "1": 20
+            },
+            {
+              "1": 25
+            },
+            {
+              "1": 33
+            },
+            {
+              "1": 44
+            }
           ],
           "model": {
             "classification": "healOne",
             "tags": [],
             "effects": [
               {
-                "op": "heal",
+                "op": 102,
+                "kind": "heal",
                 "amount": {
-                  "column": "活力"
+                  "paramId": 1
                 },
                 "target": {
                   "kind": "random",
@@ -792,7 +862,7 @@
             "copyable": true,
             "comparisonFastPath": false,
             "displayValue": {
-              "column": "活力"
+              "paramId": 1
             },
             "targetEvidence": {
               "official": "https://www.pokemonsleep.net/zh/news/333233323437383534383636393233353231/",
@@ -805,7 +875,15 @@
             }
           },
           "imageFile": "mainSkill/4.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "活力",
+              "kind": 2,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 7,
@@ -817,37 +895,35 @@
           "maxLevel": 6,
           "summary": "让自己回复活力。",
           "detail": "只回复发动者自己。",
-          "columns": [
-            "活力"
-          ],
           "levels": [
-            [
-              "12"
-            ],
-            [
-              "16.2"
-            ],
-            [
-              "21.2"
-            ],
-            [
-              "26.6"
-            ],
-            [
-              "33.6"
-            ],
-            [
-              "43.4"
-            ]
+            {
+              "1": 12
+            },
+            {
+              "1": 16.2
+            },
+            {
+              "1": 21.2
+            },
+            {
+              "1": 26.6
+            },
+            {
+              "1": 33.6
+            },
+            {
+              "1": 43.4
+            }
           ],
           "model": {
             "classification": "healSelf",
             "tags": [],
             "effects": [
               {
-                "op": "heal",
+                "op": 102,
+                "kind": "heal",
                 "amount": {
-                  "column": "活力"
+                  "paramId": 1
                 },
                 "target": {
                   "kind": "self"
@@ -857,11 +933,19 @@
             "copyable": true,
             "comparisonFastPath": true,
             "displayValue": {
-              "column": "活力"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/7.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "活力",
+              "kind": 2,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 8,
@@ -873,37 +957,35 @@
           "maxLevel": 6,
           "summary": "让全队回复活力。",
           "detail": "场上每一只都会回复表中的活力。",
-          "columns": [
-            "活力"
-          ],
           "levels": [
-            [
-              "5"
-            ],
-            [
-              "7"
-            ],
-            [
-              "9"
-            ],
-            [
-              "11.4"
-            ],
-            [
-              "15"
-            ],
-            [
-              "18.1"
-            ]
+            {
+              "1": 5
+            },
+            {
+              "1": 7
+            },
+            {
+              "1": 9
+            },
+            {
+              "1": 11.4
+            },
+            {
+              "1": 15
+            },
+            {
+              "1": 18.1
+            }
           ],
           "model": {
             "classification": "healAll",
             "tags": [],
             "effects": [
               {
-                "op": "heal",
+                "op": 102,
+                "kind": "heal",
                 "amount": {
-                  "column": "活力"
+                  "paramId": 1
                 },
                 "target": {
                   "kind": "team"
@@ -913,11 +995,19 @@
             "copyable": true,
             "comparisonFastPath": true,
             "displayValue": {
-              "column": "活力"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/8.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "活力",
+              "kind": 2,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 17,
@@ -929,53 +1019,51 @@
           "maxLevel": 6,
           "summary": "自己回复活力，有时再让随机同伴回复。",
           "detail": "必定回复自己。有机会再回复随机一名同伴。",
-          "columns": [
-            "自己",
-            "同伴"
-          ],
           "levels": [
-            [
-              "12",
-              "6.3"
-            ],
-            [
-              "16.2",
-              "7.7"
-            ],
-            [
-              "21.2",
-              "10.1"
-            ],
-            [
-              "26.6",
-              "13"
-            ],
-            [
-              "33.6",
-              "17.2"
-            ],
-            [
-              "43.4",
-              "22.8"
-            ]
+            {
+              "1": 12,
+              "2": 6.3
+            },
+            {
+              "1": 16.2,
+              "2": 7.7
+            },
+            {
+              "1": 21.2,
+              "2": 10.1
+            },
+            {
+              "1": 26.6,
+              "2": 13
+            },
+            {
+              "1": 33.6,
+              "2": 17.2
+            },
+            {
+              "1": 43.4,
+              "2": 22.8
+            }
           ],
           "model": {
             "classification": "healAll",
             "tags": [],
             "effects": [
               {
-                "op": "heal",
+                "op": 102,
+                "kind": "heal",
                 "amount": {
-                  "column": "自己"
+                  "paramId": 1
                 },
                 "target": {
                   "kind": "self"
                 }
               },
               {
-                "op": "heal",
+                "op": 102,
+                "kind": "heal",
                 "amount": {
-                  "column": "同伴"
+                  "paramId": 2
                 },
                 "chance": {
                   "probability": 0.45
@@ -996,11 +1084,25 @@
             "copyable": true,
             "comparisonFastPath": false,
             "displayValue": {
-              "column": "自己"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/17.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "自己",
+              "kind": 2,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "同伴",
+              "kind": 2,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 21,
@@ -1012,42 +1114,37 @@
           "maxLevel": 6,
           "summary": "全队回复活力，并按同属性只数掉落树果。",
           "detail": "回复全队。同属性宝可梦越多，自己和同伴拿到的树果越多。下表是 1 只和 5 只同属性时，自己获得的树果。",
-          "columns": [
-            "活力",
-            "1 只",
-            "5 只"
-          ],
           "levels": [
-            [
-              "3",
-              "5",
-              "14"
-            ],
-            [
-              "4",
-              "9",
-              "19"
-            ],
-            [
-              "5",
-              "13",
-              "24"
-            ],
-            [
-              "7",
-              "17",
-              "29"
-            ],
-            [
-              "9",
-              "21",
-              "30"
-            ],
-            [
-              "11",
-              "25",
-              "32"
-            ]
+            {
+              "1": 3,
+              "2": 5,
+              "3": 14
+            },
+            {
+              "1": 4,
+              "2": 9,
+              "3": 19
+            },
+            {
+              "1": 5,
+              "2": 13,
+              "3": 24
+            },
+            {
+              "1": 7,
+              "2": 17,
+              "3": 29
+            },
+            {
+              "1": 9,
+              "2": 21,
+              "3": 30
+            },
+            {
+              "1": 11,
+              "2": 25,
+              "3": 32
+            }
           ],
           "model": {
             "classification": "healAll",
@@ -1060,16 +1157,17 @@
                 },
                 "effects": [
                   {
-                    "op": "heal",
+                    "op": 102,
+                    "kind": "heal",
                     "amount": {
-                      "column": "活力"
+                      "paramId": 1
                     },
                     "target": {
                       "kind": "self"
                     }
                   },
                   {
-                    "op": "berries",
+                    "op": 106,
                     "target": {
                       "kind": "self"
                     },
@@ -1086,11 +1184,31 @@
             "copyable": true,
             "comparisonFastPath": false,
             "displayValue": {
-              "column": "活力"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/21.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "活力",
+              "kind": 2,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "1 只",
+              "kind": 5,
+              "unit": 1
+            },
+            {
+              "id": 3,
+              "label": "5 只",
+              "kind": 5,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 30,
@@ -1102,35 +1220,31 @@
           "maxLevel": 6,
           "summary": "回复活力，并给予仅抽选技能的额外帮忙。",
           "detail": "回复随机一名同伴；额外帮忙只抽选技能，不产生树果和食材，不保证触发。配队按至少触发一次的概率估算。",
-          "columns": [
-            "活力",
-            "技能帮忙"
-          ],
           "levels": [
-            [
-              "9",
-              "2"
-            ],
-            [
-              "12",
-              "3"
-            ],
-            [
-              "16",
-              "4"
-            ],
-            [
-              "20",
-              "5"
-            ],
-            [
-              "27",
-              "6"
-            ],
-            [
-              "35",
-              "7"
-            ]
+            {
+              "1": 9,
+              "2": 2
+            },
+            {
+              "1": 12,
+              "2": 3
+            },
+            {
+              "1": 16,
+              "2": 4
+            },
+            {
+              "1": 20,
+              "2": 5
+            },
+            {
+              "1": 27,
+              "2": 6
+            },
+            {
+              "1": 35,
+              "2": 7
+            }
           ],
           "model": {
             "classification": "healOne",
@@ -1143,18 +1257,19 @@
                 },
                 "effects": [
                   {
-                    "op": "heal",
+                    "op": 102,
+                    "kind": "heal",
                     "amount": {
-                      "column": "活力"
+                      "paramId": 1
                     },
                     "target": {
                       "kind": "self"
                     }
                   },
                   {
-                    "op": "skillOnlyHelp",
+                    "op": 108,
                     "amount": {
-                      "column": "技能帮忙"
+                      "paramId": 2
                     },
                     "target": {
                       "kind": "self"
@@ -1166,11 +1281,25 @@
             "copyable": true,
             "comparisonFastPath": false,
             "displayValue": {
-              "column": "活力"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/30.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "活力",
+              "kind": 2,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "技能帮忙",
+              "kind": 7,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 32,
@@ -1182,44 +1311,42 @@
           "maxLevel": 6,
           "summary": "全队回复活力，有时获得道具。",
           "detail": "回复量和全体疗愈相同，另外有机会获得一份道具。",
-          "columns": [
-            "活力"
-          ],
           "levels": [
-            [
-              "5"
-            ],
-            [
-              "7"
-            ],
-            [
-              "9"
-            ],
-            [
-              "11.4"
-            ],
-            [
-              "15"
-            ],
-            [
-              "18.1"
-            ]
+            {
+              "1": 5
+            },
+            {
+              "1": 7
+            },
+            {
+              "1": 9
+            },
+            {
+              "1": 11.4
+            },
+            {
+              "1": 15
+            },
+            {
+              "1": 18.1
+            }
           ],
           "model": {
             "classification": "healAll",
             "tags": [],
             "effects": [
               {
-                "op": "heal",
+                "op": 102,
+                "kind": "heal",
                 "amount": {
-                  "column": "活力"
+                  "paramId": 1
                 },
                 "target": {
                   "kind": "team"
                 }
               },
               {
-                "op": "giveItem",
+                "op": 104,
                 "amount": 1,
                 "itemId": 108,
                 "chance": {
@@ -1230,11 +1357,19 @@
             "copyable": true,
             "comparisonFastPath": false,
             "displayValue": {
-              "column": "活力"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/32.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "活力",
+              "kind": 2,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 35,
@@ -1246,42 +1381,37 @@
           "maxLevel": 6,
           "summary": "回复两名同伴，并追加帮忙。",
           "detail": "回复随机两名同伴。拉帝欧斯在场时，帮忙次数还会再增加。",
-          "columns": [
-            "活力",
-            "帮忙",
-            "组合追加"
-          ],
           "levels": [
-            [
-              "6",
-              "1",
-              "1"
-            ],
-            [
-              "8",
-              "2",
-              "1"
-            ],
-            [
-              "10",
-              "2",
-              "2"
-            ],
-            [
-              "13",
-              "3",
-              "2"
-            ],
-            [
-              "17",
-              "4",
-              "2"
-            ],
-            [
-              "22",
-              "4",
-              "3"
-            ]
+            {
+              "1": 6,
+              "2": 1,
+              "3": 1
+            },
+            {
+              "1": 8,
+              "2": 2,
+              "3": 1
+            },
+            {
+              "1": 10,
+              "2": 2,
+              "3": 2
+            },
+            {
+              "1": 13,
+              "2": 3,
+              "3": 2
+            },
+            {
+              "1": 17,
+              "2": 4,
+              "3": 2
+            },
+            {
+              "1": 22,
+              "2": 4,
+              "3": 3
+            }
           ],
           "model": {
             "classification": "healOne",
@@ -1310,20 +1440,21 @@
                 },
                 "effects": [
                   {
-                    "op": "heal",
+                    "op": 102,
+                    "kind": "heal",
                     "amount": {
-                      "column": "活力"
+                      "paramId": 1
                     },
                     "target": {
                       "kind": "self"
                     }
                   },
                   {
-                    "op": "help",
+                    "op": 107,
                     "amount": {
                       "add": [
                         {
-                          "column": "帮忙"
+                          "paramId": 2
                         },
                         {
                           "when": {
@@ -1332,7 +1463,7 @@
                             ]
                           },
                           "then": {
-                            "column": "组合追加"
+                            "paramId": 3
                           },
                           "otherwise": 0
                         }
@@ -1348,11 +1479,31 @@
             "copyable": false,
             "comparisonFastPath": false,
             "displayValue": {
-              "column": "活力"
+              "paramId": 1
             }
           },
           "imageFile": "mainSkill/35.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "活力",
+              "kind": 2,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "帮忙",
+              "kind": 6,
+              "unit": 1
+            },
+            {
+              "id": 3,
+              "label": "组合追加",
+              "kind": 6,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 9,
@@ -1364,40 +1515,37 @@
           "maxLevel": 7,
           "summary": "让随机一名同伴立刻帮忙。",
           "detail": "发动后，随机一名同伴立刻进行表中次数的帮忙，这些帮忙不发动主技能。",
-          "columns": [
-            "帮忙"
-          ],
           "levels": [
-            [
-              "6"
-            ],
-            [
-              "7"
-            ],
-            [
-              "8"
-            ],
-            [
-              "9"
-            ],
-            [
-              "10"
-            ],
-            [
-              "11"
-            ],
-            [
-              "12"
-            ]
+            {
+              "1": 6
+            },
+            {
+              "1": 7
+            },
+            {
+              "1": 8
+            },
+            {
+              "1": 9
+            },
+            {
+              "1": 10
+            },
+            {
+              "1": 11
+            },
+            {
+              "1": 12
+            }
           ],
           "model": {
             "classification": "support",
             "tags": [],
             "effects": [
               {
-                "op": "help",
+                "op": 107,
                 "amount": {
-                  "column": "帮忙"
+                  "paramId": 1
                 },
                 "target": {
                   "kind": "random",
@@ -1410,12 +1558,20 @@
             "copyable": true,
             "comparisonFastPath": false,
             "displayValue": {
-              "column": "帮忙"
+              "paramId": 1
             },
             "berryRanking": "support"
           },
           "imageFile": "mainSkill/9.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "帮忙",
+              "kind": 6,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 14,
@@ -1427,42 +1583,38 @@
           "maxLevel": 6,
           "summary": "全队立刻帮忙，同属性队友有追加次数。",
           "detail": "全队立刻帮忙。和自己同属性的队友还会按阶段追加次数，最高追加见右列。",
-          "columns": [
-            "全队",
-            "同属性追加"
-          ],
           "levels": [
-            [
-              "2",
-              "4"
-            ],
-            [
-              "3",
-              "4"
-            ],
-            [
-              "3",
-              "5"
-            ],
-            [
-              "4",
-              "5"
-            ],
-            [
-              "4",
-              "6"
-            ],
-            [
-              "5",
-              "6"
-            ]
+            {
+              "1": 2,
+              "2": 4
+            },
+            {
+              "1": 3,
+              "2": 4
+            },
+            {
+              "1": 3,
+              "2": 5
+            },
+            {
+              "1": 4,
+              "2": 5
+            },
+            {
+              "1": 4,
+              "2": 6
+            },
+            {
+              "1": 5,
+              "2": 6
+            }
           ],
           "model": {
             "classification": "typeAccel",
             "tags": [],
             "effects": [
               {
-                "op": "help",
+                "op": 107,
                 "amount": {
                   "table": "BOOST"
                 },
@@ -1475,7 +1627,21 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/14.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "全队",
+              "kind": 6,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "同属性追加",
+              "kind": 6,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 10,
@@ -1487,40 +1653,38 @@
           "maxLevel": 7,
           "summary": "随机获得已解锁的食材。",
           "detail": "从账号已解锁的食材中随机获得表中的个数；本项目默认全部解锁。",
-          "columns": [
-            "食材"
-          ],
           "levels": [
-            [
-              "6"
-            ],
-            [
-              "8"
-            ],
-            [
-              "11"
-            ],
-            [
-              "14"
-            ],
-            [
-              "17"
-            ],
-            [
-              "21"
-            ],
-            [
-              "24"
-            ]
+            {
+              "1": 6
+            },
+            {
+              "1": 8
+            },
+            {
+              "1": 11
+            },
+            {
+              "1": 14
+            },
+            {
+              "1": 17
+            },
+            {
+              "1": 21
+            },
+            {
+              "1": 24
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "ingredients",
+                "op": 105,
+                "kind": "ingredients",
                 "amount": {
-                  "column": "食材"
+                  "paramId": 1
                 },
                 "draws": 3
               }
@@ -1529,7 +1693,15 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/10.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "食材",
+              "kind": 4,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 16,
@@ -1541,55 +1713,52 @@
           "maxLevel": 6,
           "summary": "掉落树果，并可能暴击追加。",
           "detail": "自己获得基础数量，其他队友各获得追加数量。大成功时所有数量变为 3 倍；大成功后，直到下次睡眠研究或手动登记前不会再次大成功。",
-          "columns": [
-            "基础",
-            "追加"
-          ],
           "levels": [
-            [
-              "8",
-              "1"
-            ],
-            [
-              "10",
-              "2"
-            ],
-            [
-              "15",
-              "2"
-            ],
-            [
-              "17",
-              "3"
-            ],
-            [
-              "19",
-              "4"
-            ],
-            [
-              "21",
-              "5"
-            ]
+            {
+              "1": 8,
+              "2": 1
+            },
+            {
+              "1": 10,
+              "2": 2
+            },
+            {
+              "1": 15,
+              "2": 2
+            },
+            {
+              "1": 17,
+              "2": 3
+            },
+            {
+              "1": 19,
+              "2": 4
+            },
+            {
+              "1": 21,
+              "2": 5
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "onceBonus",
+                "op": 113,
+                "kind": "onceBonus",
                 "releaseChance": 0.185,
                 "bonus": 2,
                 "effects": [
                   {
-                    "op": "berries",
+                    "op": 106,
                     "target": {
                       "kind": "team"
                     },
                     "selfAmount": {
-                      "column": "基础"
+                      "paramId": 1
                     },
                     "otherAmount": {
-                      "column": "追加"
+                      "paramId": 2
                     }
                   }
                 ]
@@ -1600,7 +1769,21 @@
             "berryRanking": "unlimited"
           },
           "imageFile": "mainSkill/16.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "基础",
+              "kind": 5,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "追加",
+              "kind": 5,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 20,
@@ -1612,50 +1795,46 @@
           "maxLevel": 6,
           "summary": "掉落树果。",
           "detail": "获得基础树果，并固定追加右侧数量，没有暴击。",
-          "columns": [
-            "基础",
-            "追加"
-          ],
           "levels": [
-            [
-              "11",
-              "1"
-            ],
-            [
-              "14",
-              "2"
-            ],
-            [
-              "21",
-              "2"
-            ],
-            [
-              "24",
-              "3"
-            ],
-            [
-              "27",
-              "4"
-            ],
-            [
-              "30",
-              "5"
-            ]
+            {
+              "1": 11,
+              "2": 1
+            },
+            {
+              "1": 14,
+              "2": 2
+            },
+            {
+              "1": 21,
+              "2": 2
+            },
+            {
+              "1": 24,
+              "2": 3
+            },
+            {
+              "1": 27,
+              "2": 4
+            },
+            {
+              "1": 30,
+              "2": 5
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "berries",
+                "op": 106,
                 "target": {
                   "kind": "team"
                 },
                 "selfAmount": {
-                  "column": "基础"
+                  "paramId": 1
                 },
                 "otherAmount": {
-                  "column": "追加"
+                  "paramId": 2
                 }
               }
             ],
@@ -1664,7 +1843,21 @@
             "berryRanking": "unlimited"
           },
           "imageFile": "mainSkill/20.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "基础",
+              "kind": 5,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "追加",
+              "kind": 5,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 23,
@@ -1673,106 +1866,13 @@
           "aliases": [
             "超幸運（食材精選S）"
           ],
-          "maxLevel": 7,
           "summary": "从蘑菇、豆制肉、大豆、咖啡豆里随机获得，小概率大量梦碎。",
           "detail": "四种食材各约 21.5%。大成功时改为 500 到 20000 梦之碎片，概率约 14%。",
-          "columns": [
-            "食材",
-            "梦碎",
-            "大成功"
-          ],
-          "levels": [
-            [
-              "5",
-              "500",
-              "2500"
-            ],
-            [
-              "6",
-              "720",
-              "3600"
-            ],
-            [
-              "8",
-              "1030",
-              "5150"
-            ],
-            [
-              "11",
-              "1440",
-              "7200"
-            ],
-            [
-              "13",
-              "2000",
-              "10000"
-            ],
-            [
-              "16",
-              "2800",
-              "14000"
-            ],
-            [
-              "18",
-              "4000",
-              "20000"
-            ]
-          ],
-          "model": {
-            "classification": "other",
-            "tags": [],
-            "effects": [
-              {
-                "op": "ingredients",
-                "amount": {
-                  "column": "食材"
-                },
-                "pool": [
-                  2,
-                  7,
-                  15,
-                  17
-                ],
-                "draws": 1,
-                "chance": {
-                  "probability": 0.14,
-                  "test": "gte",
-                  "expectedProbability": 0.86
-                }
-              },
-              {
-                "op": "currency",
-                "amount": {
-                  "add": [
-                    {
-                      "multiply": [
-                        {
-                          "column": "梦碎"
-                        },
-                        0.112
-                      ]
-                    },
-                    {
-                      "multiply": [
-                        {
-                          "column": "大成功"
-                        },
-                        0.028
-                      ]
-                    }
-                  ]
-                },
-                "currency": "dreamShards",
-                "profiles": [
-                  "expected"
-                ]
-              }
-            ],
-            "copyable": true,
-            "comparisonFastPath": false
-          },
           "imageFile": "mainSkill/23.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "definitionId": 1,
+          "poolId": 23,
+          "outcomeProfileId": 1
         },
         {
           "id": 24,
@@ -1781,80 +1881,13 @@
           "aliases": [
             "怪力鉗（食材精選S）"
           ],
-          "maxLevel": 7,
           "summary": "从洋芋、油、番茄、玉米里随机获得，小概率双倍。",
           "detail": "四种食材平分概率。大成功时数量翻倍。",
-          "columns": [
-            "食材",
-            "大成功"
-          ],
-          "levels": [
-            [
-              "5",
-              "10"
-            ],
-            [
-              "6",
-              "12"
-            ],
-            [
-              "8",
-              "16"
-            ],
-            [
-              "11",
-              "22"
-            ],
-            [
-              "13",
-              "26"
-            ],
-            [
-              "16",
-              "32"
-            ],
-            [
-              "18",
-              "36"
-            ]
-          ],
-          "model": {
-            "classification": "other",
-            "tags": [],
-            "effects": [
-              {
-                "op": "ingredients",
-                "amount": {
-                  "multiply": [
-                    {
-                      "column": "食材"
-                    },
-                    {
-                      "expected": 1.1666666666666667,
-                      "sampled": {
-                        "randomMultiplier": {
-                          "chance": 0.16666666666666666,
-                          "hit": 2,
-                          "miss": 1
-                        }
-                      }
-                    }
-                  ]
-                },
-                "pool": [
-                  4,
-                  10,
-                  12,
-                  16
-                ],
-                "draws": 1
-              }
-            ],
-            "copyable": true,
-            "comparisonFastPath": false
-          },
           "imageFile": "mainSkill/24.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "definitionId": 1,
+          "poolId": 24,
+          "outcomeProfileId": 2
         },
         {
           "id": 26,
@@ -1866,39 +1899,35 @@
           "maxLevel": 7,
           "summary": "获取食材；队伍有正电或负电技能时追加第一食材。",
           "detail": "从已解锁食材中抽选，队伍中有正电／负电技能时，再追加发动者的第一食材。挥指使用普通正电的追加数量。",
-          "columns": [
-            "携带",
-            "一致追加"
-          ],
           "levels": [
-            [
-              "5",
-              "6"
-            ],
-            [
-              "7",
-              "7"
-            ],
-            [
-              "9",
-              "8"
-            ],
-            [
-              "11",
-              "9"
-            ],
-            [
-              "13",
-              "10"
-            ],
-            [
-              "16",
-              "11"
-            ],
-            [
-              "18",
-              "12"
-            ]
+            {
+              "1": 5,
+              "2": 6
+            },
+            {
+              "1": 7,
+              "2": 7
+            },
+            {
+              "1": 9,
+              "2": 8
+            },
+            {
+              "1": 11,
+              "2": 9
+            },
+            {
+              "1": 13,
+              "2": 10
+            },
+            {
+              "1": 16,
+              "2": 11
+            },
+            {
+              "1": 18,
+              "2": 12
+            }
           ],
           "model": {
             "classification": "other",
@@ -1907,9 +1936,10 @@
             ],
             "effects": [
               {
-                "op": "ingredients",
+                "op": 105,
+                "kind": "ingredients",
                 "amount": {
-                  "column": "携带"
+                  "paramId": 1
                 },
                 "draws": 3,
                 "roundingBonus": {
@@ -1927,15 +1957,16 @@
                     ]
                   },
                   "then": {
-                    "column": "一致追加"
+                    "paramId": 2
                   },
                   "otherwise": 0
                 }
               },
               {
-                "op": "firstIngredient",
+                "op": 105,
+                "kind": "firstIngredient",
                 "amount": {
-                  "column": "一致追加"
+                  "paramId": 2
                 },
                 "condition": {
                   "teamSkillTags": [
@@ -1949,7 +1980,21 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/26.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "携带",
+              "kind": 4,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "一致追加",
+              "kind": 4,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 27,
@@ -1961,39 +2006,35 @@
           "maxLevel": 7,
           "summary": "和正电相同，属性一致时的追加更多。",
           "detail": "携带食材数量与另一条正电相同，一致追加从 6 提高到 14。",
-          "columns": [
-            "携带",
-            "一致追加"
-          ],
           "levels": [
-            [
-              "5",
-              "6"
-            ],
-            [
-              "7",
-              "7"
-            ],
-            [
-              "9",
-              "9"
-            ],
-            [
-              "11",
-              "10"
-            ],
-            [
-              "13",
-              "12"
-            ],
-            [
-              "16",
-              "13"
-            ],
-            [
-              "18",
-              "14"
-            ]
+            {
+              "1": 5,
+              "2": 6
+            },
+            {
+              "1": 7,
+              "2": 7
+            },
+            {
+              "1": 9,
+              "2": 9
+            },
+            {
+              "1": 11,
+              "2": 10
+            },
+            {
+              "1": 13,
+              "2": 12
+            },
+            {
+              "1": 16,
+              "2": 13
+            },
+            {
+              "1": 18,
+              "2": 14
+            }
           ],
           "model": {
             "classification": "other",
@@ -2002,9 +2043,10 @@
             ],
             "effects": [
               {
-                "op": "ingredients",
+                "op": 105,
+                "kind": "ingredients",
                 "amount": {
-                  "column": "携带"
+                  "paramId": 1
                 },
                 "draws": 3,
                 "roundingBonus": {
@@ -2022,15 +2064,16 @@
                     ]
                   },
                   "then": {
-                    "column": "一致追加"
+                    "paramId": 2
                   },
                   "otherwise": 0
                 }
               },
               {
-                "op": "firstIngredient",
+                "op": 105,
+                "kind": "firstIngredient",
                 "amount": {
-                  "column": "一致追加"
+                  "paramId": 2
                 },
                 "condition": {
                   "teamSkillTags": [
@@ -2044,7 +2087,21 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/27.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "携带",
+              "kind": 4,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "一致追加",
+              "kind": 4,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 28,
@@ -2053,57 +2110,12 @@
           "aliases": [
             "食材精選S"
           ],
-          "maxLevel": 7,
           "summary": "从窝心洋芋、纯粹油、嫩亮酪梨里随机获得。",
           "detail": "三种食材概率相同。图鉴里这几只都记成食材精选S，奖池以具体技能为准。",
-          "columns": [
-            "食材"
-          ],
-          "levels": [
-            [
-              "5"
-            ],
-            [
-              "6"
-            ],
-            [
-              "8"
-            ],
-            [
-              "11"
-            ],
-            [
-              "13"
-            ],
-            [
-              "16"
-            ],
-            [
-              "18"
-            ]
-          ],
-          "model": {
-            "classification": "other",
-            "tags": [],
-            "effects": [
-              {
-                "op": "ingredients",
-                "amount": {
-                  "column": "食材"
-                },
-                "pool": [
-                  4,
-                  10,
-                  19
-                ],
-                "draws": 1
-              }
-            ],
-            "copyable": true,
-            "comparisonFastPath": false
-          },
           "imageFile": "mainSkill/28.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "definitionId": 1,
+          "poolId": 28
         },
         {
           "id": 33,
@@ -2112,57 +2124,12 @@
           "aliases": [
             "食材精選S"
           ],
-          "maxLevel": 7,
           "summary": "从甜甜蜜、纯粹油、萌绿玉米里随机获得。",
           "detail": "三种食材概率相同。",
-          "columns": [
-            "食材"
-          ],
-          "levels": [
-            [
-              "5"
-            ],
-            [
-              "6"
-            ],
-            [
-              "8"
-            ],
-            [
-              "11"
-            ],
-            [
-              "13"
-            ],
-            [
-              "16"
-            ],
-            [
-              "18"
-            ]
-          ],
-          "model": {
-            "classification": "other",
-            "tags": [],
-            "effects": [
-              {
-                "op": "ingredients",
-                "amount": {
-                  "column": "食材"
-                },
-                "pool": [
-                  9,
-                  10,
-                  16
-                ],
-                "draws": 1
-              }
-            ],
-            "copyable": true,
-            "comparisonFastPath": false
-          },
           "imageFile": "mainSkill/33.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "definitionId": 1,
+          "poolId": 33
         },
         {
           "id": 36,
@@ -2171,57 +2138,12 @@
           "aliases": [
             "食材精選S"
           ],
-          "maxLevel": 7,
           "summary": "从窝心洋芋、萌绿玉米、沉甸甸南瓜里随机获得。",
           "detail": "三种食材概率相同。",
-          "columns": [
-            "食材"
-          ],
-          "levels": [
-            [
-              "5"
-            ],
-            [
-              "6"
-            ],
-            [
-              "8"
-            ],
-            [
-              "11"
-            ],
-            [
-              "13"
-            ],
-            [
-              "16"
-            ],
-            [
-              "18"
-            ]
-          ],
-          "model": {
-            "classification": "other",
-            "tags": [],
-            "effects": [
-              {
-                "op": "ingredients",
-                "amount": {
-                  "column": "食材"
-                },
-                "pool": [
-                  4,
-                  16,
-                  18
-                ],
-                "draws": 1
-              }
-            ],
-            "copyable": true,
-            "comparisonFastPath": false
-          },
           "imageFile": "mainSkill/36.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "definitionId": 1,
+          "poolId": 36
         },
         {
           "id": 38,
@@ -2230,57 +2152,12 @@
           "aliases": [
             "食材精選S"
           ],
-          "maxLevel": 7,
           "summary": "从火辣香草、豆制肉、暖暖姜里随机获得。",
           "detail": "三种食材概率相同。",
-          "columns": [
-            "食材"
-          ],
-          "levels": [
-            [
-              "5"
-            ],
-            [
-              "6"
-            ],
-            [
-              "8"
-            ],
-            [
-              "11"
-            ],
-            [
-              "13"
-            ],
-            [
-              "16"
-            ],
-            [
-              "18"
-            ]
-          ],
-          "model": {
-            "classification": "other",
-            "tags": [],
-            "effects": [
-              {
-                "op": "ingredients",
-                "amount": {
-                  "column": "食材"
-                },
-                "pool": [
-                  6,
-                  7,
-                  11
-                ],
-                "draws": 1
-              }
-            ],
-            "copyable": true,
-            "comparisonFastPath": false
-          },
           "imageFile": "mainSkill/38.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "definitionId": 1,
+          "poolId": 38
         },
         {
           "id": 29,
@@ -2292,57 +2169,54 @@
           "maxLevel": 7,
           "summary": "获得食材，有时再获得糖果。",
           "detail": "食材数量随等级提高。每一级都有机会额外获得 4 颗糖果。",
-          "columns": [
-            "食材",
-            "糖果"
-          ],
           "levels": [
-            [
-              "4",
-              "4"
-            ],
-            [
-              "6",
-              "4"
-            ],
-            [
-              "8",
-              "4"
-            ],
-            [
-              "10",
-              "4"
-            ],
-            [
-              "12",
-              "4"
-            ],
-            [
-              "15",
-              "4"
-            ],
-            [
-              "17",
-              "4"
-            ]
+            {
+              "1": 4,
+              "2": 4
+            },
+            {
+              "1": 6,
+              "2": 4
+            },
+            {
+              "1": 8,
+              "2": 4
+            },
+            {
+              "1": 10,
+              "2": 4
+            },
+            {
+              "1": 12,
+              "2": 4
+            },
+            {
+              "1": 15,
+              "2": 4
+            },
+            {
+              "1": 17,
+              "2": 4
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "ingredients",
+                "op": 105,
+                "kind": "ingredients",
                 "amount": {
-                  "column": "食材"
+                  "paramId": 1
                 },
                 "draws": 3
               },
               {
-                "op": "currency",
+                "op": 103,
                 "amount": {
                   "divide": [
                     {
-                      "column": "糖果"
+                      "paramId": 2
                     },
                     3
                   ]
@@ -2357,7 +2231,21 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/29.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "食材",
+              "kind": 4,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "糖果",
+              "kind": 10,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 31,
@@ -2369,55 +2257,52 @@
           "maxLevel": 7,
           "summary": "获得食材，并提高下次料理暴击率。",
           "detail": "食材数量与食材获取S相同，同时给下一次料理加上表中的暴击率。",
-          "columns": [
-            "食材",
-            "暴击"
-          ],
           "levels": [
-            [
-              "6",
-              "1%"
-            ],
-            [
-              "8",
-              "2%"
-            ],
-            [
-              "11",
-              "2%"
-            ],
-            [
-              "14",
-              "3%"
-            ],
-            [
-              "17",
-              "3%"
-            ],
-            [
-              "21",
-              "4%"
-            ],
-            [
-              "24",
-              "5%"
-            ]
+            {
+              "1": 6,
+              "2": 0.01
+            },
+            {
+              "1": 8,
+              "2": 0.02
+            },
+            {
+              "1": 11,
+              "2": 0.02
+            },
+            {
+              "1": 14,
+              "2": 0.03
+            },
+            {
+              "1": 17,
+              "2": 0.03
+            },
+            {
+              "1": 21,
+              "2": 0.04
+            },
+            {
+              "1": 24,
+              "2": 0.05
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "ingredients",
+                "op": 105,
+                "kind": "ingredients",
                 "amount": {
-                  "column": "食材"
+                  "paramId": 1
                 },
                 "draws": 3
               },
               {
-                "op": "crit",
+                "op": 111,
                 "amount": {
-                  "column": "暴击",
+                  "paramId": 2,
                   "percent": true
                 }
               }
@@ -2426,7 +2311,21 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/31.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "食材",
+              "kind": 4,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "暴击",
+              "kind": 9,
+              "unit": 2
+            }
+          ]
         },
         {
           "id": 37,
@@ -2439,49 +2338,44 @@
           "maxLevel": 6,
           "summary": "按同属性不同种类掉落树果，有拉帝亚斯时自己额外获得。",
           "detail": "不同种类的同属性成员越多，自己和队友的树果越多。拉帝亚斯在队时，发动者额外获得右侧数量。",
-          "columns": [
-            "1 只",
-            "5 只",
-            "拉帝亚斯"
-          ],
           "levels": [
-            [
-              "12",
-              "20",
-              "2"
-            ],
-            [
-              "21",
-              "33",
-              "4"
-            ],
-            [
-              "29",
-              "41",
-              "6"
-            ],
-            [
-              "38",
-              "49",
-              "8"
-            ],
-            [
-              "43",
-              "53",
-              "9"
-            ],
-            [
-              "48",
-              "58",
-              "10"
-            ]
+            {
+              "1": 12,
+              "2": 20,
+              "3": 2
+            },
+            {
+              "1": 21,
+              "2": 33,
+              "3": 4
+            },
+            {
+              "1": 29,
+              "2": 41,
+              "3": 6
+            },
+            {
+              "1": 38,
+              "2": 49,
+              "3": 8
+            },
+            {
+              "1": 43,
+              "2": 53,
+              "3": 9
+            },
+            {
+              "1": 48,
+              "2": 58,
+              "3": 10
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "berries",
+                "op": 106,
                 "target": {
                   "kind": "team"
                 },
@@ -2497,7 +2391,7 @@
                         ]
                       },
                       "then": {
-                        "column": "拉帝亚斯"
+                        "paramId": 3
                       },
                       "otherwise": 0
                     }
@@ -2513,7 +2407,27 @@
             "berryRanking": "unlimited"
           },
           "imageFile": "mainSkill/37.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "1 只",
+              "kind": 5,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "5 只",
+              "kind": 5,
+              "unit": 1
+            },
+            {
+              "id": 3,
+              "label": "拉帝亚斯",
+              "kind": 5,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 12,
@@ -2525,7 +2439,6 @@
           "maxLevel": 7,
           "summary": "随机发动另一种主技能。",
           "detail": "发动时从一组主技能里随机选一个结算。等级会传给被选中的技能。没有单独的数值表。",
-          "columns": [],
           "levels": [],
           "model": {
             "classification": "other",
@@ -2566,7 +2479,8 @@
             }
           },
           "imageFile": "mainSkill/12.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": []
         },
         {
           "id": 18,
@@ -2578,7 +2492,6 @@
           "maxLevel": 7,
           "summary": "复制场上另一只宝可梦的主技能。",
           "detail": "随机选择另一只队友，按自己的技能等级和被复制技能的等级上限结算，使用自己的属性与食材。抽到特殊宝可梦、复制技能或没有队友时失败，发动能量填充S。配队按队友等概率估算。",
-          "columns": [],
           "levels": [],
           "extra": [
             {
@@ -2635,12 +2548,13 @@
             "chargeValue": {
               "skill": 1,
               "value": {
-                "column": "能量"
+                "paramId": 1
               }
             }
           },
           "imageFile": "mainSkill/18.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": []
         },
         {
           "id": 19,
@@ -2652,7 +2566,6 @@
           "maxLevel": 7,
           "summary": "随机复制另一只队友的主技能。",
           "detail": "随机选择另一只队友，规则与变身相同。抽到特殊宝可梦、复制技能或没有队友时失败，发动能量填充S。配队按队友等概率估算。",
-          "columns": [],
           "levels": [],
           "extra": [
             {
@@ -2709,12 +2622,13 @@
             "chargeValue": {
               "skill": 1,
               "value": {
-                "column": "能量"
+                "paramId": 1
               }
             }
           },
           "imageFile": "mainSkill/19.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": []
         },
         {
           "id": 11,
@@ -2726,40 +2640,37 @@
           "maxLevel": 7,
           "summary": "下一次料理的锅容量增加。",
           "detail": "下次做菜时，锅的容量加上表中的格数。",
-          "columns": [
-            "锅容量"
-          ],
           "levels": [
-            [
-              "7"
-            ],
-            [
-              "10"
-            ],
-            [
-              "12"
-            ],
-            [
-              "17"
-            ],
-            [
-              "22"
-            ],
-            [
-              "27"
-            ],
-            [
-              "31"
-            ]
+            {
+              "1": 7
+            },
+            {
+              "1": 10
+            },
+            {
+              "1": 12
+            },
+            {
+              "1": 17
+            },
+            {
+              "1": 22
+            },
+            {
+              "1": 27
+            },
+            {
+              "1": 31
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "pot",
+                "op": 110,
                 "amount": {
-                  "column": "锅容量"
+                  "paramId": 1
                 }
               }
             ],
@@ -2767,7 +2678,15 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/11.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "锅容量",
+              "kind": 8,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 41,
@@ -2780,54 +2699,50 @@
           "maxLevel": 7,
           "summary": "增加下一次料理的锅容量，同时提升料理大成功率。",
           "detail": "扩锅与大成功率分别沿用已有料理技能的累积和清零规则。",
-          "columns": [
-            "锅容量",
-            "暴击"
-          ],
           "levels": [
-            [
-              "7",
-              "1%"
-            ],
-            [
-              "10",
-              "2%"
-            ],
-            [
-              "12",
-              "2%"
-            ],
-            [
-              "17",
-              "3%"
-            ],
-            [
-              "22",
-              "3%"
-            ],
-            [
-              "27",
-              "4%"
-            ],
-            [
-              "31",
-              "5%"
-            ]
+            {
+              "1": 7,
+              "2": 0.01
+            },
+            {
+              "1": 10,
+              "2": 0.02
+            },
+            {
+              "1": 12,
+              "2": 0.02
+            },
+            {
+              "1": 17,
+              "2": 0.03
+            },
+            {
+              "1": 22,
+              "2": 0.03
+            },
+            {
+              "1": 27,
+              "2": 0.04
+            },
+            {
+              "1": 31,
+              "2": 0.05
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "pot",
+                "op": 110,
                 "amount": {
-                  "column": "锅容量"
+                  "paramId": 1
                 }
               },
               {
-                "op": "crit",
+                "op": 111,
                 "amount": {
-                  "column": "暴击",
+                  "paramId": 2,
                   "percent": true
                 }
               }
@@ -2836,7 +2751,21 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/41.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "锅容量",
+              "kind": 8,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "暴击",
+              "kind": 9,
+              "unit": 2
+            }
+          ]
         },
         {
           "id": 13,
@@ -2848,37 +2777,34 @@
           "maxLevel": 6,
           "summary": "提高料理暴击率。",
           "detail": "下一次料理按表中的概率暴击。",
-          "columns": [
-            "暴击"
-          ],
           "levels": [
-            [
-              "4%"
-            ],
-            [
-              "5%"
-            ],
-            [
-              "6%"
-            ],
-            [
-              "7%"
-            ],
-            [
-              "8%"
-            ],
-            [
-              "10%"
-            ]
+            {
+              "1": 0.04
+            },
+            {
+              "1": 0.05
+            },
+            {
+              "1": 0.06
+            },
+            {
+              "1": 0.07
+            },
+            {
+              "1": 0.08
+            },
+            {
+              "1": 0.1
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "crit",
+                "op": 111,
                 "amount": {
-                  "column": "暴击",
+                  "paramId": 1,
                   "percent": true
                 }
               }
@@ -2887,7 +2813,15 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/13.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "暴击",
+              "kind": 9,
+              "unit": 2
+            }
+          ]
         },
         {
           "id": 25,
@@ -2899,39 +2833,35 @@
           "maxLevel": 7,
           "summary": "增加锅容量，有组合伙伴时回复随机一名成员。",
           "detail": "自己以外至少一名成员持有正电或负电时，额外回复随机一名成员，与属性无关。",
-          "columns": [
-            "锅容量",
-            "活力"
-          ],
           "levels": [
-            [
-              "5",
-              "8"
-            ],
-            [
-              "7",
-              "10"
-            ],
-            [
-              "9",
-              "13"
-            ],
-            [
-              "12",
-              "17"
-            ],
-            [
-              "16",
-              "23"
-            ],
-            [
-              "20",
-              "30"
-            ],
-            [
-              "24",
-              "35"
-            ]
+            {
+              "1": 5,
+              "2": 8
+            },
+            {
+              "1": 7,
+              "2": 10
+            },
+            {
+              "1": 9,
+              "2": 13
+            },
+            {
+              "1": 12,
+              "2": 17
+            },
+            {
+              "1": 16,
+              "2": 23
+            },
+            {
+              "1": 20,
+              "2": 30
+            },
+            {
+              "1": 24,
+              "2": 35
+            }
           ],
           "model": {
             "classification": "other",
@@ -2940,15 +2870,16 @@
             ],
             "effects": [
               {
-                "op": "pot",
+                "op": 110,
                 "amount": {
-                  "column": "锅容量"
+                  "paramId": 1
                 }
               },
               {
-                "op": "heal",
+                "op": 102,
+                "kind": "heal",
                 "amount": {
-                  "column": "活力"
+                  "paramId": 2
                 },
                 "target": {
                   "kind": "random"
@@ -2965,7 +2896,21 @@
             "comparisonFastPath": false
           },
           "imageFile": "mainSkill/25.webp",
-          "imageAvailable": true
+          "imageAvailable": true,
+          "parameters": [
+            {
+              "id": 1,
+              "label": "锅容量",
+              "kind": 8,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "活力",
+              "kind": 2,
+              "unit": 1
+            }
+          ]
         },
         {
           "id": 34,
@@ -2977,59 +2922,54 @@
           "maxLevel": 8,
           "summary": "使用当前习得的主技能，并获得糖果。",
           "detail": "初始技能为挥指，可改为习得的能量、食材、疗愈、料理等技能。每次获得 1 颗糖果；6–8 级有 30% 概率额外获得 1–3 颗。",
-          "columns": [
-            "糖果",
-            "追加",
-            "额外捡糖概率"
-          ],
           "levels": [
-            [
-              "1",
-              "0",
-              "0%"
-            ],
-            [
-              "1",
-              "0",
-              "0%"
-            ],
-            [
-              "1",
-              "0",
-              "0%"
-            ],
-            [
-              "1",
-              "0",
-              "0%"
-            ],
-            [
-              "1",
-              "0",
-              "0%"
-            ],
-            [
-              "1",
-              "1",
-              "30%"
-            ],
-            [
-              "1",
-              "2",
-              "30%"
-            ],
-            [
-              "1",
-              "3",
-              "30%"
-            ]
+            {
+              "1": 1,
+              "2": 0,
+              "3": 0
+            },
+            {
+              "1": 1,
+              "2": 0,
+              "3": 0
+            },
+            {
+              "1": 1,
+              "2": 0,
+              "3": 0
+            },
+            {
+              "1": 1,
+              "2": 0,
+              "3": 0
+            },
+            {
+              "1": 1,
+              "2": 0,
+              "3": 0
+            },
+            {
+              "1": 1,
+              "2": 1,
+              "3": 0.3
+            },
+            {
+              "1": 1,
+              "2": 2,
+              "3": 0.3
+            },
+            {
+              "1": 1,
+              "2": 3,
+              "3": 0.3
+            }
           ],
           "model": {
             "classification": "other",
             "tags": [],
             "effects": [
               {
-                "op": "currency",
+                "op": 103,
                 "amount": {
                   "add": [
                     1,
@@ -3049,7 +2989,7 @@
                           ]
                         },
                         {
-                          "column": "额外捡糖概率",
+                          "paramId": 3,
                           "percent": true
                         }
                       ]
@@ -3088,7 +3028,27 @@
           },
           "imageFile": "mainSkill/34.webp",
           "imageAvailable": true,
-          "source": "https://pks.raenonx.cc/zh/mainskill/info/34"
+          "source": "https://pks.raenonx.cc/zh/mainskill/info/34",
+          "parameters": [
+            {
+              "id": 1,
+              "label": "糖果",
+              "kind": 10,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "追加",
+              "kind": 10,
+              "unit": 1
+            },
+            {
+              "id": 3,
+              "label": "额外捡糖概率",
+              "kind": 11,
+              "unit": 2
+            }
+          ]
         },
         {
           "id": 42,
@@ -3102,39 +3062,35 @@
           ],
           "maxLevel": 7,
           "summary": "立即让一只帮手宝可梦完成帮忙，并有机会让它额外发动一次主技能。该奖励无法叠加，会在睡眠研究或移动营地后消失。",
-          "columns": [
-            "帮忙次数",
-            "技能发动判定次数"
-          ],
           "levels": [
-            [
-              "3",
-              "1"
-            ],
-            [
-              "3",
-              "2"
-            ],
-            [
-              "4",
-              "2"
-            ],
-            [
-              "4",
-              "3"
-            ],
-            [
-              "5",
-              "4"
-            ],
-            [
-              "6",
-              "5"
-            ],
-            [
-              "7",
-              "6"
-            ]
+            {
+              "1": 3,
+              "2": 1
+            },
+            {
+              "1": 3,
+              "2": 2
+            },
+            {
+              "1": 4,
+              "2": 2
+            },
+            {
+              "1": 4,
+              "2": 3
+            },
+            {
+              "1": 5,
+              "2": 4
+            },
+            {
+              "1": 6,
+              "2": 5
+            },
+            {
+              "1": 7,
+              "2": 6
+            }
           ],
           "imageFile": "mainSkill/42.webp",
           "imageAvailable": true,
@@ -3152,22 +3108,22 @@
                 },
                 "effects": [
                   {
-                    "op": "help",
+                    "op": 107,
                     "amount": {
-                      "column": "帮忙次数"
+                      "paramId": 1
                     }
                   },
                   {
-                    "op": "skillOnlyHelp",
+                    "op": 108,
                     "profiles": [
                       "expected"
                     ],
                     "amount": {
-                      "column": "技能发动判定次数"
+                      "paramId": 2
                     }
                   },
                   {
-                    "op": "grantSkillActivation",
+                    "op": 109,
                     "profiles": [
                       "sampled"
                     ],
@@ -3175,7 +3131,7 @@
                       "targetSkillRolls": {
                         "rate": "effective",
                         "trials": {
-                          "column": "技能发动判定次数"
+                          "paramId": 2
                         }
                       }
                     },
@@ -3190,7 +3146,21 @@
             "official": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
             "image": "https://cdn.raenonx.cc/api/content/pks?src=/images/mainSkill/icon/42.png",
             "probabilityModel": "依据 RAE 的 helpsSkillOnly 次数，按目标含加成的技能发动率独立抽选。期望模拟将奖励折算为当次的期望发动，抽样模拟保留未领取状态。"
-          }
+          },
+          "parameters": [
+            {
+              "id": 1,
+              "label": "帮忙次数",
+              "kind": 6,
+              "unit": 1
+            },
+            {
+              "id": 2,
+              "label": "技能发动判定次数",
+              "kind": 7,
+              "unit": 1
+            }
+          ]
         }
       ],
       "execution": {
@@ -3233,6 +3203,124 @@
           {
             "pattern": "能量填充|蓄力|梦魇|夢魘|波导弹|波導彈|精神击破|精神擊破",
             "kind": "charge"
+          }
+        ]
+      },
+      "ingredientSelection": {
+        "id": 1,
+        "maxLevel": 7,
+        "amounts": [
+          5,
+          6,
+          8,
+          11,
+          13,
+          16,
+          18
+        ],
+        "draws": 1,
+        "selectionKind": 1,
+        "pools": [
+          {
+            "id": 23,
+            "ingredientIds": [
+              2,
+              7,
+              15,
+              17
+            ]
+          },
+          {
+            "id": 24,
+            "ingredientIds": [
+              4,
+              10,
+              12,
+              16
+            ]
+          },
+          {
+            "id": 28,
+            "ingredientIds": [
+              4,
+              10,
+              19
+            ]
+          },
+          {
+            "id": 33,
+            "ingredientIds": [
+              9,
+              10,
+              16
+            ]
+          },
+          {
+            "id": 36,
+            "ingredientIds": [
+              4,
+              16,
+              18
+            ]
+          },
+          {
+            "id": 38,
+            "ingredientIds": [
+              6,
+              7,
+              11
+            ],
+            "evidence": {
+              "source": "RAE",
+              "checkedOn": "2026-12-12",
+              "isSettled": false
+            }
+          }
+        ],
+        "outcomes": [
+          {
+            "id": 1,
+            "kind": 1,
+            "chance": [
+              14,
+              100
+            ],
+            "currency": "dreamShards",
+            "outcomes": [
+              {
+                "weight": 4,
+                "byLevel": [
+                  500,
+                  720,
+                  1030,
+                  1440,
+                  2000,
+                  2800,
+                  4000
+                ]
+              },
+              {
+                "weight": 1,
+                "byLevel": [
+                  2500,
+                  3600,
+                  5150,
+                  7200,
+                  10000,
+                  14000,
+                  20000
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "kind": 2,
+            "chance": [
+              1,
+              6
+            ],
+            "multiplier": 2
           }
         ]
       }
@@ -3542,29 +3630,7 @@
           5
         ]
       ],
-      "SPIT_UP_CHANCE": 0.265,
-      "SELECT_POOLS": {
-        "28": [
-          4,
-          10,
-          19
-        ],
-        "33": [
-          9,
-          10,
-          16
-        ],
-        "36": [
-          4,
-          16,
-          18
-        ],
-        "38": [
-          6,
-          7,
-          11
-        ]
-      }
+      "SPIT_UP_CHANCE": 0.265
     },
     "skills": {
       "ACCEL_FACTOR": 0.9,

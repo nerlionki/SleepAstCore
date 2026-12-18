@@ -2,126 +2,151 @@
   {
     "name": "怕寂寞",
     "up": "help",
-    "down": "energy"
+    "down": "energy",
+    "id": 1
   },
   {
     "name": "固执",
     "up": "help",
-    "down": "ingredient"
+    "down": "ingredient",
+    "id": 2
   },
   {
     "name": "顽皮",
     "up": "help",
-    "down": "skill"
+    "down": "skill",
+    "id": 3
   },
   {
     "name": "勇敢",
     "up": "help",
-    "down": "exp"
+    "down": "exp",
+    "id": 4
   },
   {
     "name": "大胆",
     "up": "energy",
-    "down": "help"
+    "down": "help",
+    "id": 5
   },
   {
     "name": "淘气",
     "up": "energy",
-    "down": "ingredient"
+    "down": "ingredient",
+    "id": 6
   },
   {
     "name": "乐天",
     "up": "energy",
-    "down": "skill"
+    "down": "skill",
+    "id": 7
   },
   {
     "name": "悠闲",
     "up": "energy",
-    "down": "exp"
+    "down": "exp",
+    "id": 8
   },
   {
     "name": "内敛",
     "up": "ingredient",
-    "down": "help"
+    "down": "help",
+    "id": 9
   },
   {
     "name": "慢吞吞",
     "up": "ingredient",
-    "down": "energy"
+    "down": "energy",
+    "id": 10
   },
   {
     "name": "马虎",
     "up": "ingredient",
-    "down": "skill"
+    "down": "skill",
+    "id": 11
   },
   {
     "name": "冷静",
     "up": "ingredient",
-    "down": "exp"
+    "down": "exp",
+    "id": 12
   },
   {
     "name": "温和",
     "up": "skill",
-    "down": "help"
+    "down": "help",
+    "id": 13
   },
   {
     "name": "温顺",
     "up": "skill",
-    "down": "energy"
+    "down": "energy",
+    "id": 14
   },
   {
     "name": "慎重",
     "up": "skill",
-    "down": "ingredient"
+    "down": "ingredient",
+    "id": 15
   },
   {
     "name": "自大",
     "up": "skill",
-    "down": "exp"
+    "down": "exp",
+    "id": 16
   },
   {
     "name": "胆小",
     "up": "exp",
-    "down": "help"
+    "down": "help",
+    "id": 17
   },
   {
     "name": "急躁",
     "up": "exp",
-    "down": "energy"
+    "down": "energy",
+    "id": 18
   },
   {
     "name": "爽朗",
     "up": "exp",
-    "down": "ingredient"
+    "down": "ingredient",
+    "id": 19
   },
   {
     "name": "天真",
     "up": "exp",
-    "down": "skill"
+    "down": "skill",
+    "id": 20
   },
   {
     "name": "害羞",
     "up": null,
-    "down": null
+    "down": null,
+    "id": 21
   },
   {
     "name": "勤奋",
     "up": null,
-    "down": null
+    "down": null,
+    "id": 22
   },
   {
     "name": "坦率",
     "up": null,
-    "down": null
+    "down": null,
+    "id": 23
   },
   {
     "name": "浮躁",
     "up": null,
-    "down": null
+    "down": null,
+    "id": 24
   },
   {
     "name": "认真",
     "up": null,
-    "down": null
+    "down": null,
+    "id": 25
   }
 ]

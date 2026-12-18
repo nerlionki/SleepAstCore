@@ -3,6 +3,23 @@ export function bundleItemCatalog(data) {
   return [...catalog, ...pokemonCatalog]
 }
 
+// Keep shared definitions in the source catalog and publish the existing per-event shape.
+export function resolveEventBundleReferences(catalog, definitions) {
+  const bundles = catalog.bundles.map(({ bundleRef, ...bundle }) => {
+    if (bundleRef === undefined) return bundle
+    const definition = typeof bundleRef === 'string' && Object.hasOwn(definitions, bundleRef)
+      ? definitions[bundleRef]
+      : undefined
+    if (!definition) throw Error(`Unknown bundle reference on ${bundle.id}: ${bundleRef}`)
+    if (['price', 'purchaseLimit', 'items', 'valuation'].some(key => Object.hasOwn(bundle, key))) {
+      throw Error(`Shared bundle ${bundle.id} duplicates its definition: ${bundleRef}`)
+    }
+    const { price, purchaseLimit, items } = definition
+    return { ...bundle, price, purchaseLimit, items }
+  })
+  return { ...catalog, bundles }
+}
+
 export function validateEventBundles(value, archive = false) {
   const valid = condition => { if (!condition) throw Error('Invalid event bundle catalog') }
   const object = value => value && typeof value === 'object' && !Array.isArray(value)

@@ -413,6 +413,7 @@
         "maxIterations": 100000
       },
       "sleepSimulationSteps": {
+        "maxSessions": 2,
         "maxIterations": 100000
       }
     },

@@ -2,15 +2,10 @@
   {
     "id": 1,
     "name": "妙蛙種子",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 4400,
     "carry": 11,
     "ingredientRate": 0.257,
     "skillRate": 0.019,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -30,20 +25,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "妙蛙種子"
+    "formKey": "妙蛙種子",
+    "mainSkillId": 10,
+    "berryId": 5,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 2,
     "name": "妙蛙草",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 3300,
     "carry": 19,
     "ingredientRate": 0.255,
     "skillRate": 0.019,
-    "mainSkill": "食材獲取S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -63,20 +57,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "妙蛙草"
+    "formKey": "妙蛙草",
+    "mainSkillId": 10,
+    "berryId": 5,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 3,
     "name": "妙蛙花",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 2800,
     "carry": 27,
     "ingredientRate": 0.266,
     "skillRate": 0.021,
-    "mainSkill": "食材獲取S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -96,20 +89,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "妙蛙花"
+    "formKey": "妙蛙花",
+    "mainSkillId": 10,
+    "berryId": 5,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 4,
     "name": "小火龍",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 3500,
     "carry": 12,
     "ingredientRate": 0.201,
     "skillRate": 0.011000000000000001,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -129,20 +121,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "小火龍"
+    "formKey": "小火龍",
+    "mainSkillId": 10,
+    "berryId": 2,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 5,
     "name": "火恐龍",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 3000,
     "carry": 20,
     "ingredientRate": 0.22699999999999998,
     "skillRate": 0.016,
-    "mainSkill": "食材獲取S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -162,20 +153,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "火恐龍"
+    "formKey": "火恐龍",
+    "mainSkillId": 10,
+    "berryId": 2,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 6,
     "name": "噴火龍",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 2400,
     "carry": 29,
     "ingredientRate": 0.22399999999999998,
     "skillRate": 0.016,
-    "mainSkill": "食材獲取S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -195,20 +185,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "噴火龍"
+    "formKey": "噴火龍",
+    "mainSkillId": 10,
+    "berryId": 2,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 7,
     "name": "傑尼龜",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 4500,
     "carry": 10,
     "ingredientRate": 0.271,
     "skillRate": 0.02,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -228,20 +217,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "傑尼龜"
+    "formKey": "傑尼龜",
+    "mainSkillId": 10,
+    "berryId": 3,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 8,
     "name": "卡咪龜",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3400,
     "carry": 19,
     "ingredientRate": 0.271,
     "skillRate": 0.02,
-    "mainSkill": "食材獲取S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -261,20 +249,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "卡咪龜"
+    "formKey": "卡咪龜",
+    "mainSkillId": 10,
+    "berryId": 3,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 9,
     "name": "水箭龜",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 2800,
     "carry": 27,
     "ingredientRate": 0.275,
     "skillRate": 0.021,
-    "mainSkill": "食材獲取S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -294,20 +281,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "水箭龜"
+    "formKey": "水箭龜",
+    "mainSkillId": 10,
+    "berryId": 3,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 10,
     "name": "綠毛蟲",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 4400,
     "carry": 11,
     "ingredientRate": 0.179,
     "skillRate": 0.008,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -327,20 +313,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "綠毛蟲"
+    "formKey": "綠毛蟲",
+    "mainSkillId": 10,
+    "berryId": 12,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 11,
     "name": "鐵甲蛹",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 4200,
     "carry": 18,
     "ingredientRate": 0.20800000000000002,
     "skillRate": 0.018000000000000002,
-    "mainSkill": "食材獲取S",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -360,20 +345,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "鐵甲蛹"
+    "formKey": "鐵甲蛹",
+    "mainSkillId": 10,
+    "berryId": 12,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 12,
     "name": "巴大蝶",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 2500,
     "carry": 31,
     "ingredientRate": 0.19699999999999998,
     "skillRate": 0.013999999999999999,
-    "mainSkill": "食材獲取S",
     "friendship": 15,
     "medalGroup": 3,
     "ingredients": [
@@ -393,20 +377,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "巴大蝶"
+    "formKey": "巴大蝶",
+    "mainSkillId": 10,
+    "berryId": 12,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 19,
     "name": "小拉達",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 4900,
     "carry": 10,
     "ingredientRate": 0.237,
     "skillRate": 0.03,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -426,20 +409,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "小拉達"
+    "formKey": "小拉達",
+    "mainSkillId": 7,
+    "berryId": 1,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 20,
     "name": "拉達",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 2950,
     "carry": 21,
     "ingredientRate": 0.237,
     "skillRate": 0.03,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -459,20 +441,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "拉達"
+    "formKey": "拉達",
+    "mainSkillId": 7,
+    "berryId": 1,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 23,
     "name": "阿柏蛇",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 5000,
     "carry": 10,
     "ingredientRate": 0.235,
     "skillRate": 0.033,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -492,20 +473,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "阿柏蛇"
+    "formKey": "阿柏蛇",
+    "mainSkillId": 7,
+    "berryId": 8,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 24,
     "name": "阿柏怪",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 3400,
     "carry": 19,
     "ingredientRate": 0.264,
     "skillRate": 0.057,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -525,20 +505,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "阿柏怪"
+    "formKey": "阿柏怪",
+    "mainSkillId": 7,
+    "berryId": 8,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 25,
     "name": "皮卡丘",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2700,
     "carry": 22,
     "ingredientRate": 0.207,
     "skillRate": 0.021,
-    "mainSkill": "能量填充S(X)",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -558,20 +537,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "皮卡丘"
+    "formKey": "皮卡丘",
+    "mainSkillId": 1,
+    "berryId": 4,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 26,
     "name": "雷丘",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2200,
     "carry": 31,
     "ingredientRate": 0.22399999999999998,
     "skillRate": 0.032,
-    "mainSkill": "能量填充S(X)",
     "friendship": 18,
     "medalGroup": 4,
     "ingredients": [
@@ -591,20 +569,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "雷丘"
+    "formKey": "雷丘",
+    "mainSkillId": 1,
+    "berryId": 4,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 27,
     "name": "穿山鼠",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 5300,
     "carry": 11,
     "ingredientRate": 0.1,
     "skillRate": 0.046,
-    "mainSkill": "食材精選S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -624,20 +601,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "穿山鼠"
+    "formKey": "穿山鼠",
+    "mainSkillId": 36,
+    "berryId": 9,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 28,
     "name": "穿山王",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 2800,
     "carry": 22,
     "ingredientRate": 0.10800000000000001,
     "skillRate": 0.043,
-    "mainSkill": "食材精選S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -657,20 +633,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "穿山王"
+    "formKey": "穿山王",
+    "mainSkillId": 36,
+    "berryId": 9,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 35,
     "name": "皮皮",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 4000,
     "carry": 21,
     "ingredientRate": 0.168,
     "skillRate": 0.036000000000000004,
-    "mainSkill": "揮指",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -690,20 +665,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "皮皮"
+    "formKey": "皮皮",
+    "mainSkillId": 12,
+    "berryId": 18,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 36,
     "name": "皮可西",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 2800,
     "carry": 34,
     "ingredientRate": 0.168,
     "skillRate": 0.04,
-    "mainSkill": "揮指",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -723,20 +697,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "皮可西"
+    "formKey": "皮可西",
+    "mainSkillId": 12,
+    "berryId": 18,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 37,
     "name": "六尾",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 4700,
     "carry": 13,
     "ingredientRate": 0.168,
     "skillRate": 0.032,
-    "mainSkill": "活力療癒S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -756,20 +729,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "六尾"
+    "formKey": "六尾",
+    "mainSkillId": 4,
+    "berryId": 2,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 38,
     "name": "九尾",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 2600,
     "carry": 28,
     "ingredientRate": 0.16399999999999998,
     "skillRate": 0.028999999999999998,
-    "mainSkill": "活力療癒S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -789,20 +761,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "九尾"
+    "formKey": "九尾",
+    "mainSkillId": 4,
+    "berryId": 2,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 39,
     "name": "胖丁",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 3900,
     "carry": 14,
     "ingredientRate": 0.182,
     "skillRate": 0.043,
-    "mainSkill": "活力全體療癒S",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -822,20 +793,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "胖丁"
+    "formKey": "胖丁",
+    "mainSkillId": 8,
+    "berryId": 18,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 40,
     "name": "胖可丁",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 2750,
     "carry": 32,
     "ingredientRate": 0.191,
     "skillRate": 0.04,
-    "mainSkill": "活力全體療癒S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -855,20 +825,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "胖可丁"
+    "formKey": "胖可丁",
+    "mainSkillId": 8,
+    "berryId": 18,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 50,
     "name": "地鼠",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 4300,
     "carry": 10,
     "ingredientRate": 0.192,
     "skillRate": 0.021,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -888,20 +857,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "地鼠"
+    "formKey": "地鼠",
+    "mainSkillId": 1,
+    "berryId": 9,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 51,
     "name": "三地鼠",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 2650,
     "carry": 21,
     "ingredientRate": 0.19,
     "skillRate": 0.02,
-    "mainSkill": "能量填充S(X)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -921,20 +889,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "三地鼠"
+    "formKey": "三地鼠",
+    "mainSkillId": 1,
+    "berryId": 9,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 52,
     "name": "喵喵",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 4400,
     "carry": 9,
     "ingredientRate": 0.163,
     "skillRate": 0.042,
-    "mainSkill": "夢之碎片獲取S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -949,20 +916,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "喵喵"
+    "formKey": "喵喵",
+    "mainSkillId": 3,
+    "berryId": 1,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 53,
     "name": "貓老大",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 2800,
     "carry": 17,
     "ingredientRate": 0.16899999999999998,
     "skillRate": 0.044000000000000004,
-    "mainSkill": "夢之碎片獲取S(X)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -977,20 +943,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "貓老大"
+    "formKey": "貓老大",
+    "mainSkillId": 3,
+    "berryId": 1,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 54,
     "name": "可達鴨",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 5400,
     "carry": 8,
     "ingredientRate": 0.136,
     "skillRate": 0.126,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1010,20 +975,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "可達鴨"
+    "formKey": "可達鴨",
+    "mainSkillId": 5,
+    "berryId": 3,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 55,
     "name": "哥達鴨",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3400,
     "carry": 19,
     "ingredientRate": 0.162,
     "skillRate": 0.125,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1043,20 +1007,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "哥達鴨"
+    "formKey": "哥達鴨",
+    "mainSkillId": 5,
+    "berryId": 3,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 56,
     "name": "猴怪",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 4200,
     "carry": 12,
     "ingredientRate": 0.19699999999999998,
     "skillRate": 0.022000000000000002,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1076,20 +1039,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "猴怪"
+    "formKey": "猴怪",
+    "mainSkillId": 5,
+    "berryId": 7,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 57,
     "name": "火爆猴",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 2800,
     "carry": 22,
     "ingredientRate": 0.2,
     "skillRate": 0.024,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1109,20 +1071,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "火爆猴"
+    "formKey": "火爆猴",
+    "mainSkillId": 5,
+    "berryId": 7,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 58,
     "name": "卡蒂狗",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 4300,
     "carry": 8,
     "ingredientRate": 0.138,
     "skillRate": 0.05,
-    "mainSkill": "幫手支援S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1142,20 +1103,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "卡蒂狗"
+    "formKey": "卡蒂狗",
+    "mainSkillId": 9,
+    "berryId": 2,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 59,
     "name": "風速狗",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 2500,
     "carry": 21,
     "ingredientRate": 0.136,
     "skillRate": 0.049,
-    "mainSkill": "幫手支援S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -1175,20 +1135,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "風速狗"
+    "formKey": "風速狗",
+    "mainSkillId": 9,
+    "berryId": 2,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 69,
     "name": "喇叭芽",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 5200,
     "carry": 8,
     "ingredientRate": 0.233,
     "skillRate": 0.039,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1208,20 +1167,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "喇叭芽"
+    "formKey": "喇叭芽",
+    "mainSkillId": 7,
+    "berryId": 5,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 70,
     "name": "口呆花",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 3800,
     "carry": 17,
     "ingredientRate": 0.235,
     "skillRate": 0.04,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1241,20 +1199,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "口呆花"
+    "formKey": "口呆花",
+    "mainSkillId": 7,
+    "berryId": 5,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 71,
     "name": "大食花",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 2800,
     "carry": 27,
     "ingredientRate": 0.233,
     "skillRate": 0.039,
-    "mainSkill": "活力填充S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -1274,20 +1231,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "大食花"
+    "formKey": "大食花",
+    "mainSkillId": 7,
+    "berryId": 5,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 74,
     "name": "小拳石",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 5700,
     "carry": 9,
     "ingredientRate": 0.281,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1307,20 +1263,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "小拳石"
+    "formKey": "小拳石",
+    "mainSkillId": 5,
+    "berryId": 13,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 75,
     "name": "隆隆石",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 4000,
     "carry": 17,
     "ingredientRate": 0.272,
     "skillRate": 0.048,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1340,20 +1295,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "隆隆石"
+    "formKey": "隆隆石",
+    "mainSkillId": 5,
+    "berryId": 13,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 76,
     "name": "隆隆岩",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 3100,
     "carry": 26,
     "ingredientRate": 0.28,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 22,
     "medalGroup": 4,
     "ingredients": [
@@ -1373,20 +1327,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "隆隆岩"
+    "formKey": "隆隆岩",
+    "mainSkillId": 5,
+    "berryId": 13,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 79,
     "name": "呆呆獸",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 5700,
     "carry": 9,
     "ingredientRate": 0.151,
     "skillRate": 0.078,
-    "mainSkill": "活力療癒S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1406,20 +1359,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "呆呆獸"
+    "formKey": "呆呆獸",
+    "mainSkillId": 4,
+    "berryId": 3,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 80,
     "name": "呆殼獸",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3800,
     "carry": 21,
     "ingredientRate": 0.19699999999999998,
     "skillRate": 0.08,
-    "mainSkill": "活力療癒S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1439,20 +1391,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "呆殼獸"
+    "formKey": "呆殼獸",
+    "mainSkillId": 4,
+    "berryId": 3,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 81,
     "name": "小磁怪",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 5800,
     "carry": 8,
     "ingredientRate": 0.182,
     "skillRate": 0.064,
-    "mainSkill": "料理強化S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1467,20 +1418,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "小磁怪"
+    "formKey": "小磁怪",
+    "mainSkillId": 11,
+    "berryId": 17,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 82,
     "name": "三合一磁怪",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 4000,
     "carry": 16,
     "ingredientRate": 0.182,
     "skillRate": 0.063,
-    "mainSkill": "料理強化S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1495,20 +1445,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "三合一磁怪"
+    "formKey": "三合一磁怪",
+    "mainSkillId": 11,
+    "berryId": 17,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 83,
     "name": "大蔥鴨",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 3000,
     "carry": 18,
     "ingredientRate": 0.16,
     "skillRate": 0.043,
-    "mainSkill": "能量填充S(X)",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -1528,20 +1477,19 @@
         "amounts": [12, 12, 12]
       }
     ],
-    "formKey": "大蔥鴨"
+    "formKey": "大蔥鴨",
+    "mainSkillId": 1,
+    "berryId": 10,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 84,
     "name": "嘟嘟",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 3800,
     "carry": 13,
     "ingredientRate": 0.184,
     "skillRate": 0.02,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1561,20 +1509,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "嘟嘟"
+    "formKey": "嘟嘟",
+    "mainSkillId": 7,
+    "berryId": 10,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 85,
     "name": "嘟嘟利",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 2300,
     "carry": 26,
     "ingredientRate": 0.184,
     "skillRate": 0.02,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1594,20 +1541,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "嘟嘟利"
+    "formKey": "嘟嘟利",
+    "mainSkillId": 7,
+    "berryId": 10,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 92,
     "name": "鬼斯",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 3800,
     "carry": 10,
     "ingredientRate": 0.14400000000000002,
     "skillRate": 0.015,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1627,20 +1573,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "鬼斯"
+    "formKey": "鬼斯",
+    "mainSkillId": 5,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 93,
     "name": "鬼斯通",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 3000,
     "carry": 19,
     "ingredientRate": 0.157,
     "skillRate": 0.022000000000000002,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1660,20 +1605,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "鬼斯通"
+    "formKey": "鬼斯通",
+    "mainSkillId": 5,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 94,
     "name": "耿鬼",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 2200,
     "carry": 28,
     "ingredientRate": 0.166,
     "skillRate": 0.024,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 22,
     "medalGroup": 4,
     "ingredients": [
@@ -1693,20 +1637,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "耿鬼"
+    "formKey": "耿鬼",
+    "mainSkillId": 5,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 95,
     "name": "大岩蛇",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 3100,
     "carry": 22,
     "ingredientRate": 0.132,
     "skillRate": 0.023,
-    "mainSkill": "食材獲取S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -1726,20 +1669,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "大岩蛇"
+    "formKey": "大岩蛇",
+    "mainSkillId": 10,
+    "berryId": 13,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 104,
     "name": "卡拉卡拉",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 4800,
     "carry": 10,
     "ingredientRate": 0.223,
     "skillRate": 0.044000000000000004,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1754,20 +1696,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "卡拉卡拉"
+    "formKey": "卡拉卡拉",
+    "mainSkillId": 7,
+    "berryId": 9,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 105,
     "name": "嘎啦嘎啦",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 3300,
     "carry": 20,
     "ingredientRate": 0.225,
     "skillRate": 0.045,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1782,20 +1723,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "嘎啦嘎啦"
+    "formKey": "嘎啦嘎啦",
+    "mainSkillId": 7,
+    "berryId": 9,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 113,
     "name": "吉利蛋",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 3300,
     "carry": 20,
     "ingredientRate": 0.23600000000000002,
     "skillRate": 0.023,
-    "mainSkill": "活力全體療癒S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -1815,20 +1755,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "吉利蛋"
+    "formKey": "吉利蛋",
+    "mainSkillId": 8,
+    "berryId": 1,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 115,
     "name": "袋獸",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 2650,
     "carry": 21,
     "ingredientRate": 0.222,
     "skillRate": 0.032,
-    "mainSkill": "食材獲取S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -1848,20 +1787,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "袋獸"
+    "formKey": "袋獸",
+    "mainSkillId": 10,
+    "berryId": 1,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 122,
     "name": "魔牆人偶",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 2800,
     "carry": 22,
     "ingredientRate": 0.21600000000000003,
     "skillRate": 0.039,
-    "mainSkill": "模仿（技能複製）",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -1881,20 +1819,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "魔牆人偶"
+    "formKey": "魔牆人偶",
+    "mainSkillId": 19,
+    "berryId": 11,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 127,
     "name": "凱羅斯",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 2400,
     "carry": 24,
     "ingredientRate": 0.21600000000000003,
     "skillRate": 0.031,
-    "mainSkill": "能量填充M",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -1914,20 +1851,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "凱羅斯"
+    "formKey": "凱羅斯",
+    "mainSkillId": 2,
+    "berryId": 12,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 132,
     "name": "百變怪",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 3500,
     "carry": 17,
     "ingredientRate": 0.201,
     "skillRate": 0.036000000000000004,
-    "mainSkill": "變身（技能複製）",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -1947,20 +1883,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "百變怪"
+    "formKey": "百變怪",
+    "mainSkillId": 18,
+    "berryId": 1,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 133,
     "name": "伊布",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 3700,
     "carry": 12,
     "ingredientRate": 0.192,
     "skillRate": 0.055,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -1980,20 +1915,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "伊布"
+    "formKey": "伊布",
+    "mainSkillId": 10,
+    "berryId": 1,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 134,
     "name": "水伊布",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3100,
     "carry": 18,
     "ingredientRate": 0.212,
     "skillRate": 0.061,
-    "mainSkill": "食材獲取S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -2013,20 +1947,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "水伊布"
+    "formKey": "水伊布",
+    "mainSkillId": 10,
+    "berryId": 3,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 135,
     "name": "雷伊布",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2200,
     "carry": 22,
     "ingredientRate": 0.151,
     "skillRate": 0.039,
-    "mainSkill": "幫手支援S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -2046,20 +1979,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "雷伊布"
+    "formKey": "雷伊布",
+    "mainSkillId": 9,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 136,
     "name": "火伊布",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 2700,
     "carry": 19,
     "ingredientRate": 0.185,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "料理強化S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -2079,20 +2011,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "火伊布"
+    "formKey": "火伊布",
+    "mainSkillId": 11,
+    "berryId": 2,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 147,
     "name": "迷你龍",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 5000,
     "carry": 9,
     "ingredientRate": 0.25,
     "skillRate": 0.02,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2112,20 +2043,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "迷你龍"
+    "formKey": "迷你龍",
+    "mainSkillId": 7,
+    "berryId": 15,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 148,
     "name": "哈克龍",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 3800,
     "carry": 17,
     "ingredientRate": 0.262,
     "skillRate": 0.025,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -2145,20 +2075,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "哈克龍"
+    "formKey": "哈克龍",
+    "mainSkillId": 7,
+    "berryId": 15,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 149,
     "name": "快龍",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 2600,
     "carry": 30,
     "ingredientRate": 0.264,
     "skillRate": 0.026000000000000002,
-    "mainSkill": "活力填充S",
     "friendship": 25,
     "medalGroup": 4,
     "ingredients": [
@@ -2178,20 +2107,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "快龍"
+    "formKey": "快龍",
+    "mainSkillId": 7,
+    "berryId": 15,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 150,
     "name": "超夢",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 2300,
     "carry": 24,
     "ingredientRate": 0.16,
     "skillRate": 0.028999999999999998,
-    "mainSkill": "精神擊破（樹果領域）",
     "friendship": 30,
     "medalGroup": 4,
     "ingredients": [
@@ -2211,20 +2139,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "超夢"
+    "formKey": "超夢",
+    "mainSkillId": 40,
+    "berryId": 11,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 151,
     "name": "夢幻",
-    "specialty": "全部",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 2900,
     "carry": 26,
     "ingredientRate": 0.2,
     "skillRate": 0.04,
-    "mainSkill": "十項全能",
     "friendship": 25,
     "medalGroup": null,
     "ingredients": [
@@ -2269,20 +2196,19 @@
         "amounts": [0, 0, 2]
       }
     ],
-    "formKey": "夢幻"
+    "formKey": "夢幻",
+    "mainSkillId": 34,
+    "berryId": 11,
+    "specialtyId": 9,
+    "sleepTypeId": 1
   },
   {
     "id": 152,
     "name": "菊草葉",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 4400,
     "carry": 12,
     "ingredientRate": 0.16899999999999998,
     "skillRate": 0.039,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2302,20 +2228,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "菊草葉"
+    "formKey": "菊草葉",
+    "mainSkillId": 5,
+    "berryId": 5,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 153,
     "name": "月桂葉",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 3300,
     "carry": 22,
     "ingredientRate": 0.168,
     "skillRate": 0.038,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -2335,20 +2260,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "月桂葉"
+    "formKey": "月桂葉",
+    "mainSkillId": 5,
+    "berryId": 5,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 154,
     "name": "大竺葵",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 2800,
     "carry": 30,
     "ingredientRate": 0.175,
     "skillRate": 0.046,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -2368,20 +2292,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "大竺葵"
+    "formKey": "大竺葵",
+    "mainSkillId": 5,
+    "berryId": 5,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 155,
     "name": "火球鼠",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 3500,
     "carry": 14,
     "ingredientRate": 0.18600000000000003,
     "skillRate": 0.021,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2401,20 +2324,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "火球鼠"
+    "formKey": "火球鼠",
+    "mainSkillId": 5,
+    "berryId": 2,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 156,
     "name": "火岩鼠",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 3000,
     "carry": 23,
     "ingredientRate": 0.21100000000000002,
     "skillRate": 0.040999999999999995,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -2434,20 +2356,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "火岩鼠"
+    "formKey": "火岩鼠",
+    "mainSkillId": 5,
+    "berryId": 2,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 157,
     "name": "火爆獸",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 2400,
     "carry": 33,
     "ingredientRate": 0.20800000000000002,
     "skillRate": 0.039,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -2467,20 +2388,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "火爆獸"
+    "formKey": "火爆獸",
+    "mainSkillId": 5,
+    "berryId": 2,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 158,
     "name": "小鋸鱷",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 4500,
     "carry": 11,
     "ingredientRate": 0.253,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2495,20 +2415,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "小鋸鱷"
+    "formKey": "小鋸鱷",
+    "mainSkillId": 5,
+    "berryId": 3,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 159,
     "name": "藍鱷",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3400,
     "carry": 20,
     "ingredientRate": 0.253,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -2523,20 +2442,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "藍鱷"
+    "formKey": "藍鱷",
+    "mainSkillId": 5,
+    "berryId": 3,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 160,
     "name": "大力鱷",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 2800,
     "carry": 29,
     "ingredientRate": 0.257,
     "skillRate": 0.055,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -2551,20 +2469,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "大力鱷"
+    "formKey": "大力鱷",
+    "mainSkillId": 5,
+    "berryId": 3,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 172,
     "name": "皮丘",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 4300,
     "carry": 10,
     "ingredientRate": 0.21,
     "skillRate": 0.023,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2584,20 +2501,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "皮丘"
+    "formKey": "皮丘",
+    "mainSkillId": 1,
+    "berryId": 4,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 173,
     "name": "皮寶寶",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 5600,
     "carry": 10,
     "ingredientRate": 0.16399999999999998,
     "skillRate": 0.034,
-    "mainSkill": "揮指",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2617,20 +2533,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "皮寶寶"
+    "formKey": "皮寶寶",
+    "mainSkillId": 12,
+    "berryId": 18,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 174,
     "name": "寶寶丁",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 5200,
     "carry": 8,
     "ingredientRate": 0.17,
     "skillRate": 0.038,
-    "mainSkill": "活力全體療癒S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2650,20 +2565,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "寶寶丁"
+    "formKey": "寶寶丁",
+    "mainSkillId": 8,
+    "berryId": 18,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 175,
     "name": "波克比",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 4800,
     "carry": 8,
     "ingredientRate": 0.151,
     "skillRate": 0.049,
-    "mainSkill": "揮指",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2683,20 +2597,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "波克比"
+    "formKey": "波克比",
+    "mainSkillId": 12,
+    "berryId": 18,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 176,
     "name": "波克基古",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 3800,
     "carry": 15,
     "ingredientRate": 0.163,
     "skillRate": 0.055999999999999994,
-    "mainSkill": "揮指",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -2716,20 +2629,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "波克基古"
+    "formKey": "波克基古",
+    "mainSkillId": 12,
+    "berryId": 18,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 177,
     "name": "天然雀",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 4500,
     "carry": 11,
     "ingredientRate": 0.185,
     "skillRate": 0.016,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2749,20 +2661,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "天然雀"
+    "formKey": "天然雀",
+    "mainSkillId": 10,
+    "berryId": 11,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 178,
     "name": "天然鳥",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 2500,
     "carry": 24,
     "ingredientRate": 0.191,
     "skillRate": 0.025,
-    "mainSkill": "食材獲取S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -2782,20 +2693,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "天然鳥"
+    "formKey": "天然鳥",
+    "mainSkillId": 10,
+    "berryId": 11,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 179,
     "name": "咩利羊",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 4600,
     "carry": 9,
     "ingredientRate": 0.128,
     "skillRate": 0.047,
-    "mainSkill": "能量填充M",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2810,20 +2720,19 @@
         "amounts": [3, 4]
       }
     ],
-    "formKey": "咩利羊"
+    "formKey": "咩利羊",
+    "mainSkillId": 2,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 180,
     "name": "茸茸羊",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 3300,
     "carry": 16,
     "ingredientRate": 0.127,
     "skillRate": 0.046,
-    "mainSkill": "能量填充M",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -2838,20 +2747,19 @@
         "amounts": [3, 4]
       }
     ],
-    "formKey": "茸茸羊"
+    "formKey": "茸茸羊",
+    "mainSkillId": 2,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 181,
     "name": "電龍",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2500,
     "carry": 25,
     "ingredientRate": 0.13,
     "skillRate": 0.047,
-    "mainSkill": "能量填充M",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -2866,20 +2774,19 @@
         "amounts": [3, 4]
       }
     ],
-    "formKey": "電龍"
+    "formKey": "電龍",
+    "mainSkillId": 2,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 185,
     "name": "樹才怪",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 4000,
     "carry": 21,
     "ingredientRate": 0.217,
     "skillRate": 0.07200000000000001,
-    "mainSkill": "能量填充M",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -2899,20 +2806,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "樹才怪"
+    "formKey": "樹才怪",
+    "mainSkillId": 2,
+    "berryId": 13,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 194,
     "name": "烏波",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 5900,
     "carry": 10,
     "ingredientRate": 0.201,
     "skillRate": 0.038,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -2932,20 +2838,19 @@
         "amounts": [12, 12, 12]
       }
     ],
-    "formKey": "烏波"
+    "formKey": "烏波",
+    "mainSkillId": 7,
+    "berryId": 3,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 195,
     "name": "沼王",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3400,
     "carry": 21,
     "ingredientRate": 0.19,
     "skillRate": 0.032,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -2965,20 +2870,19 @@
         "amounts": [12, 12, 12]
       }
     ],
-    "formKey": "沼王"
+    "formKey": "沼王",
+    "mainSkillId": 7,
+    "berryId": 3,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 196,
     "name": "太陽伊布",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 2400,
     "carry": 21,
     "ingredientRate": 0.16399999999999998,
     "skillRate": 0.044000000000000004,
-    "mainSkill": "能量填充M",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -2998,20 +2902,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "太陽伊布"
+    "formKey": "太陽伊布",
+    "mainSkillId": 2,
+    "berryId": 11,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 197,
     "name": "月亮伊布",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 3200,
     "carry": 19,
     "ingredientRate": 0.21899999999999997,
     "skillRate": 0.10099999999999999,
-    "mainSkill": "月光（活力填充S）",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -3031,20 +2934,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "月亮伊布"
+    "formKey": "月亮伊布",
+    "mainSkillId": 17,
+    "berryId": 16,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 198,
     "name": "黑暗鴉",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 3600,
     "carry": 13,
     "ingredientRate": 0.141,
     "skillRate": 0.062,
-    "mainSkill": "超幸運（食材精選S）",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -3064,20 +2966,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "黑暗鴉"
+    "formKey": "黑暗鴉",
+    "mainSkillId": 23,
+    "berryId": 16,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 199,
     "name": "呆呆王",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3400,
     "carry": 22,
     "ingredientRate": 0.166,
     "skillRate": 0.087,
-    "mainSkill": "活力療癒S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -3097,20 +2998,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "呆呆王"
+    "formKey": "呆呆王",
+    "mainSkillId": 4,
+    "berryId": 3,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 202,
     "name": "果然翁",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 3500,
     "carry": 21,
     "ingredientRate": 0.21100000000000002,
     "skillRate": 0.08199999999999999,
-    "mainSkill": "活力療癒S",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -3130,20 +3030,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "果然翁"
+    "formKey": "果然翁",
+    "mainSkillId": 4,
+    "berryId": 11,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 208,
     "name": "大鋼蛇",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 3000,
     "carry": 30,
     "ingredientRate": 0.154,
     "skillRate": 0.032,
-    "mainSkill": "食材獲取S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -3163,20 +3062,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "大鋼蛇"
+    "formKey": "大鋼蛇",
+    "mainSkillId": 10,
+    "berryId": 17,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 213,
     "name": "壺壺",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 3600,
     "carry": 16,
     "ingredientRate": 0.205,
     "skillRate": 0.059000000000000004,
-    "mainSkill": "樹果汁（活力全體療癒S）",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -3196,20 +3094,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "壺壺"
+    "formKey": "壺壺",
+    "mainSkillId": 32,
+    "berryId": 12,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 214,
     "name": "赫拉克羅斯",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 2300,
     "carry": 20,
     "ingredientRate": 0.158,
     "skillRate": 0.047,
-    "mainSkill": "健美（料理輔助S）",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -3229,20 +3126,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "赫拉克羅斯"
+    "formKey": "赫拉克羅斯",
+    "mainSkillId": 31,
+    "berryId": 12,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 215,
     "name": "狃拉",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 3200,
     "carry": 17,
     "ingredientRate": 0.255,
     "skillRate": 0.019,
-    "mainSkill": "料理成功S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -3262,20 +3158,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "狃拉"
+    "formKey": "狃拉",
+    "mainSkillId": 13,
+    "berryId": 16,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 225,
     "name": "信使鳥",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 2500,
     "carry": 20,
     "ingredientRate": 0.188,
     "skillRate": 0.03,
-    "mainSkill": "禮物（食材獲取S）",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -3295,20 +3190,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "信使鳥"
+    "formKey": "信使鳥",
+    "mainSkillId": 29,
+    "berryId": 10,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 228,
     "name": "戴魯比",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 4900,
     "carry": 10,
     "ingredientRate": 0.201,
     "skillRate": 0.037000000000000005,
-    "mainSkill": "能量填充M",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -3328,20 +3222,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "戴魯比"
+    "formKey": "戴魯比",
+    "mainSkillId": 2,
+    "berryId": 16,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 229,
     "name": "黑魯加",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 3300,
     "carry": 21,
     "ingredientRate": 0.203,
     "skillRate": 0.04,
-    "mainSkill": "能量填充M",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -3361,20 +3254,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "黑魯加"
+    "formKey": "黑魯加",
+    "mainSkillId": 2,
+    "berryId": 16,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 242,
     "name": "幸福蛋",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 3100,
     "carry": 31,
     "ingredientRate": 0.23800000000000002,
     "skillRate": 0.023,
-    "mainSkill": "活力全體療癒S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -3394,20 +3286,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "幸福蛋"
+    "formKey": "幸福蛋",
+    "mainSkillId": 8,
+    "berryId": 1,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 243,
     "name": "雷公",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2100,
     "carry": 22,
     "ingredientRate": 0.192,
     "skillRate": 0.019,
-    "mainSkill": "幫手加速（属性）",
     "friendship": 30,
     "medalGroup": 4,
     "ingredients": [
@@ -3427,20 +3318,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "雷公"
+    "formKey": "雷公",
+    "mainSkillId": 14,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 244,
     "name": "炎帝",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 2400,
     "carry": 19,
     "ingredientRate": 0.187,
     "skillRate": 0.023,
-    "mainSkill": "幫手加速（属性）",
     "friendship": 30,
     "medalGroup": 4,
     "ingredients": [
@@ -3460,20 +3350,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "炎帝"
+    "formKey": "炎帝",
+    "mainSkillId": 14,
+    "berryId": 2,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 245,
     "name": "水君",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 2700,
     "carry": 17,
     "ingredientRate": 0.27699999999999997,
     "skillRate": 0.026000000000000002,
-    "mainSkill": "幫手加速（属性）",
     "friendship": 30,
     "medalGroup": 4,
     "ingredients": [
@@ -3493,20 +3382,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "水君"
+    "formKey": "水君",
+    "mainSkillId": 14,
+    "berryId": 3,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 246,
     "name": "幼基拉斯",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 4800,
     "carry": 9,
     "ingredientRate": 0.23800000000000002,
     "skillRate": 0.040999999999999995,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -3526,20 +3414,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "幼基拉斯"
+    "formKey": "幼基拉斯",
+    "mainSkillId": 7,
+    "berryId": 13,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 247,
     "name": "沙基拉斯",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 3600,
     "carry": 18,
     "ingredientRate": 0.247,
     "skillRate": 0.045,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -3559,20 +3446,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "沙基拉斯"
+    "formKey": "沙基拉斯",
+    "mainSkillId": 7,
+    "berryId": 13,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 248,
     "name": "班基拉斯",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 2700,
     "carry": 29,
     "ingredientRate": 0.266,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "活力填充S",
     "friendship": 25,
     "medalGroup": 4,
     "ingredients": [
@@ -3592,20 +3478,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "班基拉斯"
+    "formKey": "班基拉斯",
+    "mainSkillId": 7,
+    "berryId": 16,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 252,
     "name": "木守宮",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 4500,
     "carry": 8,
     "ingredientRate": 0.172,
     "skillRate": 0.035,
-    "mainSkill": "樹果遽增",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -3625,20 +3510,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "木守宮"
+    "formKey": "木守宮",
+    "mainSkillId": 20,
+    "berryId": 5,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 253,
     "name": "森林蜥蜴",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 3300,
     "carry": 16,
     "ingredientRate": 0.15,
     "skillRate": 0.035,
-    "mainSkill": "樹果遽增",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -3658,20 +3542,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "森林蜥蜴"
+    "formKey": "森林蜥蜴",
+    "mainSkillId": 20,
+    "berryId": 5,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 254,
     "name": "蜥蜴王",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 2300,
     "carry": 27,
     "ingredientRate": 0.107,
     "skillRate": 0.03,
-    "mainSkill": "樹果遽增",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -3691,20 +3574,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "蜥蜴王"
+    "formKey": "蜥蜴王",
+    "mainSkillId": 20,
+    "berryId": 5,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 255,
     "name": "火稚雞",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 4300,
     "carry": 12,
     "ingredientRate": 0.16,
     "skillRate": 0.044000000000000004,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -3724,20 +3606,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "火稚雞"
+    "formKey": "火稚雞",
+    "mainSkillId": 7,
+    "berryId": 2,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 256,
     "name": "力壯雞",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 3400,
     "carry": 21,
     "ingredientRate": 0.17,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -3757,20 +3638,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "力壯雞"
+    "formKey": "力壯雞",
+    "mainSkillId": 7,
+    "berryId": 7,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 257,
     "name": "火焰雞",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 2600,
     "carry": 32,
     "ingredientRate": 0.153,
     "skillRate": 0.049,
-    "mainSkill": "活力填充S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -3790,20 +3670,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "火焰雞"
+    "formKey": "火焰雞",
+    "mainSkillId": 7,
+    "berryId": 7,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 258,
     "name": "水躍魚",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 4700,
     "carry": 11,
     "ingredientRate": 0.192,
     "skillRate": 0.024,
-    "mainSkill": "料理成功S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -3823,20 +3702,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "水躍魚"
+    "formKey": "水躍魚",
+    "mainSkillId": 13,
+    "berryId": 3,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 259,
     "name": "沼躍魚",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 3500,
     "carry": 21,
     "ingredientRate": 0.168,
     "skillRate": 0.027999999999999997,
-    "mainSkill": "料理成功S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -3856,20 +3734,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "沼躍魚"
+    "formKey": "沼躍魚",
+    "mainSkillId": 13,
+    "berryId": 9,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 260,
     "name": "巨沼怪",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 2800,
     "carry": 30,
     "ingredientRate": 0.146,
     "skillRate": 0.034,
-    "mainSkill": "料理成功S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -3889,20 +3766,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "巨沼怪"
+    "formKey": "巨沼怪",
+    "mainSkillId": 13,
+    "berryId": 9,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 280,
     "name": "拉魯拉絲",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 4800,
     "carry": 9,
     "ingredientRate": 0.145,
     "skillRate": 0.043,
-    "mainSkill": "活力全體療癒S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -3922,20 +3798,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "拉魯拉絲"
+    "formKey": "拉魯拉絲",
+    "mainSkillId": 8,
+    "berryId": 11,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 281,
     "name": "奇魯莉安",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 3500,
     "carry": 18,
     "ingredientRate": 0.146,
     "skillRate": 0.043,
-    "mainSkill": "活力全體療癒S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -3955,20 +3830,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "奇魯莉安"
+    "formKey": "奇魯莉安",
+    "mainSkillId": 8,
+    "berryId": 11,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 282,
     "name": "沙奈朵",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 2400,
     "carry": 28,
     "ingredientRate": 0.14400000000000002,
     "skillRate": 0.042,
-    "mainSkill": "活力全體療癒S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -3988,20 +3862,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "沙奈朵"
+    "formKey": "沙奈朵",
+    "mainSkillId": 8,
+    "berryId": 11,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 287,
     "name": "懶人獺",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 4900,
     "carry": 7,
     "ingredientRate": 0.21600000000000003,
     "skillRate": 0.019,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4021,20 +3894,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "懶人獺"
+    "formKey": "懶人獺",
+    "mainSkillId": 10,
+    "berryId": 1,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 288,
     "name": "過動猿",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 3200,
     "carry": 14,
     "ingredientRate": 0.204,
     "skillRate": 0.015,
-    "mainSkill": "食材獲取S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -4054,20 +3926,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "過動猿"
+    "formKey": "過動猿",
+    "mainSkillId": 10,
+    "berryId": 1,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 289,
     "name": "請假王",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 3600,
     "carry": 26,
     "ingredientRate": 0.33899999999999997,
     "skillRate": 0.067,
-    "mainSkill": "食材獲取S",
     "friendship": 22,
     "medalGroup": 4,
     "ingredients": [
@@ -4087,20 +3958,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "請假王"
+    "formKey": "請假王",
+    "mainSkillId": 10,
+    "berryId": 1,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 302,
     "name": "勾魂眼",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 3600,
     "carry": 16,
     "ingredientRate": 0.188,
     "skillRate": 0.068,
-    "mainSkill": "夢之碎片獲取S(X~Y)",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -4120,20 +3990,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "勾魂眼"
+    "formKey": "勾魂眼",
+    "mainSkillId": 6,
+    "berryId": 16,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 303,
     "name": "大嘴娃",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 3200,
     "carry": 17,
     "ingredientRate": 0.204,
     "skillRate": 0.038,
-    "mainSkill": "怪力鉗（食材精選S）",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -4153,20 +4022,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "大嘴娃"
+    "formKey": "大嘴娃",
+    "mainSkillId": 24,
+    "berryId": 17,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 304,
     "name": "可可多拉",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 5700,
     "carry": 10,
     "ingredientRate": 0.273,
     "skillRate": 0.046,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4186,20 +4054,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "可可多拉"
+    "formKey": "可可多拉",
+    "mainSkillId": 7,
+    "berryId": 17,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 305,
     "name": "可多拉",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 4200,
     "carry": 18,
     "ingredientRate": 0.27699999999999997,
     "skillRate": 0.048,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -4219,20 +4086,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "可多拉"
+    "formKey": "可多拉",
+    "mainSkillId": 7,
+    "berryId": 17,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 306,
     "name": "波士可多拉",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 3000,
     "carry": 28,
     "ingredientRate": 0.285,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "活力填充S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -4252,20 +4118,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "波士可多拉"
+    "formKey": "波士可多拉",
+    "mainSkillId": 7,
+    "berryId": 17,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 311,
     "name": "正電拍拍",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2400,
     "carry": 16,
     "ingredientRate": 0.10300000000000001,
     "skillRate": 0.049,
-    "mainSkill": "正電（食材獲取S）",
     "friendship": 10,
     "medalGroup": 2,
     "ingredients": [
@@ -4285,20 +4150,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "正電拍拍"
+    "formKey": "正電拍拍",
+    "mainSkillId": 26,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 312,
     "name": "負電拍拍",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2400,
     "carry": 16,
     "ingredientRate": 0.174,
     "skillRate": 0.049,
-    "mainSkill": "負電（料理強化S）",
     "friendship": 10,
     "medalGroup": 2,
     "ingredients": [
@@ -4318,20 +4182,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "負電拍拍"
+    "formKey": "負電拍拍",
+    "mainSkillId": 25,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 316,
     "name": "溶食獸",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 5900,
     "carry": 8,
     "ingredientRate": 0.214,
     "skillRate": 0.063,
-    "mainSkill": "夢之碎片獲取S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4351,20 +4214,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "溶食獸"
+    "formKey": "溶食獸",
+    "mainSkillId": 6,
+    "berryId": 8,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 317,
     "name": "吞食獸",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 3500,
     "carry": 24,
     "ingredientRate": 0.21,
     "skillRate": 0.07,
-    "mainSkill": "夢之碎片獲取S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -4384,20 +4246,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "吞食獸"
+    "formKey": "吞食獸",
+    "mainSkillId": 6,
+    "berryId": 8,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 328,
     "name": "大顎蟻",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 5000,
     "carry": 8,
     "ingredientRate": 0.152,
     "skillRate": 0.031,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4417,20 +4278,19 @@
         "amounts": [12, 12, 12]
       }
     ],
-    "formKey": "大顎蟻"
+    "formKey": "大顎蟻",
+    "mainSkillId": 1,
+    "berryId": 9,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 329,
     "name": "超音波幼蟲",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 3700,
     "carry": 17,
     "ingredientRate": 0.155,
     "skillRate": 0.034,
-    "mainSkill": "能量填充S(X)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -4450,20 +4310,19 @@
         "amounts": [12, 12, 12]
       }
     ],
-    "formKey": "超音波幼蟲"
+    "formKey": "超音波幼蟲",
+    "mainSkillId": 1,
+    "berryId": 9,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 330,
     "name": "沙漠蜻蜓",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 2700,
     "carry": 27,
     "ingredientRate": 0.172,
     "skillRate": 0.039,
-    "mainSkill": "能量填充S(X)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -4483,20 +4342,19 @@
         "amounts": [12, 12, 12]
       }
     ],
-    "formKey": "沙漠蜻蜓"
+    "formKey": "沙漠蜻蜓",
+    "mainSkillId": 1,
+    "berryId": 9,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 333,
     "name": "青綿鳥",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 4200,
     "carry": 12,
     "ingredientRate": 0.177,
     "skillRate": 0.032,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4516,20 +4374,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "青綿鳥"
+    "formKey": "青綿鳥",
+    "mainSkillId": 7,
+    "berryId": 10,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 334,
     "name": "七夕青鳥",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 3500,
     "carry": 19,
     "ingredientRate": 0.258,
     "skillRate": 0.061,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -4549,20 +4406,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "七夕青鳥"
+    "formKey": "七夕青鳥",
+    "mainSkillId": 7,
+    "berryId": 15,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 353,
     "name": "怨影娃娃",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 3900,
     "carry": 11,
     "ingredientRate": 0.171,
     "skillRate": 0.026000000000000002,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4582,20 +4438,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "怨影娃娃"
+    "formKey": "怨影娃娃",
+    "mainSkillId": 5,
+    "berryId": 14,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 354,
     "name": "詛咒娃娃",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 2600,
     "carry": 24,
     "ingredientRate": 0.179,
     "skillRate": 0.033,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -4615,20 +4470,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "詛咒娃娃"
+    "formKey": "詛咒娃娃",
+    "mainSkillId": 5,
+    "berryId": 14,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 359,
     "name": "阿勃梭魯",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 2950,
     "carry": 21,
     "ingredientRate": 0.17800000000000002,
     "skillRate": 0.038,
-    "mainSkill": "能量填充M",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -4648,20 +4502,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "阿勃梭魯"
+    "formKey": "阿勃梭魯",
+    "mainSkillId": 2,
+    "berryId": 16,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 360,
     "name": "小果然",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 5800,
     "carry": 7,
     "ingredientRate": 0.213,
     "skillRate": 0.069,
-    "mainSkill": "活力療癒S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4681,20 +4534,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "小果然"
+    "formKey": "小果然",
+    "mainSkillId": 4,
+    "berryId": 11,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 363,
     "name": "海豹球",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 5600,
     "carry": 9,
     "ingredientRate": 0.22399999999999998,
     "skillRate": 0.023,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4714,20 +4566,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "海豹球"
+    "formKey": "海豹球",
+    "mainSkillId": 10,
+    "berryId": 6,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 364,
     "name": "海魔獅",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 4000,
     "carry": 18,
     "ingredientRate": 0.221,
     "skillRate": 0.021,
-    "mainSkill": "食材獲取S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -4747,20 +4598,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "海魔獅"
+    "formKey": "海魔獅",
+    "mainSkillId": 10,
+    "berryId": 6,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 365,
     "name": "帝牙海獅",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 3000,
     "carry": 28,
     "ingredientRate": 0.223,
     "skillRate": 0.022000000000000002,
-    "mainSkill": "食材獲取S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -4780,20 +4630,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "帝牙海獅"
+    "formKey": "帝牙海獅",
+    "mainSkillId": 10,
+    "berryId": 6,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 371,
     "name": "寶貝龍",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 5300,
     "carry": 9,
     "ingredientRate": 0.209,
     "skillRate": 0.027000000000000003,
-    "mainSkill": "料理強化S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4813,20 +4662,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "寶貝龍"
+    "formKey": "寶貝龍",
+    "mainSkillId": 11,
+    "berryId": 15,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 372,
     "name": "甲殼龍",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 3800,
     "carry": 19,
     "ingredientRate": 0.20600000000000002,
     "skillRate": 0.027000000000000003,
-    "mainSkill": "料理強化S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -4846,20 +4694,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "甲殼龍"
+    "formKey": "甲殼龍",
+    "mainSkillId": 11,
+    "berryId": 15,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 373,
     "name": "暴飛龍",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 2800,
     "carry": 32,
     "ingredientRate": 0.217,
     "skillRate": 0.034,
-    "mainSkill": "料理強化S",
     "friendship": 25,
     "medalGroup": 4,
     "ingredients": [
@@ -4879,20 +4726,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "暴飛龍"
+    "formKey": "暴飛龍",
+    "mainSkillId": 11,
+    "berryId": 15,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 380,
     "name": "拉帝亞斯",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 2800,
     "carry": 19,
     "ingredientRate": 0.114,
     "skillRate": 0.049,
-    "mainSkill": "治癒波動（活力療癒S）",
     "friendship": 30,
     "medalGroup": 4,
     "ingredients": [
@@ -4912,20 +4758,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "拉帝亞斯"
+    "formKey": "拉帝亞斯",
+    "mainSkillId": 35,
+    "berryId": 15,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 381,
     "name": "拉帝歐斯",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 2800,
     "carry": 19,
     "ingredientRate": 0.198,
     "skillRate": 0.03,
-    "mainSkill": "流星群（樹果遽增）",
     "friendship": 30,
     "medalGroup": 4,
     "ingredients": [
@@ -4945,20 +4790,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "拉帝歐斯"
+    "formKey": "拉帝歐斯",
+    "mainSkillId": 37,
+    "berryId": 15,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 387,
     "name": "草苗龜",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 4500,
     "carry": 12,
     "ingredientRate": 0.132,
     "skillRate": 0.040999999999999995,
-    "mainSkill": "活力全體療癒S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -4978,20 +4822,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "草苗龜"
+    "formKey": "草苗龜",
+    "mainSkillId": 8,
+    "berryId": 5,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 388,
     "name": "樹林龜",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 3700,
     "carry": 19,
     "ingredientRate": 0.15,
     "skillRate": 0.046,
-    "mainSkill": "活力全體療癒S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -5011,20 +4854,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "樹林龜"
+    "formKey": "樹林龜",
+    "mainSkillId": 8,
+    "berryId": 5,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 389,
     "name": "土台龜",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "勿花果",
-    "berryType": "地面",
     "interval": 2900,
     "carry": 27,
     "ingredientRate": 0.156,
     "skillRate": 0.048,
-    "mainSkill": "活力全體療癒S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5044,20 +4886,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "土台龜"
+    "formKey": "土台龜",
+    "mainSkillId": 8,
+    "berryId": 9,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 390,
     "name": "小火焰猴",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 4100,
     "carry": 10,
     "ingredientRate": 0.114,
     "skillRate": 0.033,
-    "mainSkill": "樹果遽增",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5077,20 +4918,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "小火焰猴"
+    "formKey": "小火焰猴",
+    "mainSkillId": 20,
+    "berryId": 2,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 391,
     "name": "猛火猴",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 3100,
     "carry": 19,
     "ingredientRate": 0.114,
     "skillRate": 0.033,
-    "mainSkill": "樹果遽增",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -5110,20 +4950,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "猛火猴"
+    "formKey": "猛火猴",
+    "mainSkillId": 20,
+    "berryId": 7,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 392,
     "name": "烈焰猴",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 2400,
     "carry": 28,
     "ingredientRate": 0.106,
     "skillRate": 0.033,
-    "mainSkill": "樹果遽增",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5143,20 +4982,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "烈焰猴"
+    "formKey": "烈焰猴",
+    "mainSkillId": 20,
+    "berryId": 7,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 393,
     "name": "波加曼",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 4500,
     "carry": 11,
     "ingredientRate": 0.159,
     "skillRate": 0.026000000000000002,
-    "mainSkill": "幫手支援S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5176,20 +5014,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "波加曼"
+    "formKey": "波加曼",
+    "mainSkillId": 9,
+    "berryId": 3,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 394,
     "name": "波皇子",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3700,
     "carry": 20,
     "ingredientRate": 0.163,
     "skillRate": 0.035,
-    "mainSkill": "幫手支援S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -5209,20 +5046,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "波皇子"
+    "formKey": "波皇子",
+    "mainSkillId": 9,
+    "berryId": 3,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 395,
     "name": "帝王拿波",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 3200,
     "carry": 28,
     "ingredientRate": 0.168,
     "skillRate": 0.038,
-    "mainSkill": "幫手支援S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5242,20 +5078,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "帝王拿波"
+    "formKey": "帝王拿波",
+    "mainSkillId": 9,
+    "berryId": 17,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 403,
     "name": "小貓怪",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 4400,
     "carry": 11,
     "ingredientRate": 0.18100000000000002,
     "skillRate": 0.018000000000000002,
-    "mainSkill": "料理強化S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5275,20 +5110,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "小貓怪"
+    "formKey": "小貓怪",
+    "mainSkillId": 11,
+    "berryId": 4,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 404,
     "name": "勒克貓",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 3200,
     "carry": 21,
     "ingredientRate": 0.182,
     "skillRate": 0.018000000000000002,
-    "mainSkill": "料理強化S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -5308,20 +5142,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "勒克貓"
+    "formKey": "勒克貓",
+    "mainSkillId": 11,
+    "berryId": 4,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 405,
     "name": "倫琴貓",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2400,
     "carry": 31,
     "ingredientRate": 0.2,
     "skillRate": 0.023,
-    "mainSkill": "料理強化S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5341,20 +5174,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "倫琴貓"
+    "formKey": "倫琴貓",
+    "mainSkillId": 11,
+    "berryId": 4,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 425,
     "name": "飄飄球",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 4800,
     "carry": 9,
     "ingredientRate": 0.13699999999999998,
     "skillRate": 0.071,
-    "mainSkill": "蓄力（能量填充S）",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5374,20 +5206,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "飄飄球"
+    "formKey": "飄飄球",
+    "mainSkillId": 15,
+    "berryId": 14,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 426,
     "name": "隨風球",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 2500,
     "carry": 22,
     "ingredientRate": 0.128,
     "skillRate": 0.063,
-    "mainSkill": "蓄力（能量填充S）",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -5407,20 +5238,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "隨風球"
+    "formKey": "隨風球",
+    "mainSkillId": 15,
+    "berryId": 14,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 430,
     "name": "烏鴉頭頭",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 3200,
     "carry": 23,
     "ingredientRate": 0.14300000000000002,
     "skillRate": 0.067,
-    "mainSkill": "超幸運（食材精選S）",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5440,20 +5270,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "烏鴉頭頭"
+    "formKey": "烏鴉頭頭",
+    "mainSkillId": 23,
+    "berryId": 16,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 438,
     "name": "盆才怪",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 6300,
     "carry": 8,
     "ingredientRate": 0.18899999999999997,
     "skillRate": 0.061,
-    "mainSkill": "能量填充M",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5473,20 +5302,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "盆才怪"
+    "formKey": "盆才怪",
+    "mainSkillId": 2,
+    "berryId": 13,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 439,
     "name": "魔尼尼",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 4300,
     "carry": 10,
     "ingredientRate": 0.201,
     "skillRate": 0.032,
-    "mainSkill": "模仿（技能複製）",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5506,20 +5334,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "魔尼尼"
+    "formKey": "魔尼尼",
+    "mainSkillId": 19,
+    "berryId": 11,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 440,
     "name": "小福蛋",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 5400,
     "carry": 7,
     "ingredientRate": 0.21,
     "skillRate": 0.013000000000000001,
-    "mainSkill": "活力全體療癒S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5539,20 +5366,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "小福蛋"
+    "formKey": "小福蛋",
+    "mainSkillId": 8,
+    "berryId": 1,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 442,
     "name": "花岩怪",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 3500,
     "carry": 27,
     "ingredientRate": 0.198,
     "skillRate": 0.036000000000000004,
-    "mainSkill": "幫手支援S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -5572,20 +5398,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "花岩怪"
+    "formKey": "花岩怪",
+    "mainSkillId": 9,
+    "berryId": 16,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 447,
     "name": "利歐路",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 4200,
     "carry": 9,
     "ingredientRate": 0.126,
     "skillRate": 0.038,
-    "mainSkill": "夢之碎片獲取S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5605,20 +5430,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "利歐路"
+    "formKey": "利歐路",
+    "mainSkillId": 3,
+    "berryId": 7,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 448,
     "name": "路卡利歐",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 2600,
     "carry": 19,
     "ingredientRate": 0.15,
     "skillRate": 0.051,
-    "mainSkill": "波導彈（夢之碎片獲取S）",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5638,20 +5462,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "路卡利歐"
+    "formKey": "路卡利歐",
+    "mainSkillId": 39,
+    "berryId": 7,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 453,
     "name": "不良蛙",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 5600,
     "carry": 10,
     "ingredientRate": 0.228,
     "skillRate": 0.042,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5666,20 +5489,19 @@
         "amounts": [5, 8]
       }
     ],
-    "formKey": "不良蛙"
+    "formKey": "不良蛙",
+    "mainSkillId": 1,
+    "berryId": 8,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 454,
     "name": "毒骷蛙",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 3400,
     "carry": 19,
     "ingredientRate": 0.22899999999999998,
     "skillRate": 0.043,
-    "mainSkill": "能量填充S(X)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -5694,20 +5516,19 @@
         "amounts": [5, 8]
       }
     ],
-    "formKey": "毒骷蛙"
+    "formKey": "毒骷蛙",
+    "mainSkillId": 1,
+    "berryId": 8,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 459,
     "name": "雪笠怪",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 5600,
     "carry": 10,
     "ingredientRate": 0.251,
     "skillRate": 0.044000000000000004,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -5727,20 +5548,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "雪笠怪"
+    "formKey": "雪笠怪",
+    "mainSkillId": 5,
+    "berryId": 6,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 460,
     "name": "暴雪王",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 3000,
     "carry": 26,
     "ingredientRate": 0.25,
     "skillRate": 0.044000000000000004,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -5760,20 +5580,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "暴雪王"
+    "formKey": "暴雪王",
+    "mainSkillId": 5,
+    "berryId": 6,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 461,
     "name": "瑪狃拉",
-    "specialty": "树果型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 2700,
     "carry": 26,
     "ingredientRate": 0.251,
     "skillRate": 0.018000000000000002,
-    "mainSkill": "料理成功S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5793,20 +5612,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "瑪狃拉"
+    "formKey": "瑪狃拉",
+    "mainSkillId": 13,
+    "berryId": 16,
+    "specialtyId": 1,
+    "sleepTypeId": 4
   },
   {
     "id": 462,
     "name": "自爆磁怪",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 3100,
     "carry": 23,
     "ingredientRate": 0.179,
     "skillRate": 0.062,
-    "mainSkill": "料理強化S",
     "friendship": 22,
     "medalGroup": 4,
     "ingredients": [
@@ -5821,20 +5639,19 @@
         "amounts": [2, 3]
       }
     ],
-    "formKey": "自爆磁怪"
+    "formKey": "自爆磁怪",
+    "mainSkillId": 11,
+    "berryId": 17,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 468,
     "name": "波克基斯",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 2600,
     "carry": 26,
     "ingredientRate": 0.158,
     "skillRate": 0.053,
-    "mainSkill": "揮指",
     "friendship": 22,
     "medalGroup": 4,
     "ingredients": [
@@ -5854,20 +5671,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "波克基斯"
+    "formKey": "波克基斯",
+    "mainSkillId": 12,
+    "berryId": 18,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 470,
     "name": "葉伊布",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 3000,
     "carry": 18,
     "ingredientRate": 0.205,
     "skillRate": 0.069,
-    "mainSkill": "活力療癒S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5887,20 +5703,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "葉伊布"
+    "formKey": "葉伊布",
+    "mainSkillId": 4,
+    "berryId": 5,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 471,
     "name": "冰伊布",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 3200,
     "carry": 17,
     "ingredientRate": 0.21899999999999997,
     "skillRate": 0.063,
-    "mainSkill": "料理強化S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -5920,20 +5735,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "冰伊布"
+    "formKey": "冰伊布",
+    "mainSkillId": 11,
+    "berryId": 6,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 475,
     "name": "艾路雷朵",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 2400,
     "carry": 29,
     "ingredientRate": 0.147,
     "skillRate": 0.054000000000000006,
-    "mainSkill": "幫手支援S",
     "friendship": 22,
     "medalGroup": 4,
     "ingredients": [
@@ -5953,20 +5767,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "艾路雷朵"
+    "formKey": "艾路雷朵",
+    "mainSkillId": 9,
+    "berryId": 7,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 488,
     "name": "克雷色利亞",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 2300,
     "carry": 22,
     "ingredientRate": 0.239,
     "skillRate": 0.040999999999999995,
-    "mainSkill": "新月祈禱（活力全體療癒S）",
     "friendship": 30,
     "medalGroup": 4,
     "ingredients": [
@@ -5986,20 +5799,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "克雷色利亞"
+    "formKey": "克雷色利亞",
+    "mainSkillId": 21,
+    "berryId": 11,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 491,
     "name": "達克萊伊",
-    "specialty": "全部",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 2900,
     "carry": 28,
     "ingredientRate": 0.192,
     "skillRate": 0.023,
-    "mainSkill": "夢魘（能量填充M）",
     "friendship": 25,
     "medalGroup": null,
     "ingredients": [
@@ -6044,20 +5856,19 @@
         "amounts": [2, 3, 4]
       }
     ],
-    "formKey": "達克萊伊"
+    "formKey": "達克萊伊",
+    "mainSkillId": 22,
+    "berryId": 16,
+    "specialtyId": 9,
+    "sleepTypeId": 4
   },
   {
     "id": 517,
     "name": "食夢夢",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 5700,
     "carry": 12,
     "ingredientRate": 0.19699999999999998,
     "skillRate": 0.043,
-    "mainSkill": "夢之碎片獲取S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6077,20 +5888,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "食夢夢"
+    "formKey": "食夢夢",
+    "mainSkillId": 6,
+    "berryId": 11,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 518,
     "name": "夢夢蝕",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "芒芒果",
-    "berryType": "超能",
     "interval": 2800,
     "carry": 29,
     "ingredientRate": 0.188,
     "skillRate": 0.040999999999999995,
-    "mainSkill": "夢之碎片獲取S(X~Y)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -6110,20 +5920,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "夢夢蝕"
+    "formKey": "夢夢蝕",
+    "mainSkillId": 6,
+    "berryId": 11,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 557,
     "name": "石居蟹",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 4300,
     "carry": 8,
     "ingredientRate": 0.175,
     "skillRate": 0.054000000000000006,
-    "mainSkill": "食材精選S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6143,20 +5952,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "石居蟹"
+    "formKey": "石居蟹",
+    "mainSkillId": 28,
+    "berryId": 12,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 558,
     "name": "岩殿居蟹",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 3200,
     "carry": 22,
     "ingredientRate": 0.239,
     "skillRate": 0.064,
-    "mainSkill": "食材精選S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -6176,20 +5984,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "岩殿居蟹"
+    "formKey": "岩殿居蟹",
+    "mainSkillId": 28,
+    "berryId": 12,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 627,
     "name": "毛頭小鷹",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 3800,
     "carry": 10,
     "ingredientRate": 0.125,
     "skillRate": 0.031,
-    "mainSkill": "樹果遽增",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6209,20 +6016,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "毛頭小鷹"
+    "formKey": "毛頭小鷹",
+    "mainSkillId": 20,
+    "berryId": 10,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 628,
     "name": "勇士雄鷹",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 2400,
     "carry": 23,
     "ingredientRate": 0.121,
     "skillRate": 0.035,
-    "mainSkill": "樹果遽增",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -6242,20 +6048,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "勇士雄鷹"
+    "formKey": "勇士雄鷹",
+    "mainSkillId": 20,
+    "berryId": 10,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 696,
     "name": "寶寶暴龍",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 5200,
     "carry": 11,
     "ingredientRate": 0.203,
     "skillRate": 0.024,
-    "mainSkill": "料理強化S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6275,20 +6080,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "寶寶暴龍"
+    "formKey": "寶寶暴龍",
+    "mainSkillId": 11,
+    "berryId": 13,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 697,
     "name": "怪顎龍",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "文柚果",
-    "berryType": "岩石",
     "interval": 2800,
     "carry": 28,
     "ingredientRate": 0.17800000000000002,
     "skillRate": 0.028999999999999998,
-    "mainSkill": "料理強化S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -6308,20 +6112,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "怪顎龍"
+    "formKey": "怪顎龍",
+    "mainSkillId": 11,
+    "berryId": 13,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 700,
     "name": "仙子伊布",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 2600,
     "carry": 20,
     "ingredientRate": 0.17800000000000002,
     "skillRate": 0.04,
-    "mainSkill": "活力全體療癒S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -6341,20 +6144,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "仙子伊布"
+    "formKey": "仙子伊布",
+    "mainSkillId": 8,
+    "berryId": 18,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 701,
     "name": "摔角鷹人",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 2400,
     "carry": 21,
     "ingredientRate": 0.192,
     "skillRate": 0.052000000000000005,
-    "mainSkill": "食材精選S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -6374,20 +6176,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "摔角鷹人"
+    "formKey": "摔角鷹人",
+    "mainSkillId": 38,
+    "berryId": 10,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 702,
     "name": "咚咚鼠",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2500,
     "carry": 19,
     "ingredientRate": 0.177,
     "skillRate": 0.045,
-    "mainSkill": "料理成功S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -6407,20 +6208,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "咚咚鼠"
+    "formKey": "咚咚鼠",
+    "mainSkillId": 13,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 710,
     "name": "南瓜精(中顆種)",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 5400,
     "carry": 11,
     "ingredientRate": 0.12,
     "skillRate": 0.049,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6440,20 +6240,19 @@
         "amounts": [15, 15, 15]
       }
     ],
-    "formKey": "南瓜精中顆種"
+    "formKey": "南瓜精中顆種",
+    "mainSkillId": 1,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 71002,
     "name": "南瓜精(小顆種)",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 5300,
     "carry": 7,
     "ingredientRate": 0.12,
     "skillRate": 0.049,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6473,20 +6272,19 @@
         "amounts": [15, 15, 15]
       }
     ],
-    "formKey": "南瓜精小顆種"
+    "formKey": "南瓜精小顆種",
+    "mainSkillId": 1,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 71003,
     "name": "南瓜精(大顆種)",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 5500,
     "carry": 15,
     "ingredientRate": 0.12,
     "skillRate": 0.049,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6506,20 +6304,19 @@
         "amounts": [15, 15, 15]
       }
     ],
-    "formKey": "南瓜精大顆種"
+    "formKey": "南瓜精大顆種",
+    "mainSkillId": 1,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 71004,
     "name": "南瓜精(巨顆種)",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 5600,
     "carry": 21,
     "ingredientRate": 0.12,
     "skillRate": 0.049,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6539,20 +6336,19 @@
         "amounts": [15, 15, 15]
       }
     ],
-    "formKey": "南瓜精巨顆種"
+    "formKey": "南瓜精巨顆種",
+    "mainSkillId": 1,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 711,
     "name": "南瓜怪人(中顆種)",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 3200,
     "carry": 19,
     "ingredientRate": 0.13,
     "skillRate": 0.049,
-    "mainSkill": "能量填充S(X)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -6572,20 +6368,19 @@
         "amounts": [15, 15, 15]
       }
     ],
-    "formKey": "南瓜怪人中顆種"
+    "formKey": "南瓜怪人中顆種",
+    "mainSkillId": 1,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 71102,
     "name": "南瓜怪人(小顆種)",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 3100,
     "carry": 15,
     "ingredientRate": 0.13,
     "skillRate": 0.049,
-    "mainSkill": "能量填充S(X)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -6605,20 +6400,19 @@
         "amounts": [15, 15, 15]
       }
     ],
-    "formKey": "南瓜怪人小顆種"
+    "formKey": "南瓜怪人小顆種",
+    "mainSkillId": 1,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 71103,
     "name": "南瓜怪人(大顆種)",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 3300,
     "carry": 24,
     "ingredientRate": 0.13,
     "skillRate": 0.049,
-    "mainSkill": "能量填充S(X)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -6638,20 +6432,19 @@
         "amounts": [15, 15, 15]
       }
     ],
-    "formKey": "南瓜怪人大顆種"
+    "formKey": "南瓜怪人大顆種",
+    "mainSkillId": 1,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 71104,
     "name": "南瓜怪人(巨顆種)",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 3400,
     "carry": 30,
     "ingredientRate": 0.13,
     "skillRate": 0.049,
-    "mainSkill": "能量填充S(X)",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -6671,20 +6464,19 @@
         "amounts": [15, 15, 15]
       }
     ],
-    "formKey": "南瓜怪人巨顆種"
+    "formKey": "南瓜怪人巨顆種",
+    "mainSkillId": 1,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 714,
     "name": "嗡蝠",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 5100,
     "carry": 7,
     "ingredientRate": 0.198,
     "skillRate": 0.048,
-    "mainSkill": "能量填充M",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6704,20 +6496,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "嗡蝠"
+    "formKey": "嗡蝠",
+    "mainSkillId": 2,
+    "berryId": 15,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 715,
     "name": "音波龍",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 2700,
     "carry": 23,
     "ingredientRate": 0.195,
     "skillRate": 0.048,
-    "mainSkill": "能量填充M",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -6737,20 +6528,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "音波龍"
+    "formKey": "音波龍",
+    "mainSkillId": 2,
+    "berryId": 15,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 736,
     "name": "強顎雞母蟲",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 4600,
     "carry": 11,
     "ingredientRate": 0.155,
     "skillRate": 0.028999999999999998,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6770,20 +6560,19 @@
         "amounts": [11, 11, 11]
       }
     ],
-    "formKey": "強顎雞母蟲"
+    "formKey": "強顎雞母蟲",
+    "mainSkillId": 1,
+    "berryId": 12,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 737,
     "name": "蟲電寶",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 3300,
     "carry": 20,
     "ingredientRate": 0.154,
     "skillRate": 0.027999999999999997,
-    "mainSkill": "能量填充S(X)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -6803,20 +6592,19 @@
         "amounts": [11, 11, 11]
       }
     ],
-    "formKey": "蟲電寶"
+    "formKey": "蟲電寶",
+    "mainSkillId": 1,
+    "berryId": 12,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 738,
     "name": "鍬農炮蟲",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "木子果",
-    "berryType": "虫",
     "interval": 2800,
     "carry": 29,
     "ingredientRate": 0.19399999999999998,
     "skillRate": 0.051,
-    "mainSkill": "能量填充S(X)",
     "friendship": 22,
     "medalGroup": 4,
     "ingredients": [
@@ -6836,20 +6624,19 @@
         "amounts": [11, 11, 11]
       }
     ],
-    "formKey": "鍬農炮蟲"
+    "formKey": "鍬農炮蟲",
+    "mainSkillId": 1,
+    "berryId": 12,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 742,
     "name": "萌虻",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 4500,
     "carry": 9,
     "ingredientRate": 0.19899999999999998,
     "skillRate": 0.019,
-    "mainSkill": "食材精選S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6869,20 +6656,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "萌虻"
+    "formKey": "萌虻",
+    "mainSkillId": 33,
+    "berryId": 18,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 743,
     "name": "蝶結萌虻",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 2300,
     "carry": 24,
     "ingredientRate": 0.19399999999999998,
     "skillRate": 0.025,
-    "mainSkill": "食材精選S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -6902,20 +6688,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "蝶結萌虻"
+    "formKey": "蝶結萌虻",
+    "mainSkillId": 33,
+    "berryId": 18,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 759,
     "name": "童偶熊",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 4100,
     "carry": 13,
     "ingredientRate": 0.225,
     "skillRate": 0.011000000000000001,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -6935,20 +6720,19 @@
         "amounts": [9, 9, 9]
       }
     ],
-    "formKey": "童偶熊"
+    "formKey": "童偶熊",
+    "mainSkillId": 5,
+    "berryId": 7,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 760,
     "name": "穿著熊",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 2800,
     "carry": 25,
     "ingredientRate": 0.22899999999999998,
     "skillRate": 0.013000000000000001,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -6968,20 +6752,19 @@
         "amounts": [9, 9, 9]
       }
     ],
-    "formKey": "穿著熊"
+    "formKey": "穿著熊",
+    "mainSkillId": 5,
+    "berryId": 7,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 764,
     "name": "花療環環",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 2500,
     "carry": 20,
     "ingredientRate": 0.16699999999999998,
     "skillRate": 0.035,
-    "mainSkill": "活力療癒S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -7001,20 +6784,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "花療環環"
+    "formKey": "花療環環",
+    "mainSkillId": 4,
+    "berryId": 18,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 777,
     "name": "托戈德瑪爾",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "靛莓果",
-    "berryType": "钢",
     "interval": 2700,
     "carry": 18,
     "ingredientRate": 0.16899999999999998,
     "skillRate": 0.055,
-    "mainSkill": "蹭蹭臉頰（活力療癒S）",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -7034,20 +6816,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "托戈德瑪爾"
+    "formKey": "托戈德瑪爾",
+    "mainSkillId": 30,
+    "berryId": 17,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 778,
     "name": "謎擬Ｑ",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 2500,
     "carry": 19,
     "ingredientRate": 0.153,
     "skillRate": 0.035,
-    "mainSkill": "畫皮（樹果遽增）",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -7067,20 +6848,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "謎擬Ｑ"
+    "formKey": "謎擬Ｑ",
+    "mainSkillId": 16,
+    "berryId": 14,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 780,
     "name": "老翁龍",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "番荔果",
-    "berryType": "龙",
     "interval": 3500,
     "carry": 25,
     "ingredientRate": 0.294,
     "skillRate": 0.046,
-    "mainSkill": "料理成功S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -7100,20 +6880,19 @@
         "amounts": [7, 7, 7]
       }
     ],
-    "formKey": "老翁龍"
+    "formKey": "老翁龍",
+    "mainSkillId": 13,
+    "berryId": 15,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 845,
     "name": "古月鳥",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "椰木果",
-    "berryType": "飞行",
     "interval": 2700,
     "carry": 19,
     "ingredientRate": 0.165,
     "skillRate": 0.039,
-    "mainSkill": "料理成功S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -7133,20 +6912,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "古月鳥"
+    "formKey": "古月鳥",
+    "mainSkillId": 13,
+    "berryId": 10,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 848,
     "name": "毒電嬰",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 5600,
     "carry": 6,
     "ingredientRate": 0.209,
     "skillRate": 0.048,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7166,20 +6944,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "毒電嬰"
+    "formKey": "毒電嬰",
+    "mainSkillId": 10,
+    "berryId": 8,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 849,
     "name": "顫弦蠑螈（高調的樣子）",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 3100,
     "carry": 23,
     "ingredientRate": 0.239,
     "skillRate": 0.064,
-    "mainSkill": "正電（食材獲取S）",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -7199,20 +6976,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "顫弦蠑螈高調"
+    "formKey": "顫弦蠑螈高調",
+    "mainSkillId": 27,
+    "berryId": 8,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 906,
     "name": "新葉喵",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 4600,
     "carry": 10,
     "ingredientRate": 0.20800000000000002,
     "skillRate": 0.023,
-    "mainSkill": "料理強化S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7232,20 +7008,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "新葉喵"
+    "formKey": "新葉喵",
+    "mainSkillId": 11,
+    "berryId": 5,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 907,
     "name": "蒂蕾喵",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "金枕果",
-    "berryType": "草",
     "interval": 3500,
     "carry": 19,
     "ingredientRate": 0.209,
     "skillRate": 0.023,
-    "mainSkill": "料理強化S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -7265,20 +7040,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "蒂蕾喵"
+    "formKey": "蒂蕾喵",
+    "mainSkillId": 11,
+    "berryId": 5,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 908,
     "name": "魔幻假面喵",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "异奇果",
-    "berryType": "恶",
     "interval": 2600,
     "carry": 28,
     "ingredientRate": 0.19,
     "skillRate": 0.022000000000000002,
-    "mainSkill": "料理強化S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -7298,20 +7072,19 @@
         "amounts": [8, 8, 8]
       }
     ],
-    "formKey": "魔幻假面喵"
+    "formKey": "魔幻假面喵",
+    "mainSkillId": 11,
+    "berryId": 16,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 909,
     "name": "呆火鱷",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 4200,
     "carry": 11,
     "ingredientRate": 0.254,
     "skillRate": 0.053,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7331,20 +7104,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "呆火鱷"
+    "formKey": "呆火鱷",
+    "mainSkillId": 7,
+    "berryId": 2,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 910,
     "name": "炙燙鱷",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "蘋野果",
-    "berryType": "火",
     "interval": 3100,
     "carry": 21,
     "ingredientRate": 0.247,
     "skillRate": 0.05,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -7364,20 +7136,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "炙燙鱷"
+    "formKey": "炙燙鱷",
+    "mainSkillId": 7,
+    "berryId": 2,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 911,
     "name": "骨紋巨聲鱷",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 2700,
     "carry": 29,
     "ingredientRate": 0.268,
     "skillRate": 0.062,
-    "mainSkill": "活力填充S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -7397,20 +7168,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "骨紋巨聲鱷"
+    "formKey": "骨紋巨聲鱷",
+    "mainSkillId": 7,
+    "berryId": 14,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 912,
     "name": "潤水鴨",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 4800,
     "carry": 10,
     "ingredientRate": 0.261,
     "skillRate": 0.027999999999999997,
-    "mainSkill": "能量填充M",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7430,20 +7200,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "潤水鴨"
+    "formKey": "潤水鴨",
+    "mainSkillId": 2,
+    "berryId": 3,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 913,
     "name": "湧躍鴨",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "橙橙果",
-    "berryType": "水",
     "interval": 3600,
     "carry": 19,
     "ingredientRate": 0.259,
     "skillRate": 0.027000000000000003,
-    "mainSkill": "能量填充M",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -7463,20 +7232,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "湧躍鴨"
+    "formKey": "湧躍鴨",
+    "mainSkillId": 2,
+    "berryId": 3,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 914,
     "name": "狂歡浪舞鴨",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "樱子果",
-    "berryType": "格斗",
     "interval": 2600,
     "carry": 29,
     "ingredientRate": 0.23199999999999998,
     "skillRate": 0.024,
-    "mainSkill": "能量填充M",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -7496,20 +7264,19 @@
         "amounts": [6, 6, 6]
       }
     ],
-    "formKey": "狂歡浪舞鴨"
+    "formKey": "狂歡浪舞鴨",
+    "mainSkillId": 2,
+    "berryId": 7,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 921,
     "name": "布撥",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 4600,
     "carry": 9,
     "ingredientRate": 0.111,
     "skillRate": 0.036000000000000004,
-    "mainSkill": "活力全體療癒S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7529,20 +7296,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "布撥"
+    "formKey": "布撥",
+    "mainSkillId": 8,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 922,
     "name": "布土撥",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 3300,
     "carry": 17,
     "ingredientRate": 0.109,
     "skillRate": 0.036000000000000004,
-    "mainSkill": "活力全體療癒S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -7562,20 +7328,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "布土撥"
+    "formKey": "布土撥",
+    "mainSkillId": 8,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 923,
     "name": "巴布土撥",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2400,
     "carry": 28,
     "ingredientRate": 0.141,
     "skillRate": 0.039,
-    "mainSkill": "活力全體療癒S",
     "friendship": 22,
     "medalGroup": 4,
     "ingredients": [
@@ -7595,20 +7360,19 @@
         "amounts": [5, 5, 5]
       }
     ],
-    "formKey": "巴布土撥"
+    "formKey": "巴布土撥",
+    "mainSkillId": 8,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 957,
     "name": "小鍛匠",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 4500,
     "carry": 12,
     "ingredientRate": 0.20199999999999999,
     "skillRate": 0.016,
-    "mainSkill": "能量填充M",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7628,20 +7392,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "小鍛匠"
+    "formKey": "小鍛匠",
+    "mainSkillId": 2,
+    "berryId": 18,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 958,
     "name": "巧鍛匠",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 3300,
     "carry": 21,
     "ingredientRate": 0.18600000000000003,
     "skillRate": 0.018000000000000002,
-    "mainSkill": "能量填充M",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -7661,20 +7424,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "巧鍛匠"
+    "formKey": "巧鍛匠",
+    "mainSkillId": 2,
+    "berryId": 18,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 959,
     "name": "巨鍛匠",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 2400,
     "carry": 30,
     "ingredientRate": 0.185,
     "skillRate": 0.02,
-    "mainSkill": "能量填充M",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -7694,20 +7456,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "巨鍛匠"
+    "formKey": "巨鍛匠",
+    "mainSkillId": 2,
+    "berryId": 18,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 974,
     "name": "走鯨",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 5100,
     "carry": 12,
     "ingredientRate": 0.223,
     "skillRate": 0.042,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7727,20 +7488,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "走鯨"
+    "formKey": "走鯨",
+    "mainSkillId": 7,
+    "berryId": 6,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 975,
     "name": "浩大鯨",
-    "specialty": "食材型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 2800,
     "carry": 30,
     "ingredientRate": 0.209,
     "skillRate": 0.042,
-    "mainSkill": "活力填充S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -7760,20 +7520,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "浩大鯨"
+    "formKey": "浩大鯨",
+    "mainSkillId": 7,
+    "berryId": 6,
+    "specialtyId": 2,
+    "sleepTypeId": 0
   },
   {
     "id": 980,
     "name": "土王",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 3500,
     "carry": 25,
     "ingredientRate": 0.20800000000000002,
     "skillRate": 0.055,
-    "mainSkill": "活力填充S",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -7793,20 +7552,19 @@
         "amounts": [9, 9, 9]
       }
     ],
-    "formKey": "土王"
+    "formKey": "土王",
+    "mainSkillId": 7,
+    "berryId": 8,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 7006,
     "name": "六尾（阿羅拉的樣子）",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 5600,
     "carry": 10,
     "ingredientRate": 0.23,
     "skillRate": 0.027999999999999997,
-    "mainSkill": "幫手支援S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7826,20 +7584,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "六尾阿羅拉"
+    "formKey": "六尾阿羅拉",
+    "mainSkillId": 9,
+    "berryId": 6,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 7007,
     "name": "九尾（阿羅拉的樣子）",
-    "specialty": "树果型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 2900,
     "carry": 25,
     "ingredientRate": 0.23199999999999998,
     "skillRate": 0.027999999999999997,
-    "mainSkill": "幫手支援S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -7859,20 +7616,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "九尾阿羅拉"
+    "formKey": "九尾阿羅拉",
+    "mainSkillId": 9,
+    "berryId": 6,
+    "specialtyId": 1,
+    "sleepTypeId": 0
   },
   {
     "id": 7054,
     "name": "烏波（帕底亞的樣子）",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 6400,
     "carry": 9,
     "ingredientRate": 0.209,
     "skillRate": 0.055999999999999994,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -7892,20 +7648,19 @@
         "amounts": [9, 9, 9]
       }
     ],
-    "formKey": "烏波帕底亞"
+    "formKey": "烏波帕底亞",
+    "mainSkillId": 7,
+    "berryId": 8,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 8001,
     "name": "顫弦蠑螈（低調的樣子）",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 3100,
     "carry": 23,
     "ingredientRate": 0.239,
     "skillRate": 0.064,
-    "mainSkill": "負電（料理強化S）",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -7925,20 +7680,19 @@
         "amounts": [2, 2, 2]
       }
     ],
-    "formKey": "顫弦蠑螈低調"
+    "formKey": "顫弦蠑螈低調",
+    "mainSkillId": 25,
+    "berryId": 8,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 9001,
     "name": "皮卡丘（萬聖節）",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2500,
     "carry": 18,
     "ingredientRate": 0.218,
     "skillRate": 0.027999999999999997,
-    "mainSkill": "能量填充S(X~Y)",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -7958,20 +7712,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "皮卡丘萬聖節"
+    "formKey": "皮卡丘萬聖節",
+    "mainSkillId": 5,
+    "berryId": 4,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 9002,
     "name": "皮卡丘（佳節）",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2500,
     "carry": 20,
     "ingredientRate": 0.131,
     "skillRate": 0.042,
-    "mainSkill": "夢之碎片獲取S(X)",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -7991,20 +7744,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "皮卡丘佳節"
+    "formKey": "皮卡丘佳節",
+    "mainSkillId": 3,
+    "berryId": 4,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 9004,
     "name": "伊布（佳節）",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 3100,
     "carry": 20,
     "ingredientRate": 0.156,
     "skillRate": 0.032,
-    "mainSkill": "夢之碎片獲取S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -8024,20 +7776,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "伊布佳節"
+    "formKey": "伊布佳節",
+    "mainSkillId": 3,
+    "berryId": 1,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 9005,
     "name": "伊布（萬聖節）",
-    "specialty": "技能型",
-    "sleepType": "安然入睡",
-    "berry": "柿仔果",
-    "berryType": "一般",
     "interval": 3200,
     "carry": 18,
     "ingredientRate": 0.12,
     "skillRate": 0.046,
-    "mainSkill": "食材獲取S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -8057,20 +7808,19 @@
         "amounts": [9, 9, 9]
       }
     ],
-    "formKey": "伊布萬聖節"
+    "formKey": "伊布萬聖節",
+    "mainSkillId": 10,
+    "berryId": 1,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 9006,
     "name": "海豹球（佳節）",
-    "specialty": "技能型",
-    "sleepType": "深深入眠",
-    "berry": "莓莓果",
-    "berryType": "冰",
     "interval": 3300,
     "carry": 20,
     "ingredientRate": 0.214,
     "skillRate": 0.05,
-    "mainSkill": "料理成功S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -8090,20 +7840,19 @@
         "amounts": [4, 4, 4]
       }
     ],
-    "formKey": "海豹球佳節"
+    "formKey": "海豹球佳節",
+    "mainSkillId": 13,
+    "berryId": 6,
+    "specialtyId": 3,
+    "sleepTypeId": 0
   },
   {
     "id": 9007,
     "name": "皮卡丘（船長）",
-    "specialty": "树果型",
-    "sleepType": "安然入睡",
-    "berry": "萄葡果",
-    "berryType": "电",
     "interval": 2500,
     "carry": 21,
     "ingredientRate": 0.175,
     "skillRate": 0.018000000000000002,
-    "mainSkill": "食材獲取S",
     "friendship": 7,
     "medalGroup": 1,
     "ingredients": [
@@ -8123,20 +7872,19 @@
         "amounts": [3, 3, 3]
       }
     ],
-    "formKey": "皮卡丘船長"
+    "formKey": "皮卡丘船長",
+    "mainSkillId": 10,
+    "berryId": 4,
+    "specialtyId": 1,
+    "sleepTypeId": 1
   },
   {
     "id": 590,
     "name": "哎呀球菇",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 5700,
     "carry": 12,
     "ingredientRate": 0.174,
     "skillRate": 0.035,
-    "mainSkill": "能量填充S(X)",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
@@ -8156,20 +7904,19 @@
         "amounts": [11]
       }
     ],
-    "formKey": "哎呀球菇"
+    "formKey": "哎呀球菇",
+    "mainSkillId": 1,
+    "berryId": 8,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 591,
     "name": "敗露球菇",
-    "specialty": "食材型",
-    "sleepType": "淺淺入夢",
-    "berry": "零余果",
-    "berryType": "毒",
     "interval": 3500,
     "carry": 19,
     "ingredientRate": 0.204,
     "skillRate": 0.047,
-    "mainSkill": "能量填充S(X)",
     "friendship": 12,
     "medalGroup": 2,
     "ingredients": [
@@ -8189,20 +7936,19 @@
         "amounts": [11]
       }
     ],
-    "formKey": "敗露球菇"
+    "formKey": "敗露球菇",
+    "mainSkillId": 1,
+    "berryId": 8,
+    "specialtyId": 2,
+    "sleepTypeId": 4
   },
   {
     "id": 200,
     "name": "夢妖",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 2800,
     "carry": 13,
     "ingredientRate": 0.15,
     "skillRate": 0.047,
-    "mainSkill": "料理強化S",
     "friendship": 16,
     "medalGroup": 3,
     "ingredients": [
@@ -8222,20 +7968,19 @@
         "amounts": [4]
       }
     ],
-    "formKey": "夢妖"
+    "formKey": "夢妖",
+    "mainSkillId": 11,
+    "berryId": 14,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 429,
     "name": "夢妖魔",
-    "specialty": "技能型",
-    "sleepType": "淺淺入夢",
-    "berry": "墨莓果",
-    "berryType": "幽灵",
     "interval": 2400,
     "carry": 17,
     "ingredientRate": 0.142,
     "skillRate": 0.036,
-    "mainSkill": "魔法火焰（料理跃进S）",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
@@ -8255,26 +8000,37 @@
         "amounts": [4]
       }
     ],
-    "formKey": "夢妖魔"
+    "formKey": "夢妖魔",
+    "mainSkillId": 41,
+    "berryId": 14,
+    "specialtyId": 3,
+    "sleepTypeId": 4
   },
   {
     "id": 546,
     "name": "木棉球",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 4600,
     "carry": 10,
     "ingredientRate": 0.2,
     "skillRate": 0.035,
-    "mainSkill": "活力填充S",
     "friendship": 5,
     "medalGroup": 1,
     "ingredients": [
-      { "id": 20, "name": "一口坚果", "amounts": [2, 5, 7] },
-      { "id": 19, "name": "嫩亮酪梨", "amounts": [3, 5] },
-      { "id": 12, "name": "好眠番茄", "amounts": [7] }
+      {
+        "id": 20,
+        "name": "一口坚果",
+        "amounts": [2, 5, 7]
+      },
+      {
+        "id": 19,
+        "name": "嫩亮酪梨",
+        "amounts": [3, 5]
+      },
+      {
+        "id": 12,
+        "name": "好眠番茄",
+        "amounts": [7]
+      }
     ],
     "formKey": "木棉球",
     "availableFrom": "2026-11-16T15:00:00",
@@ -8290,26 +8046,37 @@
     "higherEncounterRateIsland": "cyanex",
     "canGatherIngredientKey": "bite-size-nut",
     "source": "https://www.pokemonsleep.net/zh/news/343537333535313639323832313239393330/",
-    "nationalDex": 546
+    "nationalDex": 546,
+    "mainSkillId": 7,
+    "berryId": 18,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 547,
     "name": "风妖精",
-    "specialty": "食材型",
-    "sleepType": "安然入睡",
-    "berry": "桃桃果",
-    "berryType": "妖精",
     "interval": 2400,
     "carry": 17,
     "ingredientRate": 0.199,
     "skillRate": 0.038,
-    "mainSkill": "活力填充S",
     "friendship": 20,
     "medalGroup": 4,
     "ingredients": [
-      { "id": 20, "name": "一口坚果", "amounts": [2, 5, 7] },
-      { "id": 19, "name": "嫩亮酪梨", "amounts": [3, 5] },
-      { "id": 12, "name": "好眠番茄", "amounts": [7] }
+      {
+        "id": 20,
+        "name": "一口坚果",
+        "amounts": [2, 5, 7]
+      },
+      {
+        "id": 19,
+        "name": "嫩亮酪梨",
+        "amounts": [3, 5]
+      },
+      {
+        "id": 12,
+        "name": "好眠番茄",
+        "amounts": [7]
+      }
     ],
     "formKey": "风妖精",
     "availableFrom": "2026-11-16T15:00:00",
@@ -8325,13 +8092,16 @@
     "higherEncounterRateIsland": "cyanex",
     "canGatherIngredientKey": "bite-size-nut",
     "source": "https://www.pokemonsleep.net/zh/news/343537333535313639323832313239393330/",
-    "nationalDex": 547
+    "nationalDex": 547,
+    "mainSkillId": 7,
+    "berryId": 18,
+    "specialtyId": 2,
+    "sleepTypeId": 1
   },
   {
     "id": 58001,
     "name": "卡蒂狗（洗翠的样子）",
     "source": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
-    "sleepType": "安然入睡",
     "availableFrom": "2026-12-07T15:00:00",
     "incenseAvailableFrom": "2026-12-07T15:00:00",
     "timeBasis": "game-local",
@@ -8344,8 +8114,6 @@
     ],
     "higherEncounterRateIsland": "cyanex",
     "runtimeId": null,
-    "specialty": "技能型",
-    "berry": "文柚果",
     "baseBerryCount": 1,
     "carry": 9,
     "interval": 4400,
@@ -8399,7 +8167,11 @@
         "kind": "raenonx",
         "url": "https://pks.raenonx.cc/zh/pokedex/7045",
         "checkedOn": "2026-12-07",
-        "fields": ["specialty", "baseBerryCount", "ingredients"]
+        "fields": [
+          "specialty",
+          "baseBerryCount",
+          "ingredients"
+        ]
       },
       {
         "kind": "serebii",
@@ -8414,18 +8186,21 @@
         ]
       }
     ],
-    "unknownFields": ["runtimeId"],
+    "unknownFields": [
+      "runtimeId"
+    ],
     "imageSource": "https://www.serebii.net/pokemonsleep/pokemon/58-hisuiangrowlithe.png",
     "imageFile": "pokemon/portrait/58001.webp",
-    "berryType": "岩石",
     "formKey": "卡蒂狗洗翠",
-    "mainSkillId": 42
+    "mainSkillId": 42,
+    "berryId": 13,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 59001,
     "name": "风速狗（洗翠的样子）",
     "source": "https://www.pokemonsleep.net/zh/news/343537393738363838363133333834313937/",
-    "sleepType": "安然入睡",
     "availableFrom": "2026-12-07T15:00:00",
     "timeBasis": "game-local",
     "islands": [
@@ -8437,8 +8212,6 @@
     ],
     "higherEncounterRateIsland": "cyanex",
     "runtimeId": null,
-    "specialty": "技能型",
-    "berry": "文柚果",
     "baseBerryCount": 1,
     "carry": 17,
     "interval": 2600,
@@ -8489,7 +8262,13 @@
         "kind": "raenonx",
         "url": "https://pks.raenonx.cc/zh/pokedex/7046",
         "checkedOn": "2026-12-07",
-        "fields": ["specialty", "baseBerryCount", "ingredients", "ingredientRate", "skillRate"]
+        "fields": [
+          "specialty",
+          "baseBerryCount",
+          "ingredients",
+          "ingredientRate",
+          "skillRate"
+        ]
       },
       {
         "kind": "serebii",
@@ -8504,12 +8283,16 @@
         ]
       }
     ],
-    "unknownFields": ["runtimeId"],
+    "unknownFields": [
+      "runtimeId"
+    ],
     "imageSource": "https://www.serebii.net/pokemonsleep/pokemon/59-hisuianarcanine.png",
     "imageFile": "pokemon/portrait/59001.webp",
-    "berryType": "岩石",
     "formKey": "风速狗洗翠",
-    "mainSkillId": 42
+    "mainSkillId": 42,
+    "berryId": 13,
+    "specialtyId": 3,
+    "sleepTypeId": 1
   },
   {
     "id": 872,
@@ -8518,6 +8301,7 @@
     "status": "partial",
     "nationalDex": 872,
     "runtimeId": null,
+    "incenseAvailableFrom": "2026-12-21T15:00:00",
     "availableFrom": "2026-12-21T15:00:00",
     "timeBasis": "game-local",
     "islands": [
@@ -8531,13 +8315,39 @@
         "kind": "official",
         "url": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
         "checkedOn": "2026-12-09"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/872",
+        "checkedOn": "2026-12-18",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
+      },
+      {
+        "kind": "serebii",
+        "url": "https://www.serebii.net/pokemonsleep/pokemon/snom.shtml",
+        "checkedOn": "2026-12-18",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
       }
     ],
     "imageAvailable": true,
     "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/872.png",
     "imageFile": "pokemon/portrait/872.webp",
-    "berryType": "冰",
-    "sleepType": "淺淺入夢"
+    "berryId": 6,
+    "sleepTypeId": 4,
+    "carry": 8,
+    "friendship": 5,
+    "medalGroup": 1,
+    "raePokedexId": 872
   },
   {
     "id": 873,
@@ -8546,6 +8356,7 @@
     "status": "partial",
     "nationalDex": 873,
     "runtimeId": null,
+    "incenseAvailableFrom": "2026-12-21T15:00:00",
     "availableFrom": "2026-12-21T15:00:00",
     "timeBasis": "game-local",
     "islands": [
@@ -8559,13 +8370,39 @@
         "kind": "official",
         "url": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
         "checkedOn": "2026-12-09"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/873",
+        "checkedOn": "2026-12-18",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
+      },
+      {
+        "kind": "serebii",
+        "url": "https://www.serebii.net/pokemonsleep/pokemon/frosmoth.shtml",
+        "checkedOn": "2026-12-18",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
       }
     ],
     "imageAvailable": true,
     "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/873.png",
     "imageFile": "pokemon/portrait/873.webp",
-    "berryType": "冰",
-    "sleepType": "淺淺入夢"
+    "berryId": 6,
+    "sleepTypeId": 4,
+    "carry": 16,
+    "friendship": 20,
+    "medalGroup": 4,
+    "raePokedexId": 873
   },
   {
     "id": 44701,

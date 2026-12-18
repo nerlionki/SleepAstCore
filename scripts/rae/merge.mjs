@@ -57,27 +57,19 @@ async function patchFor(kind, id, row, data) {
       ? { baseEnergy: data.baseStrength } : null;
   }
   if (kind === 'main-skill') {
+    // Pooled skills share one definition. Never overwrite one variant from a partial fetch.
+    if (row.definitionId != null) return null;
     if (!positive(data.maxLevel) || data.maxLevel !== row.levels?.length) return null;
     const patch = { maxLevel: data.maxLevel };
     const effects = row.model?.effects;
     if (effects?.length !== 2) return patch;
-    const pot = effects.find(effect => effect.op === 'pot')?.amount;
-    const crit = effects.find(effect => effect.op === 'crit')?.amount;
-    if (!pot || !crit || crit.percent !== true || row.columns.length !== 2) return patch;
-    const potColumn = row.columns.indexOf(pot.column);
-    const critColumn = row.columns.indexOf(crit.column);
-    if (potColumn < 0 || critColumn < 0 || potColumn === critColumn) return patch;
-    const capacities = data.effect?.cookingPotExpansion?.byLevel;
-    const rates = data.effect?.cookingCritRate?.byLevel;
-    if (capacities?.length !== data.maxLevel || rates?.length !== data.maxLevel) return patch;
-    const levels = row.levels.map((level, index) => {
-      const capacity = capacities.find(entry => entry.level === index + 1)?.data?.capacity;
-      const rate = rates.find(entry => entry.level === index + 1)?.data?.successRate;
-      if (!nonnegative(capacity) || !Number.isFinite(rate) || rate < 0 || rate > 1) return null;
-      const next = [...level];
-      next[potColumn] = String(capacity);
-      next[critColumn] = `${Number((rate * 100).toFixed(8))}%`;
-      return next;
+    const pot = effects.find(effect => effect.op === 110)?.amount;
+    const crit = effects.find(effect => effect.op === 111)?.amount;
+    if (!pot || !crit || crit.percent !== true || row.parameters.length !== 2) return patch;
+    const potColumn = pot.paramId, critColumn = crit.paramId;
+    if (!row.parameters.some(p => p.id === potColumn && p.kind === 8 && p.unit === 1) ||
+        !row.parameters.some(p => p.id === critColumn && p.kind === 9 && p.unit === 2)) return null;
+      return { ...level, [potColumn]: capacity, [critColumn]: rate };
     });
     if (levels.every(Boolean)) patch.levels = levels;
     return patch;

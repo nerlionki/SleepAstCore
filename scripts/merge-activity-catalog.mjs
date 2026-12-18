@@ -1,8 +1,9 @@
 /**
- * Merge activity-archive + harvested official pages + curated supplements into activities.json.
+ * Merge activity-archive + harvested official pages + curated supplements into a review candidate without replacing the V3 source.
  * Numeric effects prefer official text; RAE/wiki fills gaps with explicit `sources` metadata.
  */
 import fs from 'node:fs/promises'
+import { projectModel } from './model-v3.mjs'
 import path from 'node:path'
 import { validateActivityCatalog } from './activity-model.mjs'
 
@@ -16,6 +17,7 @@ for (const file of await fs.readdir(path.join(root, 'src/data'))) {
     data[file] = JSON.parse(await fs.readFile(path.join(root, 'src/data', file), 'utf8'))
   }
 }
+await projectModel(data)
 
 let supplements = { activities: [] }
 try {
@@ -471,5 +473,5 @@ const merged = {
 }
 
 validateActivityCatalog(merged, data)
-await fs.writeFile(path.join(root, 'src/data/activities.json'), `${JSON.stringify(merged, null, 2)}\n`)
-console.log(`Merged ${merged.activities.length} activities into src/data/activities.json`)
+await fs.writeFile(path.join(root, 'activity-candidate.json'), `${JSON.stringify(merged, null, 2)}\n`)
+console.log(`Merged ${merged.activities.length} activities into activity-candidate.json`)

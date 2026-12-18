@@ -1,0 +1,247 @@
+{
+  "version": 3,
+  "types": {
+    "1": "一般",
+    "2": "火",
+    "3": "水",
+    "4": "电",
+    "5": "草",
+    "6": "冰",
+    "7": "格斗",
+    "8": "毒",
+    "9": "地面",
+    "10": "飞行",
+    "11": "超能",
+    "12": "虫",
+    "13": "岩石",
+    "14": "幽灵",
+    "15": "龙",
+    "16": "恶",
+    "17": "钢",
+    "18": "妖精"
+  },
+  "specialties": {
+    "1": "树果型",
+    "2": "食材型",
+    "3": "技能型",
+    "9": "全部"
+  },
+  "sleepTypes": {
+    "0": "深深入眠",
+    "1": "安然入睡",
+    "4": "淺淺入夢",
+    "99": "没有特征"
+  },
+  "skillFamilies": {
+    "1": "梦之碎片获取S",
+    "2": "食材获取S",
+    "3": "食材精选S"
+  },
+  "modifiers": {
+    "201": "skillRateMultiplier",
+    "202": "skillLevelBonus",
+    "203": "skillStrengthMultiplier",
+    "204": "skillHealingMultiplier",
+    "205": "skillIngredientMultiplier",
+    "206": "skillBerryMultiplier",
+    "207": "skillDreamShardsMultiplier"
+  },
+  "familyMembers": {
+    "1": [
+      3,
+      6,
+      39
+    ],
+    "2": [
+      10,
+      26,
+      27,
+      29
+    ],
+    "3": [
+      23,
+      24,
+      28,
+      33,
+      36,
+      38
+    ]
+  },
+  "skillAliases": {
+    "1": "能量填充S(X)",
+    "2": "能量填充M",
+    "3": "夢之碎片獲取S(X)",
+    "4": "活力療癒S",
+    "5": "能量填充S(X~Y)",
+    "6": "夢之碎片獲取S(X~Y)",
+    "7": "活力填充S",
+    "8": "活力全體療癒S",
+    "9": "幫手支援S",
+    "10": "食材獲取S",
+    "11": "料理強化S",
+    "12": "揮指",
+    "13": "料理成功S",
+    "14": "幫手加速（属性）",
+    "15": "蓄力（能量填充S）",
+    "16": "畫皮（樹果遽增）",
+    "17": "月光（活力填充S）",
+    "18": "變身（技能複製）",
+    "19": "模仿（技能複製）",
+    "20": "樹果遽增",
+    "21": "新月祈禱（活力全體療癒S）",
+    "22": "夢魘（能量填充M）",
+    "23": "超幸運（食材精選S）",
+    "24": "怪力鉗（食材精選S）",
+    "25": "負電（料理強化S）",
+    "26": "正電（食材獲取S）",
+    "27": "正電（食材獲取S）",
+    "28": "食材精選S",
+    "29": "禮物（食材獲取S）",
+    "30": "蹭蹭臉頰（活力療癒S）",
+    "31": "健美（料理輔助S）",
+    "32": "樹果汁（活力全體療癒S）",
+    "33": "食材精選S",
+    "34": "十項全能",
+    "35": "治癒波動（活力療癒S）",
+    "36": "食材精選S",
+    "37": "流星群（樹果遽增）",
+    "38": "食材精選S",
+    "39": "波導彈（夢之碎片獲取S）",
+    "40": "精神擊破（樹果領域）",
+    "41": "魔法火焰（料理跃进S）"
+  },
+  "parameters": [
+    {
+      "id": 1001,
+      "key": "GAME_DAY_RESET_MINUTE",
+      "unit": "minute",
+      "min": 0,
+      "max": 1439,
+      "file": "runtime-parameters",
+      "path": "activities.activityDate.values.p002",
+      "consumers": [
+        "activities.activityDate",
+        "activities.localActivityDate"
+      ],
+      "source": "2.0.9/runtime-parameters/activities.activityDate.values.p002",
+      "since": "3.0.0",
+      "category": "game",
+      "confirmation": "client-baseline"
+    },
+    {
+      "id": 1002,
+      "key": "TEAM_SIZE",
+      "unit": "members",
+      "min": 1,
+      "max": 5,
+      "file": "rule-parameters",
+      "path": "timeline.teamTimeline.teamSize",
+      "consumers": [
+        "timeline.teamTimeline",
+        "stores.roster"
+      ],
+      "source": "2.0.9/rule-parameters/timeline.teamTimeline.teamSize",
+      "since": "3.0.0",
+      "category": "game",
+      "confirmation": "client-baseline"
+    },
+    {
+      "id": 1003,
+      "key": "ENERGY_CAP",
+      "unit": "points",
+      "min": 1,
+      "max": 10000,
+      "file": "skill-tables",
+      "path": "mainSkills.execution.energyCap",
+      "consumers": [
+        "skillEffects.heal"
+      ],
+      "source": "2.0.9/skill-tables/mainSkills.execution.energyCap",
+      "since": "3.0.0",
+      "category": "game",
+      "confirmation": "client-baseline"
+    },
+    {
+      "id": 1004,
+      "key": "MAX_SKILL_RECURSION",
+      "unit": "depth",
+      "min": 1,
+      "max": 100,
+      "file": "skill-tables",
+      "path": "mainSkills.execution.recursionLimit",
+      "consumers": [
+        "skillEffects",
+        "scoreSkills"
+      ],
+      "source": "2.0.9/skill-tables/mainSkills.execution.recursionLimit",
+      "since": "3.0.0",
+      "category": "algorithm",
+      "confirmation": "client-baseline"
+    },
+    {
+      "id": 1005,
+      "key": "DAILY_SLEEP_SCORE_CAP",
+      "unit": "score",
+      "min": 1,
+      "max": 100,
+      "file": "runtime-contracts",
+      "path": "inputRanges.SleepPane.plan_sleepScore.max",
+      "consumers": [
+        "SleepPane",
+        "scoreSimulation.settle"
+      ],
+      "source": "2.0.9/runtime-contracts/inputRanges.SleepPane.plan_sleepScore.max",
+      "since": "3.0.0",
+      "category": "game",
+      "confirmation": "client-baseline"
+    },
+    {
+      "id": 1006,
+      "key": "MAX_RESEARCH_SESSIONS",
+      "unit": "sessions",
+      "min": 1,
+      "max": 2,
+      "file": "rule-parameters",
+      "path": "sleepSimulation.sleepSimulationSteps.maxSessions",
+      "consumers": [
+        "sleepSimulation.sleepSimulationSteps"
+      ],
+      "source": "2.0.9/core/src/calc/sleepSimulation.ts#sleepSimulationSteps",
+      "since": "3.0.0",
+      "category": "game",
+      "confirmation": "client-baseline"
+    },
+    {
+      "id": 1101,
+      "key": "MINUTES_PER_SCORE",
+      "unit": "minutes/point",
+      "min": 0.01,
+      "max": 1440,
+      "file": "rule-parameters",
+      "path": "sleep.sleepMinutes.minutesPerScore",
+      "consumers": [
+        "sleep.sleepMinutes"
+      ],
+      "source": "2.0.9/rule-parameters/sleep.sleepMinutes.minutesPerScore",
+      "since": "3.0.0",
+      "category": "game",
+      "confirmation": "client-baseline"
+    },
+    {
+      "id": 1102,
+      "key": "MINUTES_PER_ENERGY",
+      "unit": "minutes/point",
+      "min": 0.01,
+      "max": 1440,
+      "file": "rule-parameters",
+      "path": "sleep.energyLost.minutesPerEnergy",
+      "consumers": [
+        "sleep.energyLost"
+      ],
+      "source": "2.0.9/rule-parameters/sleep.energyLost.minutesPerEnergy",
+      "since": "3.0.0",
+      "category": "game",
+      "confirmation": "client-baseline"
+    }
+  ]
+}

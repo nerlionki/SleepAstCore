@@ -1,0 +1,105 @@
+[
+  {
+    "eventId": "super-skill-week-vol4-2026",
+    "source": "https://pks.raenonx.cc/zh/event/list/SkillWeek-20261207",
+    "confirmation": "reference",
+    "missions": [
+      {
+        "id": "normal2",
+        "goal": "normal2",
+        "count": 1,
+        "requires": [],
+        "limit": 1,
+        "reward": {
+          "kind": "incense",
+          "targetId": 58001,
+          "quantity": 1
+        }
+      },
+      {
+        "id": "great1",
+        "goal": "great1",
+        "count": 1,
+        "requires": [],
+        "limit": 1,
+        "reward": {
+          "kind": "item",
+          "targetId": 9,
+          "quantity": 5
+        }
+      },
+      {
+        "id": "master1",
+        "goal": "master1",
+        "count": 1,
+        "requires": [],
+        "limit": 1,
+        "reward": {
+          "kind": "item",
+          "targetId": "Candy-58",
+          "quantity": 40
+        }
+      },
+      {
+        "id": "biscuits",
+        "goal": "biscuits",
+        "count": 15,
+        "requires": [],
+        "limit": 1,
+        "reward": {
+          "kind": "shards",
+          "targetId": null,
+          "quantity": 9000
+        }
+      },
+      {
+        "id": "candy",
+        "goal": "candy",
+        "count": 100,
+        "requires": [],
+        "limit": 1,
+        "reward": {
+          "kind": "item",
+          "targetId": 34,
+          "quantity": 1
+        }
+      },
+      {
+        "id": "incense",
+        "goal": "incense",
+        "count": 7,
+        "requires": [],
+        "limit": 1,
+        "reward": {
+          "kind": "item",
+          "targetId": "Candy-58",
+          "quantity": 30
+        }
+      },
+      {
+        "id": "bedtime",
+        "goal": "bedtime",
+        "count": 3,
+        "requires": [],
+        "limit": 1,
+        "reward": {
+          "kind": "shards",
+          "targetId": null,
+          "quantity": 9000
+        }
+      },
+      {
+        "id": "cook",
+        "goal": "cook",
+        "count": 12,
+        "requires": [],
+        "limit": 1,
+        "reward": {
+          "kind": "item",
+          "targetId": 12,
+          "quantity": 5
+        }
+      }
+    ]
+  }
+]

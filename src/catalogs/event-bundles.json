@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "checkedOn": "2026-11-18",
   "sourceNotes": "官方公告优先。RAE 页面本次未能读取，未标记为交叉核验。销售时间按玩家本地时间；展示到关联活动结束日结束。",
+  "bundleDefinitions": {
+    "good-sleep-day": {
+      "price": {
+        "amount": 1500,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 9
+        },
+        {
+          "name": "幸运薰香",
+          "itemId": 2,
+          "quantity": 2
+        },
+        {
+          "name": "成长薰香",
+          "itemId": 3,
+          "quantity": 2
+        },
+        {
+          "name": "专注薰香",
+          "itemId": 1,
+          "quantity": 2
+        }
+      ]
+    },
+    "new-moon-day": {
+      "price": {
+        "amount": 1200,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "高级沙布蕾",
+          "itemId": 94,
+          "quantity": 1
+        },
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 3
+        },
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 10
+        },
+        {
+          "name": "友好薰香",
+          "itemId": 34,
+          "quantity": 3
+        }
+      ]
+    }
+  },
   "bundles": [
     {
       "eventName": "万圣节2026：糖果倍增研究",
@@ -323,33 +383,7 @@
       "eventEndsOn": "2026-11-11",
       "saleStartsAt": "2026-11-07T04:00:00",
       "saleEndsAt": "2026-11-12T03:59:00",
-      "price": {
-        "amount": 1200,
-        "unit": "钻石"
-      },
-      "purchaseLimit": 1,
-      "items": [
-        {
-          "name": "高级沙布蕾",
-          "itemId": 94,
-          "quantity": 1
-        },
-        {
-          "name": "超级沙布蕾",
-          "itemId": 10,
-          "quantity": 3
-        },
-        {
-          "name": "宝可沙布蕾",
-          "itemId": 9,
-          "quantity": 10
-        },
-        {
-          "name": "友好薰香",
-          "itemId": 34,
-          "quantity": 3
-        }
-      ],
+      "bundleRef": "new-moon-day",
       "sources": [
         {
           "kind": "official",
@@ -543,33 +577,7 @@
       "eventEndsOn": "2026-11-26",
       "saleStartsAt": "2026-11-22T04:00:00",
       "saleEndsAt": "2026-11-27T03:59:00",
-      "price": {
-        "amount": 1500,
-        "unit": "钻石"
-      },
-      "purchaseLimit": 1,
-      "items": [
-        {
-          "name": "超级沙布蕾",
-          "itemId": 10,
-          "quantity": 9
-        },
-        {
-          "name": "幸运薰香",
-          "itemId": 2,
-          "quantity": 2
-        },
-        {
-          "name": "成长薰香",
-          "itemId": 3,
-          "quantity": 2
-        },
-        {
-          "name": "专注薰香",
-          "itemId": 1,
-          "quantity": 2
-        }
-      ],
+      "bundleRef": "good-sleep-day",
       "sources": [
         {
           "kind": "official",
@@ -720,33 +728,7 @@
       "eventEndsOn": "2026-12-11",
       "saleStartsAt": "2026-12-07T04:00:00",
       "saleEndsAt": "2026-12-12T03:59:00",
-      "price": {
-        "amount": 1200,
-        "unit": "钻石"
-      },
-      "purchaseLimit": 1,
-      "items": [
-        {
-          "name": "高级沙布蕾",
-          "itemId": 94,
-          "quantity": 1
-        },
-        {
-          "name": "超级沙布蕾",
-          "itemId": 10,
-          "quantity": 3
-        },
-        {
-          "name": "宝可沙布蕾",
-          "itemId": 9,
-          "quantity": 10
-        },
-        {
-          "name": "友好薰香",
-          "itemId": 34,
-          "quantity": 3
-        }
-      ],
+      "bundleRef": "new-moon-day",
       "sources": [
         {
           "kind": "official",

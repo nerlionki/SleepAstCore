@@ -1,3 +1,4 @@
+import { missionCatalog } from './model-v3.mjs'
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { createHash } from 'node:crypto'
@@ -5,7 +6,7 @@ import { installOcrNameCatalog } from './ocr-names.mjs'
 import { validateActivityResource } from './validate-activities.mjs'
 import { validateActivityCatalog } from './activity-model.mjs'
 import { installProductionRankings } from './production-rankings.mjs'
-import { buildEventBundles, bundleItemCatalog, validateBundleArtwork } from './event-bundles.mjs'
+import { buildEventBundles, bundleItemCatalog, resolveEventBundleReferences, validateBundleArtwork } from './event-bundles.mjs'
 import { validateI18n } from './i18n.mjs'
 import { validateActivityArchive } from './activity-archive.mjs'
 import { validateShinyStacking } from './shiny-stacking.mjs'
@@ -14,12 +15,15 @@ import { validateSleepLottery } from './validate-sleep-lottery.mjs'
 import { validateIdImages } from './id-images.mjs'
 import { UNIFIED_CATALOG_CAPABILITY, validatePokemonCatalog } from './catalog-model.mjs'
 import { installItemCatalog, itemImageAliases } from './item-catalog.mjs'
+import { skillParameters } from './skill-v3.mjs'
+import { revisions } from './resource-revisions.mjs'
+import { projectModel, statistics, catalog } from './model-v3.mjs'
 const root = path.resolve(import.meta.dirname, '..')
 const pkg = JSON.parse(await fs.readFile(path.join(root, 'package.json'), 'utf8'))
 const version = (process.env.RESOURCE_VERSION || pkg.version).replace(/^v/, '')
 if (!/^\d+\.\d+\.\d+(?:\.\d+)?$/.test(version)) throw new Error('Resource version must be a numeric release version')
-const api = process.env.RESOURCE_API_VERSION || '1'
-if (!['1', '2'].includes(api)) throw new Error('Invalid resource API version')
+const api = process.env.RESOURCE_API_VERSION || '3'
+if (!['1', '2', '3'].includes(api)) throw new Error('Invalid resource API version')
 const context = process.env.RESOURCE_CONTEXT || 'prod'
 if (!['prod', 'test'].includes(context)) throw new Error('RESOURCE_CONTEXT must be prod or test')
 const directory = `${context}/resources/v${api}/releases/${version}`
@@ -31,6 +35,10 @@ const data = {}
 for (const file of (await fs.readdir(path.join(root, 'src/data'))).filter(file => file.endsWith('.json')).sort()) {
   data[file] = JSON.parse(await fs.readFile(path.join(root, 'src/data', file), 'utf8'))
 }
+const styles = data['sleep-styles.json']
+const sourceActivities = data['activities.json']
+const sourceSkills = data['skill-tables.json'].modules.mainSkills.MAIN_SKILLS
+await projectModel(data, api)
 const pokemonCatalog = data['pokedex.json']
 const mainSkills = data['skill-tables.json'].modules.mainSkills
 if (api === '1') {
@@ -50,8 +58,9 @@ if (api === '1') {
 if (Object.keys(data).length !== 43) throw new Error('Changing the data file set requires updating the client contract')
 const bundleItems = bundleItemCatalog(data)
 const bundleTextPairs = data['compatibility-maps.json'].modules.text.PAIR
-data['meta.json'].eventBundles = buildEventBundles(JSON.parse(await fs.readFile(path.join(root, 'src/catalogs/event-bundles.json'), 'utf8')), bundleItems, bundleTextPairs)
-if (api === '2') {
+const { bundleDefinitions, ...eventBundles } = JSON.parse(await fs.readFile(path.join(root, 'src/catalogs/event-bundles.json'), 'utf8'))
+data['meta.json'].eventBundles = buildEventBundles(resolveEventBundleReferences(eventBundles, bundleDefinitions), bundleItems, bundleTextPairs)
+if (api !== '1') {
   const berryIds = new Map(data['berries.json'].map(row => [row.name, row.id]))
   for (const row of data['pokedex.json']) {
     if (!row.berry) continue
@@ -70,7 +79,7 @@ if (api === '2') {
     data
   )
   const archivedBundles = JSON.parse(await fs.readFile(path.join(root, 'src/catalogs/archived-event-bundles.json'), 'utf8'))
-  data['meta.json'].archivedEventBundles = buildEventBundles(archivedBundles, bundleItems, bundleTextPairs, true)
+  data['meta.json'].archivedEventBundles = buildEventBundles(resolveEventBundleReferences(archivedBundles, bundleDefinitions), bundleItems, bundleTextPairs, true)
   const eventIds = new Set([...data['activities.json'].activities, ...archive.events].map(event => event.id))
   if (archivedBundles.bundles.some(bundle => !eventIds.has(bundle.eventId))) throw Error('Archived bundle refers to an unknown activity')
 }
@@ -91,11 +100,29 @@ else {
 }
 installOcrNameCatalog(data)
 validateSkillResources(data, api === '1' ? 1 : 2)
-const requiredCapabilities = api === '2' ? [...data['activities.json'].requiredCapabilities, UNIFIED_CATALOG_CAPABILITY] : []
+const requiredCapabilities = api !== '1' ? [...data['activities.json'].requiredCapabilities, UNIFIED_CATALOG_CAPABILITY] : []
 validatePokemonCatalog(data, requiredCapabilities)
-if (api === '2') validateSleepLottery(data)
+if (api !== '1') validateSleepLottery(data)
 await fs.rm(path.join(dist, context, 'resources', `v${api}`), { recursive: true, force: true })
 await fs.mkdir(path.join(dist, directory), { recursive: true })
+console.log('Projected resource statistics', statistics(data))
+if (api === '3') {
+  const reg = await catalog('model-v3')
+  data['meta.json'].statistics = statistics(data)
+  data['sleep-styles.json'] = styles
+  const execution = {
+    missions: await missionCatalog(data),
+    version: 3, types: reg.types, sleepTypes: reg.sleepTypes, specialties: reg.specialties,
+    modifiers: reg.modifiers, parameters: reg.parameters,
+    skillParameters: skillParameters(sourceSkills, mainSkills.MAIN_SKILLS),
+    ruleIds: Object.fromEntries(sourceActivities.activities.map(event => [
+      event.id, [event, ...event.phases ?? []].map(phase => phase.rules.map(rule => rule.id)),
+    ])),
+    candyKinds: Object.fromEntries(sourceActivities.activities.filter(e => e.candyBoost).map(e => [e.id,e.candyBoost.kind])),
+  }
+  data['meta.json'].modelV3 = { ...execution, revisions: revisions(data, execution) }
+  requiredCapabilities.push('catalog-ids-v3')
+}
 const payload = JSON.stringify(data)
 await fs.writeFile(path.join(dist, directory, 'data.json'), payload)
 const assets = {}
@@ -142,15 +169,15 @@ for (const [alias, source] of itemImageAliases(data)) {
 validateIdImages(data, assets)
 const announcedPokemon = data['meta.json'].announcedContent?.pokemon ?? []
 validateBundleArtwork(data['meta.json'].eventBundles, pokemonCatalog, assets, bundleItems, announcedPokemon)
-if (api === '2') validateBundleArtwork(data['meta.json'].archivedEventBundles, data['pokedex.json'], assets, [], announcedPokemon)
-if (api === '2') for (const rows of Object.values(data['meta.json'].announcedContent ?? {})) {
+if (api !== '1') validateBundleArtwork(data['meta.json'].archivedEventBundles, data['pokedex.json'], assets, [], announcedPokemon)
+if (api !== '1') for (const rows of Object.values(data['meta.json'].announcedContent ?? {})) {
   if (!Array.isArray(rows)) continue
   for (const row of rows) if (row?.imageFile && !assets['images/' + row.imageFile]) throw new Error('Missing announced image: ' + row.imageFile)
 }
 const manifest = {
   schemaVersion: 1, contract: `sleepast-data-v${api}`, clientMajor: 2, version,
   data: { path: `/${directory}/data.json`, bytes: Buffer.byteLength(payload), sha256: sha256(payload) },
-  ...(api === '2' ? { activityModelVersion: 2, requiredCapabilities, mainSkillModelVersion: mainSkills.execution.schemaVersion } : {}),
+  ...(api !== '1' ? { activityModelVersion: 2, requiredCapabilities, mainSkillModelVersion: mainSkills.execution.schemaVersion } : {}),
   files: Object.keys(data), assets,
 }
 await fs.writeFile(path.join(dist, context, `resources/v${api}/manifest.json`), JSON.stringify(manifest))

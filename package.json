@@ -1,16 +1,19 @@
 {
   "name": "sleepast-core-resources",
-  "version": "2.0.40",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "engines": {
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "verify": "node scripts/verify.mjs",
+    "build": "node scripts/resource-v3.mjs build",
+    "verify": "node scripts/resource-v3.mjs verify",
+    "build:v3": "node scripts/resource-v3.mjs build",
+    "verify:v3": "node scripts/resource-v3.mjs verify",
     "build:v2": "node scripts/resource-v2.mjs build",
     "verify:v2": "node scripts/resource-v2.mjs verify",
+    "audit:v3": "node scripts/audit-v3.mjs",
     "verify:activities": "node scripts/validate-activity-coverage.mjs"
   }
 }
