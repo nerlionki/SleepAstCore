@@ -8531,13 +8531,40 @@
         "kind": "official",
         "url": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
         "checkedOn": "2026-12-09"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/872",
+        "checkedOn": "2026-12-18",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
+      },
+      {
+        "kind": "serebii",
+        "url": "https://www.serebii.net/pokemonsleep/pokemon/snom.shtml",
+        "checkedOn": "2026-12-18",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
       }
     ],
     "imageAvailable": true,
-    "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/872.png",
+    "imageSource": "https://cdn.raenonx.cc/api/content/pks?src=/images/pokemon/portrait/872.png",
     "imageFile": "pokemon/portrait/872.webp",
     "berryType": "冰",
-    "sleepType": "淺淺入夢"
+    "sleepType": "淺淺入夢",
+    "incenseAvailableFrom": "2026-12-21T15:00:00",
+    "carry": 8,
+    "friendship": 5,
+    "medalGroup": 1,
+    "raePokedexId": 872
   },
   {
     "id": 873,
@@ -8559,13 +8586,40 @@
         "kind": "official",
         "url": "https://www.pokemonsleep.net/zh/news/343730373637353530353537333233323638/",
         "checkedOn": "2026-12-09"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/873",
+        "checkedOn": "2026-12-18",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
+      },
+      {
+        "kind": "serebii",
+        "url": "https://www.serebii.net/pokemonsleep/pokemon/frosmoth.shtml",
+        "checkedOn": "2026-12-18",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "evolution"
+        ]
       }
     ],
     "imageAvailable": true,
-    "imageSource": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/873.png",
+    "imageSource": "https://cdn.raenonx.cc/api/content/pks?src=/images/pokemon/portrait/873.png",
     "imageFile": "pokemon/portrait/873.webp",
     "berryType": "冰",
-    "sleepType": "淺淺入夢"
+    "sleepType": "淺淺入夢",
+    "incenseAvailableFrom": "2026-12-21T15:00:00",
+    "carry": 16,
+    "friendship": 20,
+    "medalGroup": 4,
+    "raePokedexId": 873
   },
   {
     "id": 44701,
@@ -8588,7 +8642,9 @@
         "checkedOn": "2026-12-09"
       }
     ],
-    "imageAvailable": false,
+    "imageAvailable": true,
+    "imageSource": "https://cdn.raenonx.cc/api/content/pks?src=/images/pokemon/portrait/9009.png",
+    "imageFile": "pokemon/portrait/44701.webp",
     "incenseAvailableFrom": "2026-12-21T15:00:00"
   }
 ]

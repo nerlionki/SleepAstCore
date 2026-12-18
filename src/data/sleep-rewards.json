@@ -7718,5 +7718,69 @@
     "researchExp": 15163,
     "shards": 21646,
     "candy": 14
+  },
+  {
+    "id": 970,
+    "pokeId": 872,
+    "stars": 1,
+    "researchExp": 93,
+    "shards": 148,
+    "candy": 4
+  },
+  {
+    "id": 971,
+    "pokeId": 872,
+    "stars": 2,
+    "researchExp": 526,
+    "shards": 835,
+    "candy": 6
+  },
+  {
+    "id": 972,
+    "pokeId": 872,
+    "stars": 3,
+    "researchExp": 2652,
+    "shards": 4213,
+    "candy": 9
+  },
+  {
+    "id": 973,
+    "pokeId": 872,
+    "stars": 4,
+    "researchExp": 3840,
+    "shards": 6101,
+    "candy": 10
+  },
+  {
+    "id": 974,
+    "pokeId": 873,
+    "stars": 1,
+    "researchExp": 1251,
+    "shards": 1959,
+    "candy": 8
+  },
+  {
+    "id": 975,
+    "pokeId": 873,
+    "stars": 2,
+    "researchExp": 3947,
+    "shards": 6180,
+    "candy": 10
+  },
+  {
+    "id": 976,
+    "pokeId": 873,
+    "stars": 3,
+    "researchExp": 11419,
+    "shards": 17878,
+    "candy": 13
+  },
+  {
+    "id": 977,
+    "pokeId": 873,
+    "stars": 4,
+    "researchExp": 14540,
+    "shards": 22763,
+    "candy": 14
   }
 ]
