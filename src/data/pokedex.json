@@ -8298,7 +8298,6 @@
     "id": 872,
     "name": "雪吞虫",
     "formKey": "雪吞虫",
-    "status": "partial",
     "nationalDex": 872,
     "runtimeId": null,
     "incenseAvailableFrom": "2026-12-21T15:00:00",
@@ -8362,6 +8361,16 @@
           "ingredients"
         ],
         "note": "RAE serverSideData，部署 0cdbd9a。产出样本为 0，食材率和技能触发率仍待确认。"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/872",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "ingredientRate",
+          "skillRate"
+        ],
+        "note": "RAE pokemonProducingParams，2026-12-21 12:10（UTC+8）核验，已定型（settled），样本 11。食材率 15.4%，技能触发率 4.6%。"
       }
     ],
     "imageAvailable": true,
@@ -8377,6 +8386,8 @@
     "mainSkillId": 8,
     "interval": 5800,
     "baseBerryCount": 1,
+    "ingredientRate": 0.154,
+    "skillRate": 0.046,
     "ingredients": [
       {
         "id": 17,
@@ -8408,7 +8419,6 @@
     "id": 873,
     "name": "雪绒蛾",
     "formKey": "雪绒蛾",
-    "status": "partial",
     "nationalDex": 873,
     "runtimeId": null,
     "incenseAvailableFrom": "2026-12-21T15:00:00",
@@ -8460,6 +8470,16 @@
           "ingredients"
         ],
         "note": "RAE serverSideData，部署 0cdbd9a。产出样本为 0，食材率和技能触发率仍待确认。"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/873",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "ingredientRate",
+          "skillRate"
+        ],
+        "note": "RAE pokemonProducingParams，2026-12-21 12:10（UTC+8）核验，已定型（settled），样本 10。食材率 17.6%，技能触发率 5.1%。"
       }
     ],
     "imageAvailable": true,
@@ -8475,6 +8495,8 @@
     "specialtyId": 3,
     "interval": 3100,
     "baseBerryCount": 1,
+    "ingredientRate": 0.176,
+    "skillRate": 0.051,
     "ingredients": [
       {
         "id": 17,
@@ -8506,7 +8528,6 @@
     "id": 44701,
     "name": "利欧路（佳节）",
     "formKey": "利欧路（佳节）",
-    "status": "partial",
     "nationalDex": 447,
     "runtimeId": null,
     "availableFrom": "2026-12-21T15:00:00",
@@ -8570,6 +8591,16 @@
           "ingredients"
         ],
         "note": "RAE serverSideData，部署 0cdbd9a。产出样本为 0，食材率和技能触发率仍待确认。"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/9009",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "ingredientRate",
+          "skillRate"
+        ],
+        "note": "RAE pokemonProducingParams，2026-12-21 12:10（UTC+8）核验，已定型（settled），样本 10。食材率 25.8%，技能触发率 4.5%。"
       }
     ],
     "imageAvailable": true,
@@ -8586,6 +8617,8 @@
     "mainSkillId": 42,
     "interval": 2900,
     "baseBerryCount": 1,
+    "ingredientRate": 0.258,
+    "skillRate": 0.045,
     "ingredients": [
       {
         "id": 20,
