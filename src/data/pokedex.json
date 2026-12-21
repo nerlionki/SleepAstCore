@@ -8337,6 +8337,18 @@
           "medalGroup",
           "evolution"
         ]
+      },
+      {
+        "kind": "user-screenshot",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "specialtyId",
+          "mainSkillId",
+          "interval",
+          "baseBerryCount",
+          "ingredients"
+        ],
+        "note": "用户提供的游戏内截图，2026-12-21。Lv.14 胆小，显示间隔 6072 秒。已解锁副技能为技能等级提升M，帮忙速度S在50级解锁。计算 floor(5800 × (501−14)/500 × 1.075) = 6072。个体食材为醒脑咖啡豆×1、一口坚果×3、一口坚果×5，其他食材组合待核验。"
       }
     ],
     "imageAvailable": true,
@@ -8347,7 +8359,28 @@
     "carry": 8,
     "friendship": 5,
     "medalGroup": 1,
-    "raePokedexId": 872
+    "raePokedexId": 872,
+    "specialtyId": 3,
+    "mainSkillId": 8,
+    "interval": 5800,
+    "baseBerryCount": 1,
+    "ingredients": [
+      {
+        "id": 17,
+        "name": "醒脑咖啡豆",
+        "amounts": [
+          1
+        ]
+      },
+      {
+        "id": 20,
+        "name": "一口坚果",
+        "amounts": [
+          3,
+          5
+        ]
+      }
+    ]
   },
   {
     "id": 873,
@@ -8423,11 +8456,67 @@
         "kind": "official",
         "url": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
         "checkedOn": "2026-12-09"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/9009",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "berryId",
+          "sleepTypeId",
+          "raePokedexId"
+        ]
+      },
+      {
+        "kind": "serebii",
+        "url": "https://www.serebii.net/pokemonsleep/pokemon/riolu.shtml",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "carry",
+          "friendship",
+          "medalGroup",
+          "berryId"
+        ]
+      },
+      {
+        "kind": "user-screenshot",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "specialtyId",
+          "mainSkillId",
+          "interval",
+          "baseBerryCount",
+          "ingredients"
+        ],
+        "note": "用户提供的游戏内截图，2026-12-21。Lv.14 天真，显示间隔 2824 秒。已解锁副技能为持有上限提升S，无帮忙速度补正。计算 floor(2900 × (501−14)/500) = 2824。个体食材为一口坚果×1、一口坚果×2、特选蛋×4。60级可出现特选蛋，尚未确认其在完整物种食材表的位置。"
       }
     ],
     "imageAvailable": true,
     "imageSource": "https://cdn.raenonx.cc/api/content/pks?src=/images/pokemon/portrait/9009.png",
     "imageFile": "pokemon/portrait/44701.webp",
-    "incenseAvailableFrom": "2026-12-21T15:00:00"
+    "incenseAvailableFrom": "2026-12-21T15:00:00",
+    "carry": 18,
+    "friendship": 5,
+    "medalGroup": 1,
+    "berryId": 7,
+    "sleepTypeId": 0,
+    "raePokedexId": 9009,
+    "specialtyId": 3,
+    "mainSkillId": 42,
+    "interval": 2900,
+    "baseBerryCount": 1,
+    "ingredients": [
+      {
+        "id": 20,
+        "name": "一口坚果",
+        "amounts": [
+          1,
+          2
+        ]
+      }
+    ]
   }
 ]

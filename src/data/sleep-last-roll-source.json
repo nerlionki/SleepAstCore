@@ -48,7 +48,8 @@
     963,
     965,
     964,
-    966, 967, 968, 969
+    966, 967, 968, 969,
+    970, 971, 972, 973, 974, 975, 976, 977, 10012, 10013
   ],
   "verifiedAmendments": [
     {
@@ -108,6 +109,25 @@
         967,
         968,
         969
+      ]
+    },
+    {
+      "verifiedAt": "2026-12-21",
+      "source": "https://pks.raenonx.cc/zh/sleepdex/lookup",
+      "sourceControl": "sleepStyleFlaggedBaseDataMap flags.isLeaderExclusion",
+      "deployment": "0cdbd9a-2026-12-20T15-19-14-08-00",
+      "basis": "RAE marks Snom and Frosmoth 1–4 stars and Holiday Riolu 1–2 stars as restricted leader exclusions. These flags do not add map encounters.",
+      "excludedInternalIds": [
+        970,
+        971,
+        972,
+        973,
+        974,
+        975,
+        976,
+        977,
+        10012,
+        10013
       ]
     }
   ],

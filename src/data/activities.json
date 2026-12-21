@@ -12444,7 +12444,7 @@
           "domains": [
             "research"
           ],
-          "description": "12月21日15:00（游戏当地时间）开放。雪吞虫、雪绒蛾和佳节利欧路的睡姿及研究数值尚未确认。",
+          "description": "12月21日15:00（游戏当地时间）开放。雪吞虫和雪绒蛾的睡姿奖励已收录，雪绒蛾4星DPR待确认。佳节利欧路的睡姿和奖励已核实，RAE 标为活动特例并关联薰香，活动入池解锁等级待确认。",
           "source": "https://www.pokemonsleep.net/zh/news/343734363633303739323932393630373731/",
           "islands": [
             "greengrass",
@@ -12457,6 +12457,40 @@
               873,
               44701
             ],
+            "holidayRioluResearchReference": {
+              "source": "https://pks.raenonx.cc/zh/pokedex/9009",
+              "checkedOn": "2026-12-21",
+              "pokemonId": 44701,
+              "unlockRank": null,
+              "styles": [
+                {
+                  "raeStyleId": 10012,
+                  "stars": 1,
+                  "spoId": 5,
+                  "greengrass": {
+                    "dpr": 760000,
+                    "settled": true
+                  },
+                  "greenex": {
+                    "dpr": 7334000,
+                    "settled": false
+                  }
+                },
+                {
+                  "raeStyleId": 10013,
+                  "stars": 2,
+                  "spoId": 23,
+                  "greengrass": {
+                    "dpr": 7144000,
+                    "settled": true
+                  },
+                  "greenex": {
+                    "dpr": 31578000,
+                    "settled": false
+                  }
+                }
+              ]
+            },
             "officialArtwork": "https://view.sleep.pokemon.co.jp/news/image/343730373637353530353537333233323638/NewPokemon_Holiday2026.png"
           }
         },

@@ -7782,5 +7782,21 @@
     "researchExp": 14540,
     "shards": 22763,
     "candy": 14
+  },
+  {
+    "id": 10012,
+    "pokeId": 44701,
+    "stars": 1,
+    "researchExp": 27,
+    "shards": 75,
+    "candy": 4
+  },
+  {
+    "id": 10013,
+    "pokeId": 44701,
+    "stars": 2,
+    "researchExp": 248,
+    "shards": 735,
+    "candy": 6
   }
 ]
