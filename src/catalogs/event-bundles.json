@@ -923,33 +923,7 @@
       "eventEndsOn": "2026-12-26",
       "saleStartsAt": "2026-12-22T04:00:00",
       "saleEndsAt": "2026-12-27T03:59:00",
-      "price": {
-        "amount": 1500,
-        "unit": "钻石"
-      },
-      "purchaseLimit": 1,
-      "items": [
-        {
-          "name": "超级沙布蕾",
-          "itemId": 10,
-          "quantity": 9
-        },
-        {
-          "name": "幸运薰香",
-          "itemId": 2,
-          "quantity": 2
-        },
-        {
-          "name": "成长薰香",
-          "itemId": 3,
-          "quantity": 2
-        },
-        {
-          "name": "专注薰香",
-          "itemId": 1,
-          "quantity": 2
-        }
-      ],
+      "bundleRef": "good-sleep-day",
       "sources": [
         {
           "kind": "official",
@@ -1137,6 +1111,346 @@
         {
           "kind": "official",
           "url": "https://www.pokemonsleep.net/zh/news/343732313330383932333739313933333438/"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-pack-s-vol1",
+      "name": "新年2027欢庆包S vol.1",
+      "eventId": "new-year-2027",
+      "eventName": "新年2027",
+      "announcedOn": "2026-12-21",
+      "eventEndsOn": "2027-01-11",
+      "saleStartsAt": "2026-12-27T04:00:00",
+      "saleEndsAt": "2027-01-13T03:59:00",
+      "price": {
+        "amount": 600,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 3,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 1
+        },
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 5
+        },
+        {
+          "name": "成长薰香",
+          "itemId": 3,
+          "quantity": 1
+        },
+        {
+          "name": "万能糖果S",
+          "itemId": 12,
+          "quantity": 7
+        },
+        {
+          "name": "梦之块S",
+          "itemId": 18,
+          "quantity": 7
+        }
+      ],
+      "sources": [
+        {
+          "kind": "rae",
+          "url": "https://pks.raenonx.cc/zh/event/pack",
+          "note": "checkedOn 2026-12-21：RAE 活动礼包页「即將販售」；官方尚未发布礼包公告。RAE 展示时间减 8 小时换算为游戏当地时间。"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-pack-m-vol1",
+      "name": "新年2027欢庆包M vol.1",
+      "eventId": "new-year-2027",
+      "eventName": "新年2027",
+      "announcedOn": "2026-12-21",
+      "eventEndsOn": "2027-01-11",
+      "saleStartsAt": "2026-12-27T04:00:00",
+      "saleEndsAt": "2027-01-13T03:59:00",
+      "price": {
+        "amount": 2000,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 12
+        },
+        {
+          "name": "主技能种子",
+          "itemId": 32,
+          "quantity": 1
+        },
+        {
+          "name": "壶壶的薰香",
+          "pokemonItemId": "Incense-213",
+          "quantity": 1
+        },
+        {
+          "name": "嗡蝠的薰香",
+          "pokemonItemId": "Incense-714",
+          "quantity": 1
+        },
+        {
+          "name": "萌虻的薰香",
+          "pokemonItemId": "Incense-742",
+          "quantity": 1
+        },
+        {
+          "name": "万能糖果M",
+          "itemId": 13,
+          "quantity": 1
+        }
+      ],
+      "sources": [
+        {
+          "kind": "rae",
+          "url": "https://pks.raenonx.cc/zh/event/pack",
+          "note": "checkedOn 2026-12-21：RAE 活动礼包页「即將販售」；官方尚未发布礼包公告。RAE 展示时间减 8 小时换算为游戏当地时间。"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-pack-l-vol1",
+      "name": "新年2027欢庆包L vol.1",
+      "eventId": "new-year-2027",
+      "eventName": "新年2027",
+      "announcedOn": "2026-12-21",
+      "eventEndsOn": "2027-01-11",
+      "saleStartsAt": "2026-12-27T04:00:00",
+      "saleEndsAt": "2027-01-13T03:59:00",
+      "price": {
+        "amount": 5000,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "高级沙布蕾",
+          "itemId": 94,
+          "quantity": 8
+        },
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 25
+        },
+        {
+          "name": "主技能种子",
+          "itemId": 32,
+          "quantity": 1
+        },
+        {
+          "name": "副技能种子",
+          "itemId": 33,
+          "quantity": 1
+        },
+        {
+          "name": "穿山鼠的薰香",
+          "pokemonItemId": "Incense-27",
+          "quantity": 1
+        },
+        {
+          "name": "宝宝暴龙的薰香",
+          "pokemonItemId": "Incense-696",
+          "quantity": 1
+        },
+        {
+          "name": "老翁龙的薰香",
+          "pokemonItemId": "Incense-780",
+          "quantity": 1
+        }
+      ],
+      "sources": [
+        {
+          "kind": "rae",
+          "url": "https://pks.raenonx.cc/zh/event/pack",
+          "note": "checkedOn 2026-12-21：RAE 活动礼包页「即將販售」；官方尚未发布礼包公告。RAE 展示时间减 8 小时换算为游戏当地时间。"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-pack-s-vol2",
+      "name": "新年2027欢庆包S vol.2",
+      "eventId": "new-year-2027",
+      "eventName": "新年2027",
+      "announcedOn": "2026-12-21",
+      "eventEndsOn": "2027-01-11",
+      "saleStartsAt": "2027-01-04T04:00:00",
+      "saleEndsAt": "2027-01-13T03:59:00",
+      "price": {
+        "amount": 250,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 5
+        },
+        {
+          "name": "卡蒂狗（洗翠的样子）的薰香",
+          "quantity": 1,
+          "pokemonIncense": {
+            "pokemonId": 58001,
+            "typeId": 13
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "rae",
+          "url": "https://pks.raenonx.cc/zh/event/pack",
+          "note": "checkedOn 2026-12-21：RAE 活动礼包页「即將販售」；官方尚未发布礼包公告。RAE 展示时间减 8 小时换算为游戏当地时间。"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-pack-m-vol2",
+      "name": "新年2027欢庆包M vol.2",
+      "eventId": "new-year-2027",
+      "eventName": "新年2027",
+      "announcedOn": "2026-12-21",
+      "eventEndsOn": "2027-01-11",
+      "saleStartsAt": "2027-01-04T04:00:00",
+      "saleEndsAt": "2027-01-13T03:59:00",
+      "price": {
+        "amount": 1200,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 6
+        },
+        {
+          "name": "宝可沙布蕾",
+          "itemId": 9,
+          "quantity": 4
+        },
+        {
+          "name": "草苗龟的薰香",
+          "pokemonItemId": "Incense-387",
+          "quantity": 1
+        },
+        {
+          "name": "小火焰猴的薰香",
+          "pokemonItemId": "Incense-390",
+          "quantity": 1
+        },
+        {
+          "name": "波加曼的薰香",
+          "pokemonItemId": "Incense-393",
+          "quantity": 1
+        },
+        {
+          "name": "哎呀球菇的薰香",
+          "pokemonItemId": "Incense-590",
+          "quantity": 1
+        },
+        {
+          "name": "万能糖果M",
+          "itemId": 13,
+          "quantity": 1
+        }
+      ],
+      "sources": [
+        {
+          "kind": "rae",
+          "url": "https://pks.raenonx.cc/zh/event/pack",
+          "note": "checkedOn 2026-12-21：RAE 活动礼包页「即將販售」；官方尚未发布礼包公告。RAE 展示时间减 8 小时换算为游戏当地时间。"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-pack-l-vol2",
+      "name": "新年2027欢庆包L vol.2",
+      "eventId": "new-year-2027",
+      "eventName": "新年2027",
+      "announcedOn": "2026-12-21",
+      "eventEndsOn": "2027-01-11",
+      "saleStartsAt": "2027-01-04T04:00:00",
+      "saleEndsAt": "2027-01-13T03:59:00",
+      "price": {
+        "amount": 3000,
+        "unit": "钻石"
+      },
+      "purchaseLimit": 1,
+      "items": [
+        {
+          "name": "高级沙布蕾",
+          "itemId": 94,
+          "quantity": 3
+        },
+        {
+          "name": "超级沙布蕾",
+          "itemId": 10,
+          "quantity": 13
+        },
+        {
+          "name": "幸运薰香",
+          "itemId": 2,
+          "quantity": 3
+        },
+        {
+          "name": "梦妖的薰香",
+          "pokemonItemId": "Incense-200",
+          "quantity": 1
+        },
+        {
+          "name": "木棉球的薰香",
+          "pokemonItemId": "Incense-546",
+          "quantity": 1
+        },
+        {
+          "name": "摔角鹰人的薰香",
+          "pokemonItemId": "Incense-701",
+          "quantity": 1
+        },
+        {
+          "name": "小锻匠的薰香",
+          "pokemonItemId": "Incense-957",
+          "quantity": 1
+        },
+        {
+          "name": "万能糖果L",
+          "itemId": 14,
+          "quantity": 1
+        }
+      ],
+      "sources": [
+        {
+          "kind": "rae",
+          "url": "https://pks.raenonx.cc/zh/event/pack",
+          "note": "checkedOn 2026-12-21：RAE 活动礼包页「即將販售」；官方尚未发布礼包公告。RAE 展示时间减 8 小时换算为游戏当地时间。"
+        }
+      ]
+    },
+    {
+      "id": "new-moon-day-vol21",
+      "name": "新月日限定包vol.21",
+      "eventName": "第21次新月日",
+      "eventId": "new-moon-day-21",
+      "announcedOn": "2026-12-21",
+      "eventEndsOn": "2027-01-10",
+      "saleStartsAt": "2027-01-06T04:00:00",
+      "saleEndsAt": "2027-01-11T03:59:00",
+      "bundleRef": "new-moon-day",
+      "sources": [
+        {
+          "kind": "rae",
+          "url": "https://pks.raenonx.cc/zh/event/pack",
+          "note": "checkedOn 2026-12-21：RAE 活动礼包页「即將販售」；官方尚未发布礼包公告。RAE 展示时间减 8 小时换算为游戏当地时间。"
         }
       ]
     }
