@@ -8349,6 +8349,19 @@
           "ingredients"
         ],
         "note": "用户提供的游戏内截图，2026-12-21。Lv.14 胆小，显示间隔 6072 秒。已解锁副技能为技能等级提升M，帮忙速度S在50级解锁。计算 floor(5800 × (501−14)/500 × 1.075) = 6072。个体食材为醒脑咖啡豆×1、一口坚果×3、一口坚果×5，其他食材组合待核验。"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/872",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "mainSkillId",
+          "specialtyId",
+          "interval",
+          "baseBerryCount",
+          "ingredients"
+        ],
+        "note": "RAE serverSideData，部署 0cdbd9a。产出样本为 0，食材率和技能触发率仍待确认。"
       }
     ],
     "imageAvailable": true,
@@ -8369,7 +8382,9 @@
         "id": 17,
         "name": "醒脑咖啡豆",
         "amounts": [
-          1
+          1,
+          2,
+          4
         ]
       },
       {
@@ -8377,6 +8392,13 @@
         "name": "一口坚果",
         "amounts": [
           3,
+          5
+        ]
+      },
+      {
+        "id": 9,
+        "name": "甜甜蜜",
+        "amounts": [
           5
         ]
       }
@@ -8425,6 +8447,19 @@
           "medalGroup",
           "evolution"
         ]
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/873",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "mainSkillId",
+          "specialtyId",
+          "interval",
+          "baseBerryCount",
+          "ingredients"
+        ],
+        "note": "RAE serverSideData，部署 0cdbd9a。产出样本为 0，食材率和技能触发率仍待确认。"
       }
     ],
     "imageAvailable": true,
@@ -8435,7 +8470,37 @@
     "carry": 16,
     "friendship": 20,
     "medalGroup": 4,
-    "raePokedexId": 873
+    "raePokedexId": 873,
+    "mainSkillId": 8,
+    "specialtyId": 3,
+    "interval": 3100,
+    "baseBerryCount": 1,
+    "ingredients": [
+      {
+        "id": 17,
+        "name": "醒脑咖啡豆",
+        "amounts": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "id": 20,
+        "name": "一口坚果",
+        "amounts": [
+          3,
+          5
+        ]
+      },
+      {
+        "id": 9,
+        "name": "甜甜蜜",
+        "amounts": [
+          5
+        ]
+      }
+    ]
   },
   {
     "id": 44701,
@@ -8492,6 +8557,19 @@
           "ingredients"
         ],
         "note": "用户提供的游戏内截图，2026-12-21。Lv.14 天真，显示间隔 2824 秒。已解锁副技能为持有上限提升S，无帮忙速度补正。计算 floor(2900 × (501−14)/500) = 2824。个体食材为一口坚果×1、一口坚果×2、特选蛋×4。60级可出现特选蛋，尚未确认其在完整物种食材表的位置。"
+      },
+      {
+        "kind": "raenonx",
+        "url": "https://pks.raenonx.cc/zh/pokedex/9009",
+        "checkedOn": "2026-12-21",
+        "fields": [
+          "mainSkillId",
+          "specialtyId",
+          "interval",
+          "baseBerryCount",
+          "ingredients"
+        ],
+        "note": "RAE serverSideData，部署 0cdbd9a。产出样本为 0，食材率和技能触发率仍待确认。"
       }
     ],
     "imageAvailable": true,
@@ -8514,7 +8592,23 @@
         "name": "一口坚果",
         "amounts": [
           1,
-          2
+          2,
+          4
+        ]
+      },
+      {
+        "id": 4,
+        "name": "窝心洋芋",
+        "amounts": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": 3,
+        "name": "特选蛋",
+        "amounts": [
+          4
         ]
       }
     ]
