@@ -4,7 +4,7 @@ import path from 'node:path';
 import { png, validateId } from './rae/source.mjs';
 import { replaceFile, root } from './rae/files.mjs';
 
-const usage = '用法：node scripts/fetch-rae-images.mjs <pokemon|meal|ingredient|berry|main-skill> <RAE 编号> [项目资源 ID]';
+const usage = '用法：node scripts/fetch-rae-images.mjs <pokemon|meal|ingredient|berry|main-skill> <RAE 编号> [项目资源 ID] [--shiny-only]';
 const kinds = {
   pokemon: ['pokemon/icons', 'pokemon/portrait', 'pokemon/icons/shiny', 'pokemon/portrait/shiny'],
   meal: ['meal/portrait'],
@@ -30,15 +30,18 @@ function loadSharp() {
   throw new Error('需要 sharp。请安装 SleepAstCore 的本地 sharp，或使用相邻 PokeSleepAst 已安装的 App 依赖。');
 }
 
-async function main([kind, rawId, rawTargetId, ...extra]) {
+async function main(args) {
+  const shinyOnly = args.at(-1) === '--shiny-only';
+  const [kind, rawId, rawTargetId, ...extra] = shinyOnly ? args.slice(0, -1) : args;
   if (kind === '--help') return console.log(usage);
-  if (!Object.hasOwn(kinds, kind) || extra.length) throw new Error(usage);
+  if (!Object.hasOwn(kinds, kind) || extra.length || (shinyOnly && kind !== 'pokemon')) throw new Error(usage);
   const id = validateId(rawId, kind === 'pokemon');
   const targetId = validateId(rawTargetId ?? id);
   const sharp = loadSharp();
   const assets = [];
   const missing = [];
-  for (const folder of kinds[kind]) {
+  const folders = shinyOnly ? kinds.pokemon.filter(folder => folder.endsWith('/shiny')) : kinds[kind];
+  for (const folder of folders) {
     const sourcePath = `/images/${folder}/${id}.png`;
     let original;
     try {
