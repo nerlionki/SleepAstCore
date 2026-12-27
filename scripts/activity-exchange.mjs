@@ -51,6 +51,8 @@ export function validActivityExchanges(exchanges, data) {
     if (shop.researchClosesAt !== undefined && (!scheduled || !time(shop.researchClosesAt)
       || shop.researchClosesAt <= shop.opensAt || shop.researchClosesAt > shop.closesAt)) return false
     if (shop.rewardSources !== undefined && (!Array.isArray(shop.rewardSources) || !shop.rewardSources.every(source))) return false
+    // Only uniform grants of the shop currency to all players, never shared progress milestones.
+    if (shop.globalRewardSource !== undefined && (typeof shop.globalRewardSource !== 'string' || !/^https:\/\/www\.pokemonsleep\.net\/[\w-]+\/news\/\d+\/?$/.test(shop.globalRewardSource))) return false
     if (shop.rewardGroups === undefined) return true
     if (!scheduled || !Array.isArray(shop.rewardGroups) || !shop.rewardGroups.every(group =>
       group && id(group.id) && (group.kind === 'mission' || group.kind === 'gift') && positive(group.week)
