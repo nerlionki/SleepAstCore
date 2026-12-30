@@ -3,6 +3,11 @@
   "locales": {
     "zh-TW": {
       "messages": {
+        "没有符合条件的睡姿": "沒有符合條件的睡姿",
+        "收藏中没有符合条件的宝可梦": "收藏中沒有符合條件的寶可夢",
+        "暂无收藏。在 Box 中点「多选」，勾选宝可梦后点「收藏」。": "暫無收藏。在 Box 中點「多選」，勾選寶可夢後點「收藏」。",
+        "已隐藏 {count} 只": "已隱藏 {count} 隻",
+        "感谢三位分享 Box 数据，为冲分规划 2.0 的算法验证与迭代优化提供了宝贵的真实样本。": "感謝三位分享 Box 資料，為沖分規劃 2.0 的演算法驗證與持續最佳化提供了寶貴的真實樣本。",
         "遭遇明细": "遭遇明細",
         "如何选择目标": "如何選擇目標",
         "仅限一阶段宝可梦": "僅限一階段寶可夢",
@@ -4176,6 +4181,11 @@
     },
     "ja": {
       "messages": {
+        "没有符合条件的睡姿": "条件に合う寝顔はありません",
+        "收藏中没有符合条件的宝可梦": "条件に合うお気に入りのポケモンはいません",
+        "暂无收藏。在 Box 中点「多选」，勾选宝可梦后点「收藏」。": "お気に入りはまだありません。Box で「複数選択」をタップし、ポケモンを選んで「お気に入り」をタップしてください。",
+        "已隐藏 {count} 只": "非表示 {count} 匹",
+        "感谢三位分享 Box 数据，为冲分规划 2.0 的算法验证与迭代优化提供了宝贵的真实样本。": "3名の皆さま、エナジー計画 2.0 のアルゴリズム検証と継続的な改善に役立つ貴重なボックスデータをご提供いただき、ありがとうございます。",
         "遭遇明细": "遭遇詳細",
         "如何选择目标": "目標の選び方",
         "仅限一阶段宝可梦": "初期進化段階のみ",
@@ -8285,6 +8295,11 @@
     },
     "en": {
       "messages": {
+        "没有符合条件的睡姿": "No sleep styles match your filters.",
+        "收藏中没有符合条件的宝可梦": "No favorites match your filters.",
+        "暂无收藏。在 Box 中点「多选」，勾选宝可梦后点「收藏」。": "No favorites yet. Tap Multi-select in Box, select Pokémon, then tap Favorite.",
+        "已隐藏 {count} 只": "{count} hidden",
+        "感谢三位分享 Box 数据，为冲分规划 2.0 的算法验证与迭代优化提供了宝贵的真实样本。": "Special thanks to all three for sharing their Box data, providing valuable real-world samples to validate and refine the Strength Planner 2.0 algorithm.",
         "遭遇明细": "Encounter details",
         "如何选择目标": "How to choose a target",
         "仅限一阶段宝可梦": "First-stage Pokémon only",
