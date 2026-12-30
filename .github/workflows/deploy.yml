@@ -92,6 +92,7 @@ jobs:
           [[ "$port" =~ ^[0-9]+$ ]]
           remote="$DEPLOY_USER@$DEPLOY_HOST"
           [[ "$RESOURCE_CONTEXT" == prod || "$RESOURCE_CONTEXT" == test ]]
-          ssh -p "$port" "$remote" "mkdir -p /var/www/sleepast-core/$RESOURCE_CONTEXT/incoming/$version"
-          scp -P "$port" -r dist/"$RESOURCE_CONTEXT"/resources "$remote:/var/www/sleepast-core/$RESOURCE_CONTEXT/incoming/$version/"
+          test -d "dist/$RESOURCE_CONTEXT/resources"
+          ssh -p "$port" "$remote" "rm -rf '/var/www/sleepast-core/$RESOURCE_CONTEXT/incoming/$version/resources' && mkdir -p '/var/www/sleepast-core/$RESOURCE_CONTEXT/incoming/$version'"
+          tar -C "dist/$RESOURCE_CONTEXT" -czf - resources | ssh -p "$port" "$remote" "tar -xzf - -C '/var/www/sleepast-core/$RESOURCE_CONTEXT/incoming/$version'"
           ssh -p "$port" "$remote" "bash -s -- '$version' '$RESOURCE_CONTEXT'" < deploy/activate-context-v3.sh
